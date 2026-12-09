@@ -13,6 +13,10 @@ A dependency-free, static website for the studio's app portfolio. Only public ma
 - https://white-fantail.github.io/studio/critical/privacy/ — app-specific privacy policy
 - https://white-fantail.github.io/studio/critical/help/ — app-specific help and support
 
+- https://white-fantail.github.io/studio/pigment/ — Pigment overview
+- https://white-fantail.github.io/studio/pigment/privacy/ — app-specific privacy policy
+- https://white-fantail.github.io/studio/pigment/help/ — app-specific help and support
+
 GitHub Pages: Settings → Pages → Deploy from a branch → main → /(root). No build system or third-party analytics. All local links are relative to work on the project site and local previews.
 
 ## Add another app

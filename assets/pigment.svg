@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" role="img" aria-labelledby="title">
+<title id="title">An illustrated porcelain palette with colourful watercolour pigment</title>
+<defs>
+<radialGradient id="paper"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#e8dfcc"/></radialGradient>
+<radialGradient id="well"><stop stop-color="#faf8f0"/><stop offset=".84" stop-color="#f9f6ee"/><stop offset="1" stop-color="#d5cbb9"/></radialGradient>
+<radialGradient id="mix"><stop stop-color="#ecc6a1"/><stop offset=".6" stop-color="#c98284"/><stop offset="1" stop-color="#aa657f" stop-opacity=".65"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="358" height="318" rx="24" fill="url(#paper)" stroke="#d7cbb8"/>
+<g transform="rotate(-7 180 155)">
+<rect x="30" y="35" width="300" height="240" rx="55" fill="#a0937d" opacity=".16" transform="translate(2 8)"/>
+<rect x="30" y="35" width="300" height="240" rx="55" fill="#fffefa" stroke="#dcd4c7" stroke-width="2"/>
+<g fill="url(#well)" stroke="#e6ded0" stroke-width="1.5"><ellipse cx="180" cy="154" rx="88" ry="73"/><circle cx="83" cy="91" r="25"/><circle cx="180" cy="72" r="24"/><circle cx="277" cy="91" r="25"/><circle cx="76" cy="221" r="25"/><circle cx="284" cy="221" r="25"/><ellipse cx="180" cy="244" rx="43" ry="17"/></g>
+<g opacity=".9"><path d="M66 98Q56 83 71 77T96 76Q108 90 94 109T66 98" fill="#d49a3d"/><path d="M166 84Q156 65 170 59T195 62Q206 76 189 86T166 84" fill="#cb6273"/><path d="M259 96Q249 79 268 75T295 87Q303 105 280 108T259 96" fill="#527eaa"/><path d="M60 229Q50 210 69 207T91 209Q100 223 88 237T60 229" fill="#839c73"/><path d="M267 230Q255 212 274 206T298 216Q310 231 290 237T267 230" fill="#a18ab5"/></g>
+<path d="M119 161C105 130 135 104 166 110C193 100 232 113 242 144C265 178 229 199 197 190C171 215 126 196 119 161Z" fill="url(#mix)"/>
+<g fill="none" stroke-linecap="round"><path d="M131 143q45-31 86-4t-7 39q-40 8-63-12t32-32" stroke="#f9dfba" stroke-width="9" opacity=".46"/><path d="M134 176q29 23 72 5t19-37" stroke="#8d5776" stroke-width="5" opacity=".35"/><path d="M151 132q35-12 58 10" stroke="#fff1d9" stroke-width="3" opacity=".7"/></g>
+</g>
+<g transform="rotate(37 300 222)"><rect x="296" y="157" width="9" height="132" rx="4.5" fill="#845c45"/><rect x="295" y="142" width="11" height="29" rx="2" fill="#b9b0a1"/><path d="M295 143Q290 126 301 111Q312 130 306 143Z" fill="#5f343b"/></g>
+</svg>
