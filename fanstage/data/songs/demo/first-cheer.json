@@ -1,6 +1,6 @@
 {
   "id": "first-cheer",
-  "revision": 1,
+  "revision": 2,
   "artistID": "fanstage",
   "title": "First Cheer",
   "durationMs": 18000,
@@ -17,7 +17,7 @@
     {
       "id": "1",
       "startMs": 2000,
-      "text": "Hey!",
+      "text": "Hey! Hey!",
       "role": "fan"
     },
     {

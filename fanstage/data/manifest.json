@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 3,
+  "version": 4,
   "artistsPath": "artists.json",
   "songs": [
     {
       "id": "first-cheer",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/demo/first-cheer.json"
     },
     {
