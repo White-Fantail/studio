@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 6,
+  "version": 7,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -25,12 +25,12 @@
     },
     {
       "id": "day6-healer",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/day6/healer.json"
     },
     {
       "id": "day6-melt-down",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/day6/melt-down.json"
     }
   ]

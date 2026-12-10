@@ -1,12 +1,244 @@
 {
   "id": "day6-healer",
-  "revision": 1,
+  "revision": 2,
   "artistID": "day6",
   "title": "Healer",
-  "durationMs": 0,
-  "youtubeID": "TBowwhu8GHk",
-  "kind": "guide",
-  "note": "Official DAY6 concert performance. The linked fan-made singalong guide is unofficial; no official cheering guide has been confirmed. Exact performance timing and embed playback await review.",
-  "cues": [],
+  "durationMs": 227000,
+  "youtubeID": "HXEG0fqrViM",
+  "kind": "preview",
+  "note": "Unofficial My Day call-and-response practice, not an official DAY6 fanchant. Uses the official JYP album recording instead of the live clip to match the album-synced timing reference. Fan cue boundaries are estimates, not frame-accurate; device playback/embedding and fine timing still need checking. No competitive leaderboard.",
+  "cues": [
+    {
+      "id": "intro-listen",
+      "startMs": 8000,
+      "endMs": 11000,
+      "text": "Listen to the opening verse",
+      "role": "guide"
+    },
+    {
+      "id": "chorus-1-ready",
+      "startMs": 57500,
+      "endMs": 60000,
+      "text": "Call back with the short vocal cheers",
+      "role": "guide"
+    },
+    {
+      "id": "chorus-1-echo-1",
+      "startMs": 62590,
+      "endMs": 63440,
+      "text": "Oh!",
+      "role": "fan"
+    },
+    {
+      "id": "chorus-1-echo-2",
+      "startMs": 64490,
+      "endMs": 65340,
+      "text": "Oh!",
+      "role": "fan"
+    },
+    {
+      "id": "chorus-1-echo-3",
+      "startMs": 77690,
+      "endMs": 78540,
+      "text": "Oh!",
+      "role": "fan"
+    },
+    {
+      "id": "chorus-1-echo-4",
+      "startMs": 79590,
+      "endMs": 80440,
+      "text": "Oh!",
+      "role": "fan"
+    },
+    {
+      "id": "response-1-ready",
+      "startMs": 82000,
+      "endMs": 84500,
+      "text": "Answer the band: Check, then Yes",
+      "role": "guide"
+    },
+    {
+      "id": "response-1-check-1",
+      "startMs": 85850,
+      "endMs": 86500,
+      "text": "Check!",
+      "role": "fan"
+    },
+    {
+      "id": "response-1-check-2",
+      "startMs": 87450,
+      "endMs": 88100,
+      "text": "Check!",
+      "role": "fan"
+    },
+    {
+      "id": "response-1-check-3",
+      "startMs": 89150,
+      "endMs": 89800,
+      "text": "Check!",
+      "role": "fan"
+    },
+    {
+      "id": "response-1-yes-1",
+      "startMs": 95150,
+      "endMs": 95800,
+      "text": "Yes!",
+      "role": "fan"
+    },
+    {
+      "id": "response-1-yes-2",
+      "startMs": 97000,
+      "endMs": 97650,
+      "text": "Yes!",
+      "role": "fan"
+    },
+    {
+      "id": "verse-two-listen",
+      "startMs": 101500,
+      "endMs": 104000,
+      "text": "Listen during the verse",
+      "role": "guide"
+    },
+    {
+      "id": "chorus-2-ready",
+      "startMs": 134500,
+      "endMs": 137000,
+      "text": "Call back with the short vocal cheers",
+      "role": "guide"
+    },
+    {
+      "id": "chorus-2-echo-1",
+      "startMs": 139980,
+      "endMs": 140830,
+      "text": "Oh!",
+      "role": "fan"
+    },
+    {
+      "id": "chorus-2-echo-2",
+      "startMs": 141880,
+      "endMs": 142730,
+      "text": "Oh!",
+      "role": "fan"
+    },
+    {
+      "id": "chorus-2-echo-3",
+      "startMs": 155480,
+      "endMs": 156330,
+      "text": "Oh!",
+      "role": "fan"
+    },
+    {
+      "id": "chorus-2-echo-4",
+      "startMs": 157380,
+      "endMs": 158230,
+      "text": "Oh!",
+      "role": "fan"
+    },
+    {
+      "id": "bridge-ready",
+      "startMs": 160000,
+      "endMs": 162700,
+      "text": "Join the bridge vocalization",
+      "role": "guide"
+    },
+    {
+      "id": "bridge-1",
+      "startMs": 163130,
+      "endMs": 166280,
+      "text": "Sing along!",
+      "role": "fan"
+    },
+    {
+      "id": "bridge-2",
+      "startMs": 167090,
+      "endMs": 170240,
+      "text": "Sing along!",
+      "role": "fan"
+    },
+    {
+      "id": "bridge-3",
+      "startMs": 171090,
+      "endMs": 174240,
+      "text": "Sing along!",
+      "role": "fan"
+    },
+    {
+      "id": "chorus-3-ready",
+      "startMs": 180500,
+      "endMs": 183000,
+      "text": "Call back with the short vocal cheers",
+      "role": "guide"
+    },
+    {
+      "id": "chorus-3-echo-1",
+      "startMs": 186180,
+      "endMs": 187030,
+      "text": "Oh!",
+      "role": "fan"
+    },
+    {
+      "id": "chorus-3-echo-2",
+      "startMs": 188080,
+      "endMs": 188930,
+      "text": "Oh!",
+      "role": "fan"
+    },
+    {
+      "id": "chorus-3-echo-3",
+      "startMs": 201720,
+      "endMs": 202570,
+      "text": "Oh!",
+      "role": "fan"
+    },
+    {
+      "id": "chorus-3-echo-4",
+      "startMs": 203620,
+      "endMs": 204470,
+      "text": "Oh!",
+      "role": "fan"
+    },
+    {
+      "id": "response-2-ready",
+      "startMs": 206000,
+      "endMs": 208500,
+      "text": "Answer the band: Check, then Yes",
+      "role": "guide"
+    },
+    {
+      "id": "response-2-check-1",
+      "startMs": 209800,
+      "endMs": 210450,
+      "text": "Check!",
+      "role": "fan"
+    },
+    {
+      "id": "response-2-check-2",
+      "startMs": 211300,
+      "endMs": 211950,
+      "text": "Check!",
+      "role": "fan"
+    },
+    {
+      "id": "response-2-check-3",
+      "startMs": 213000,
+      "endMs": 213650,
+      "text": "Check!",
+      "role": "fan"
+    },
+    {
+      "id": "response-2-yes-1",
+      "startMs": 219000,
+      "endMs": 219650,
+      "text": "Yes!",
+      "role": "fan"
+    },
+    {
+      "id": "response-2-yes-2",
+      "startMs": 220900,
+      "endMs": 221550,
+      "text": "Yes!",
+      "role": "fan"
+    }
+  ],
   "guideYoutubeID": "cMBoI8F0U-4"
 }
