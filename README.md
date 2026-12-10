@@ -28,3 +28,12 @@ GitHub Pages: Settings → Pages → Deploy from a branch → main → /(root). 
 Create `<app>/index.html`, `<app>/privacy/index.html` and `<app>/help/index.html`. Reuse `assets/studio.css`, add a card to the homepage and update the app's public URLs/App Store Connect fields. Verify the app-specific policy against the actual app data practices. Keep public links working for already-released versions; do not remove old sites without a migration plan.
 
 Support uses public Studio issues (no sensitive information). An approved private support email can be added later. Preview with `python3 -m http.server 8000` from the repository root.
+
+## Fanstage
+
+- https://white-fantail.github.io/studio/fanstage/ — overview
+- https://white-fantail.github.io/studio/fanstage/privacy/ — privacy
+- https://white-fantail.github.io/studio/fanstage/help/ — help
+- https://white-fantail.github.io/studio/fanstage/data/manifest.json — public chart catalog
+
+See [catalog maintenance](fanstage/data/README.md).

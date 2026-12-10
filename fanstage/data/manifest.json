@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "artistsPath": "artists.json",
+  "songs": [
+    {
+      "id": "first-cheer",
+      "revision": 1,
+      "path": "songs/demo/first-cheer.json"
+    },
+    {
+      "id": "day6-video-preview",
+      "revision": 1,
+      "path": "songs/day6/video-preview.json"
+    }
+  ]
+}
