@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 1,
+  "version": 2,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -9,9 +9,19 @@
       "path": "songs/demo/first-cheer.json"
     },
     {
-      "id": "day6-video-preview",
+      "id": "day6-welcome-to-the-show",
       "revision": 1,
-      "path": "songs/day6/video-preview.json"
+      "path": "songs/day6/welcome-to-the-show.json"
+    },
+    {
+      "id": "day6-inside-out",
+      "revision": 1,
+      "path": "songs/day6/inside-out.json"
+    },
+    {
+      "id": "idid-step-it-up",
+      "revision": 1,
+      "path": "songs/idid/step-it-up.json"
     }
   ]
 }
