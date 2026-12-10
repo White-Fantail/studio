@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 4,
+  "version": 5,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "id": "day6-welcome-to-the-show",
-      "revision": 2,
+      "revision": 3,
       "path": "songs/day6/welcome-to-the-show.json"
     },
     {
