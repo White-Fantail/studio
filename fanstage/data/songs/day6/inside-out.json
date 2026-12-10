@@ -1,11 +1,12 @@
 {
   "id": "day6-inside-out",
-  "revision": 1,
+  "revision": 2,
   "artistID": "day6",
   "title": "INSIDE OUT",
-  "durationMs": 198000,
-  "youtubeID": "rAvVRRK9XBY",
+  "durationMs": 0,
+  "youtubeID": "-N-pmPKS-bE",
   "kind": "guide",
-  "note": "Official artist-uploaded cheering guide. Watch and practice; scored timing chart is awaiting review.",
-  "cues": []
+  "note": "Official music or performance video. Original cheering guide available separately; scored timing chart awaits review against this exact playback source.",
+  "cues": [],
+  "guideYoutubeID": "rAvVRRK9XBY"
 }

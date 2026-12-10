@@ -1,11 +1,12 @@
 {
   "id": "day6-welcome-to-the-show",
-  "revision": 1,
+  "revision": 2,
   "artistID": "day6",
   "title": "Welcome to the Show",
-  "durationMs": 225000,
-  "youtubeID": "-UjDhsx8X0Y",
+  "durationMs": 0,
+  "youtubeID": "RowlrvmyFEk",
   "kind": "guide",
-  "note": "Official artist-uploaded cheering guide. Watch and practice; scored timing chart is awaiting review.",
-  "cues": []
+  "note": "Official music or performance video. Original cheering guide available separately; scored timing chart awaits review against this exact playback source.",
+  "cues": [],
+  "guideYoutubeID": "-UjDhsx8X0Y"
 }

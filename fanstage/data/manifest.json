@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 2,
+  "version": 3,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -10,17 +10,17 @@
     },
     {
       "id": "day6-welcome-to-the-show",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/day6/welcome-to-the-show.json"
     },
     {
       "id": "day6-inside-out",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/day6/inside-out.json"
     },
     {
       "id": "idid-step-it-up",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/idid/step-it-up.json"
     }
   ]

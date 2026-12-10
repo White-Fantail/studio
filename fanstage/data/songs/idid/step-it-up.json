@@ -1,11 +1,12 @@
 {
   "id": "idid-step-it-up",
-  "revision": 1,
+  "revision": 2,
   "artistID": "idid",
   "title": "STEP IT UP",
-  "durationMs": 166000,
-  "youtubeID": "2iqrLNuo3Ro",
+  "durationMs": 0,
+  "youtubeID": "rr4gKSjmh9Q",
   "kind": "guide",
-  "note": "Official artist-uploaded cheering guide. Watch and practice; scored timing chart is awaiting review.",
-  "cues": []
+  "note": "Official music or performance video. Original cheering guide available separately; scored timing chart awaits review against this exact playback source.",
+  "cues": [],
+  "guideYoutubeID": "2iqrLNuo3Ro"
 }
