@@ -1,0 +1,54 @@
+{
+  "id": "day6-video-preview",
+  "revision": 1,
+  "artistID": "day6",
+  "title": "Welcome to the Show",
+  "durationMs": 18000,
+  "youtubeID": "RowlrvmyFEk",
+  "kind": "preview",
+  "note": "Official music video with an original, illustrative 18-second timing exercise. Not an official DAY6 fan chant.",
+  "cues": [
+    {
+      "id": "0",
+      "startMs": 1000,
+      "text": "Get ready!",
+      "role": "guide"
+    },
+    {
+      "id": "1",
+      "startMs": 3000,
+      "text": "Hey!",
+      "role": "fan"
+    },
+    {
+      "id": "2",
+      "startMs": 5000,
+      "text": "Hey!",
+      "role": "fan"
+    },
+    {
+      "id": "3",
+      "startMs": 8000,
+      "text": "Go!",
+      "role": "fan"
+    },
+    {
+      "id": "4",
+      "startMs": 10000,
+      "text": "Your turn!",
+      "role": "guide"
+    },
+    {
+      "id": "5",
+      "startMs": 12000,
+      "text": "Hey!",
+      "role": "fan"
+    },
+    {
+      "id": "6",
+      "startMs": 15000,
+      "text": "Go!",
+      "role": "fan"
+    }
+  ]
+}
