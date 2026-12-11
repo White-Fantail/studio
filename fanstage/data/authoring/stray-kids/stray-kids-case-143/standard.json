@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "vLNjYrqb3EI",
+    "sourceDurationMs": 202721,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-landmark-01",
+        "startMs": 14640,
+        "endMs": 15840,
+        "text": "함성!",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-02",
+        "startMs": 23630,
+        "endMs": 24830,
+        "text": "함성!",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-03",
+        "startMs": 45570,
+        "endMs": 46570,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-04",
+        "startMs": 50260,
+        "endMs": 51260,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-05",
+        "startMs": 55010,
+        "endMs": 56010,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-06",
+        "startMs": 72030,
+        "endMs": 73030,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-07",
+        "startMs": 74690,
+        "endMs": 75690,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-08",
+        "startMs": 77100,
+        "endMs": 78100,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-09",
+        "startMs": 103040,
+        "endMs": 104040,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-10",
+        "startMs": 107770,
+        "endMs": 108770,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-11",
+        "startMs": 112670,
+        "endMs": 113670,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-12",
+        "startMs": 120030,
+        "endMs": 121030,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-13",
+        "startMs": 126920,
+        "endMs": 127920,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      }
+    ]
+  }
+}

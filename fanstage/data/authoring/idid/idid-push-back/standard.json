@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "lEaVDYj9PU8",
+    "sourceDurationMs": 210601,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-observed-01",
+        "startMs": 41400,
+        "endMs": 42900,
+        "text": "Savage",
+        "role": "fan"
+      }
+    ]
+  }
+}

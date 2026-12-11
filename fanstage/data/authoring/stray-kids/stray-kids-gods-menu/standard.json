@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "el4E0v62MRc",
+    "sourceDurationMs": 180001,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-landmark-01",
+        "startMs": 30331,
+        "endMs": 31531,
+        "text": "함성!",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-02",
+        "startMs": 53669,
+        "endMs": 54669,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-03",
+        "startMs": 57600,
+        "endMs": 58600,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-04",
+        "startMs": 59950,
+        "endMs": 60950,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-05",
+        "startMs": 63641,
+        "endMs": 64641,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-06",
+        "startMs": 66061,
+        "endMs": 67061,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-07",
+        "startMs": 68666,
+        "endMs": 69666,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-08",
+        "startMs": 78221,
+        "endMs": 79221,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-09",
+        "startMs": 127142,
+        "endMs": 128142,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-10",
+        "startMs": 140137,
+        "endMs": 141137,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-11",
+        "startMs": 143212,
+        "endMs": 144212,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-12",
+        "startMs": 145518,
+        "endMs": 146518,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-13",
+        "startMs": 149228,
+        "endMs": 150228,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-14",
+        "startMs": 151594,
+        "endMs": 152594,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-15",
+        "startMs": 163813,
+        "endMs": 164813,
+        "text": "마지막 후렴 응답",
+        "role": "fan"
+      }
+    ]
+  }
+}

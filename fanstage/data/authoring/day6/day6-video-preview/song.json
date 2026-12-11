@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "artist": {
+    "id": "day6",
+    "name": "DAY6"
+  },
+  "id": "day6-video-preview",
+  "title": "Welcome to the Show",
+  "retired": true,
+  "replacedBy": "day6-welcome-to-the-show"
+}

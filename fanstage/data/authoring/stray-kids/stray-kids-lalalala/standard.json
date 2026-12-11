@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "GH3Y4iudff0",
+    "sourceDurationMs": 192081,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-landmark-01",
+        "startMs": 14500,
+        "endMs": 15500,
+        "text": "두 번 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-02",
+        "startMs": 16610,
+        "endMs": 17610,
+        "text": "두 번 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-03",
+        "startMs": 18690,
+        "endMs": 19690,
+        "text": "두 번 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-04",
+        "startMs": 20210,
+        "endMs": 21210,
+        "text": "짧게 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-05",
+        "startMs": 63990,
+        "endMs": 64990,
+        "text": "후렴 교대 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-06",
+        "startMs": 65960,
+        "endMs": 66960,
+        "text": "후렴 교대 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-07",
+        "startMs": 67850,
+        "endMs": 68850,
+        "text": "후렴 교대 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-08",
+        "startMs": 69850,
+        "endMs": 70850,
+        "text": "후렴 교대 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-09",
+        "startMs": 79140,
+        "endMs": 80140,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-10",
+        "startMs": 87070,
+        "endMs": 88070,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-11",
+        "startMs": 96870,
+        "endMs": 97870,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-12",
+        "startMs": 144180,
+        "endMs": 145180,
+        "text": "후렴 교대 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-13",
+        "startMs": 146170,
+        "endMs": 147170,
+        "text": "후렴 교대 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-14",
+        "startMs": 147670,
+        "endMs": 148670,
+        "text": "후렴 교대 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-15",
+        "startMs": 149670,
+        "endMs": 150670,
+        "text": "후렴 교대 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-16",
+        "startMs": 167180,
+        "endMs": 168180,
+        "text": "마지막 함께 외치기",
+        "role": "fan"
+      }
+    ]
+  }
+}

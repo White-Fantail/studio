@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "bj1MmIfLyF8",
+    "sourceDurationMs": 152881,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-landmark-01",
+        "startMs": 20610,
+        "endMs": 21610,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-02",
+        "startMs": 38020,
+        "endMs": 39020,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-03",
+        "startMs": 42740,
+        "endMs": 43740,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-04",
+        "startMs": 46900,
+        "endMs": 47900,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-05",
+        "startMs": 49300,
+        "endMs": 50300,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-06",
+        "startMs": 51710,
+        "endMs": 52710,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-07",
+        "startMs": 53920,
+        "endMs": 54920,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-08",
+        "startMs": 56430,
+        "endMs": 57430,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-09",
+        "startMs": 58790,
+        "endMs": 59790,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-10",
+        "startMs": 61180,
+        "endMs": 62180,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-11",
+        "startMs": 63470,
+        "endMs": 64470,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-12",
+        "startMs": 65750,
+        "endMs": 66750,
+        "text": "짧게 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-13",
+        "startMs": 68100,
+        "endMs": 69100,
+        "text": "짧게 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-14",
+        "startMs": 70430,
+        "endMs": 71430,
+        "text": "짧게 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-15",
+        "startMs": 84700,
+        "endMs": 85700,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-16",
+        "startMs": 94560,
+        "endMs": 95560,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-17",
+        "startMs": 99240,
+        "endMs": 100240,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-18",
+        "startMs": 103490,
+        "endMs": 104490,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-19",
+        "startMs": 105790,
+        "endMs": 106790,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-20",
+        "startMs": 108130,
+        "endMs": 109130,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-21",
+        "startMs": 110400,
+        "endMs": 111400,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-22",
+        "startMs": 112860,
+        "endMs": 113860,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-23",
+        "startMs": 115190,
+        "endMs": 116190,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-24",
+        "startMs": 117570,
+        "endMs": 118570,
+        "text": "후렴 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-25",
+        "startMs": 119890,
+        "endMs": 120890,
+        "text": "후렴 응답",
+        "role": "fan"
+      }
+    ]
+  }
+}

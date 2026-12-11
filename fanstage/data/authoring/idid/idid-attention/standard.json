@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "rkO2iFUKwlg",
+    "sourceDurationMs": 363721,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-observed-01",
+        "startMs": 42900,
+        "endMs": 44800,
+        "text": "함성!",
+        "role": "fan"
+      }
+    ]
+  }
+}

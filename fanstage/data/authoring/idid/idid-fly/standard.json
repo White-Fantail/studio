@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "K7xJei0yvGM",
+    "sourceDurationMs": 176961,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-observed-01",
+        "startMs": 15300,
+        "endMs": 16600,
+        "text": "Right away",
+        "role": "fan"
+      },
+      {
+        "id": "draft-observed-02",
+        "startMs": 42900,
+        "endMs": 44500,
+        "text": "Zip it up",
+        "role": "fan"
+      }
+    ]
+  }
+}

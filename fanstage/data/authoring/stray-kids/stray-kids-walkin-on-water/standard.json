@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "RhHN0UzfkpM",
+    "sourceDurationMs": 157981,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-landmark-01",
+        "startMs": 54060,
+        "endMs": 55060,
+        "text": "후렴 교대 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-02",
+        "startMs": 58970,
+        "endMs": 59970,
+        "text": "후렴 교대 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-03",
+        "startMs": 83750,
+        "endMs": 84750,
+        "text": "두 번 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-04",
+        "startMs": 88530,
+        "endMs": 89530,
+        "text": "두 번 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-05",
+        "startMs": 104500,
+        "endMs": 105500,
+        "text": "후렴 교대 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-06",
+        "startMs": 109570,
+        "endMs": 110570,
+        "text": "후렴 교대 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-07",
+        "startMs": 143470,
+        "endMs": 144470,
+        "text": "마무리 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-08",
+        "startMs": 145790,
+        "endMs": 146790,
+        "text": "마무리 응답",
+        "role": "fan"
+      }
+    ]
+  }
+}

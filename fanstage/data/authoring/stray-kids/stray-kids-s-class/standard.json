@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "9B08WsLHhMg",
+    "sourceDurationMs": 209181,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-observed-01",
+        "startMs": 43200,
+        "endMs": 44800,
+        "text": "First Class!",
+        "role": "fan"
+      },
+      {
+        "id": "draft-observed-02",
+        "startMs": 48197,
+        "endMs": 49197,
+        "text": "후렴 직전 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-observed-03",
+        "startMs": 49488,
+        "endMs": 50688,
+        "text": "함성!",
+        "role": "fan"
+      },
+      {
+        "id": "draft-observed-04",
+        "startMs": 52761,
+        "endMs": 53761,
+        "text": "후렴 전 문장 끝 함께 외치기",
+        "role": "fan"
+      }
+    ]
+  }
+}

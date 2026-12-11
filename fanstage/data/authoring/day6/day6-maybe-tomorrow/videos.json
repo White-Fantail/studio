@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "selectedVideo": "0fyZqS0N19o",
+  "videos": {
+    "0fyZqS0N19o": {
+      "chart": {
+        "durationMs": 238401,
+        "kind": "guide",
+        "cues": []
+      }
+    }
+  }
+}

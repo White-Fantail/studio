@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "selectedVideo": "yss4rIrHl6o",
+  "videos": {
+    "yss4rIrHl6o": {
+      "chart": {
+        "durationMs": 183000,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "intro-ready",
+            "startMs": 8500,
+            "endMs": 12000,
+            "text": "Get ready for the group chant",
+            "role": "guide"
+          },
+          {
+            "id": "intro-group",
+            "startMs": 12800,
+            "endMs": 15200,
+            "text": "데! 이! 식! 스!",
+            "role": "fan",
+            "pronunciation": "De! I! Sik! Seu!"
+          },
+          {
+            "id": "first-verse",
+            "startMs": 16000,
+            "endMs": 19000,
+            "text": "Listen to the band",
+            "role": "guide"
+          },
+          {
+            "id": "echo-one-ready",
+            "startMs": 40000,
+            "endMs": 42500,
+            "text": "Echo the last words",
+            "role": "guide"
+          },
+          {
+            "id": "echo-one",
+            "startMs": 44700,
+            "endMs": 46100,
+            "text": "오늘도",
+            "role": "fan",
+            "pronunciation": "Oneuldo"
+          },
+          {
+            "id": "chorus-one",
+            "startMs": 49000,
+            "endMs": 52000,
+            "text": "Listen to the chorus",
+            "role": "guide"
+          },
+          {
+            "id": "group-two-ready",
+            "startMs": 73500,
+            "endMs": 77000,
+            "text": "Group chant coming up",
+            "role": "guide"
+          },
+          {
+            "id": "group-two",
+            "startMs": 77800,
+            "endMs": 80600,
+            "text": "데! 이! 식! 스!",
+            "role": "fan",
+            "pronunciation": "De! I! Sik! Seu!"
+          },
+          {
+            "id": "second-verse",
+            "startMs": 81000,
+            "endMs": 84000,
+            "text": "Listen to the band",
+            "role": "guide"
+          },
+          {
+            "id": "echo-two-ready",
+            "startMs": 95000,
+            "endMs": 97400,
+            "text": "Get ready to echo",
+            "role": "guide"
+          },
+          {
+            "id": "echo-two",
+            "startMs": 99600,
+            "endMs": 101000,
+            "text": "어서 와",
+            "role": "fan",
+            "pronunciation": "Eoseo wa"
+          },
+          {
+            "id": "bridge-ready",
+            "startMs": 122000,
+            "endMs": 124800,
+            "text": "Two short echoes in the bridge",
+            "role": "guide"
+          },
+          {
+            "id": "bridge-echo-one",
+            "startMs": 126100,
+            "endMs": 127000,
+            "text": "넌!",
+            "role": "fan",
+            "pronunciation": "Neon!"
+          },
+          {
+            "id": "bridge-echo-two",
+            "startMs": 128100,
+            "endMs": 129000,
+            "text": "야!",
+            "role": "fan",
+            "pronunciation": "Ya!"
+          },
+          {
+            "id": "final-chorus",
+            "startMs": 136000,
+            "endMs": 139000,
+            "text": "Listen to the final chorus",
+            "role": "guide"
+          },
+          {
+            "id": "names-ready",
+            "startMs": 153000,
+            "endMs": 157500,
+            "text": "Get ready to chant the members' names",
+            "role": "guide"
+          },
+          {
+            "id": "name-sungjin",
+            "startMs": 158800,
+            "endMs": 160100,
+            "text": "박성진!",
+            "role": "fan",
+            "pronunciation": "Park Sungjin!"
+          },
+          {
+            "id": "name-youngk",
+            "startMs": 160200,
+            "endMs": 161500,
+            "text": "강영현!",
+            "role": "fan",
+            "pronunciation": "Kang Younghyun!"
+          },
+          {
+            "id": "name-wonpil",
+            "startMs": 161600,
+            "endMs": 162900,
+            "text": "김원필!",
+            "role": "fan",
+            "pronunciation": "Kim Wonpil!"
+          },
+          {
+            "id": "name-dowoon",
+            "startMs": 163000,
+            "endMs": 164200,
+            "text": "윤도운!",
+            "role": "fan",
+            "pronunciation": "Yoon Dowoon!"
+          },
+          {
+            "id": "final-group",
+            "startMs": 164300,
+            "endMs": 165800,
+            "text": "데! 이! 식! 스!",
+            "role": "fan",
+            "pronunciation": "De! I! Sik! Seu!"
+          },
+          {
+            "id": "final-cheer",
+            "startMs": 165800,
+            "endMs": 172000,
+            "text": "함성!",
+            "role": "fan",
+            "pronunciation": "Cheer!"
+          }
+        ]
+      },
+      "standardVersion": "2cd478d60eccc3ad954e103ac23b72a13680d52bdb5b479d3d77e97b0902788c",
+      "sync": {
+        "referenceMs": 12800,
+        "originMs": 12800,
+        "anchorCueID": "intro-group",
+        "points": []
+      }
+    }
+  }
+}

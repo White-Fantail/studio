@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "rAvVRRK9XBY",
+    "sourceDurationMs": 197761,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-estimated-01",
+        "startMs": 41200,
+        "endMs": 43000,
+        "text": "Inside out",
+        "role": "fan"
+      },
+      {
+        "id": "draft-observed-02",
+        "startMs": 44900,
+        "endMs": 46700,
+        "text": "Upside down",
+        "role": "fan"
+      },
+      {
+        "id": "draft-estimated-03",
+        "startMs": 48600,
+        "endMs": 50400,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-estimated-04",
+        "startMs": 97200,
+        "endMs": 99000,
+        "text": "Inside out",
+        "role": "fan"
+      },
+      {
+        "id": "draft-estimated-05",
+        "startMs": 101000,
+        "endMs": 102800,
+        "text": "Upside down",
+        "role": "fan"
+      },
+      {
+        "id": "draft-estimated-06",
+        "startMs": 104800,
+        "endMs": 106600,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      },
+      {
+        "id": "draft-estimated-07",
+        "startMs": 149000,
+        "endMs": 150800,
+        "text": "Inside out",
+        "role": "fan"
+      },
+      {
+        "id": "draft-estimated-08",
+        "startMs": 152800,
+        "endMs": 154600,
+        "text": "Upside down",
+        "role": "fan"
+      },
+      {
+        "id": "draft-estimated-09",
+        "startMs": 156600,
+        "endMs": 158400,
+        "text": "후렴 함께 외치기",
+        "role": "fan"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "selectedVideo": "offline",
+  "videos": {
+    "offline": {
+      "chart": {
+        "durationMs": 18000,
+        "kind": "demo",
+        "cues": [
+          {
+            "id": "0",
+            "startMs": 1000,
+            "text": "Get ready!",
+            "role": "guide"
+          },
+          {
+            "id": "1",
+            "startMs": 2000,
+            "text": "Hey! Hey!",
+            "role": "fan"
+          },
+          {
+            "id": "2",
+            "startMs": 4000,
+            "text": "Hey!",
+            "role": "fan"
+          },
+          {
+            "id": "3",
+            "startMs": 6000,
+            "text": "Together!",
+            "role": "guide"
+          },
+          {
+            "id": "4",
+            "startMs": 7000,
+            "text": "Go!",
+            "role": "fan"
+          },
+          {
+            "id": "5",
+            "startMs": 8000,
+            "text": "Go!",
+            "role": "fan"
+          },
+          {
+            "id": "6",
+            "startMs": 10000,
+            "text": "Your turn!",
+            "role": "guide"
+          },
+          {
+            "id": "7",
+            "startMs": 11000,
+            "text": "Hey!",
+            "role": "fan"
+          },
+          {
+            "id": "8",
+            "startMs": 13000,
+            "text": "Let's go!",
+            "role": "fan"
+          },
+          {
+            "id": "9",
+            "startMs": 15000,
+            "text": "Hey!",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "eb159bd09525f89849146ba25e943678d9b5e86434985238651ec93d999d42be",
+      "sync": {
+        "referenceMs": 2000,
+        "originMs": 2000,
+        "anchorCueID": "1",
+        "points": []
+      }
+    }
+  }
+}

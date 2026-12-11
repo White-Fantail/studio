@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "u4BeWPRVeTI",
+    "sourceDurationMs": 194081,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-landmark-01",
+        "startMs": 27000,
+        "endMs": 28000,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-02",
+        "startMs": 49000,
+        "endMs": 50000,
+        "text": "응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-03",
+        "startMs": 110000,
+        "endMs": 111000,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-04",
+        "startMs": 112000,
+        "endMs": 113000,
+        "text": "후렴 직전 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-05",
+        "startMs": 138000,
+        "endMs": 139200,
+        "text": "함성!",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-06",
+        "startMs": 144000,
+        "endMs": 145000,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "DlCSHozfl04",
+    "sourceDurationMs": 167601,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-custom-01",
+        "startMs": 47050,
+        "endMs": 48000,
+        "text": "CEREMONY! (임시 음성 응원)",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-02",
+        "startMs": 47050,
+        "endMs": 47850,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-03",
+        "startMs": 48960,
+        "endMs": 49760,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-04",
+        "startMs": 53080,
+        "endMs": 53880,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-05",
+        "startMs": 58370,
+        "endMs": 59170,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-06",
+        "startMs": 60990,
+        "endMs": 61790,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-07",
+        "startMs": 65010,
+        "endMs": 65810,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-08",
+        "startMs": 68800,
+        "endMs": 69600,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-09",
+        "startMs": 118430,
+        "endMs": 119230,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-10",
+        "startMs": 120410,
+        "endMs": 121210,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-11",
+        "startMs": 124580,
+        "endMs": 125380,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-12",
+        "startMs": 129910,
+        "endMs": 130710,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-13",
+        "startMs": 132490,
+        "endMs": 133290,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-14",
+        "startMs": 136380,
+        "endMs": 137180,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-15",
+        "startMs": 140450,
+        "endMs": 141250,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-16",
+        "startMs": 153550,
+        "endMs": 154350,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-17",
+        "startMs": 156020,
+        "endMs": 156820,
+        "text": "응원봉 위로",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-18",
+        "startMs": 157620,
+        "endMs": 158420,
+        "text": "응원봉 위로",
+        "role": "guide"
+      }
+    ]
+  }
+}

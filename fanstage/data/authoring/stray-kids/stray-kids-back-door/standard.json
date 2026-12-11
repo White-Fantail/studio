@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "eWna36aY7gA",
+    "sourceDurationMs": 200161,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-landmark-01",
+        "startMs": 26660,
+        "endMs": 27860,
+        "text": "함성!",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-02",
+        "startMs": 60880,
+        "endMs": 61880,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-03",
+        "startMs": 64010,
+        "endMs": 65010,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-04",
+        "startMs": 66360,
+        "endMs": 67360,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-05",
+        "startMs": 79520,
+        "endMs": 80720,
+        "text": "함성!",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-06",
+        "startMs": 114780,
+        "endMs": 115980,
+        "text": "함성!",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-07",
+        "startMs": 124230,
+        "endMs": 125230,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-08",
+        "startMs": 126640,
+        "endMs": 127640,
+        "text": "문장 끝 응답",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-09",
+        "startMs": 140040,
+        "endMs": 141040,
+        "text": "스키즈!",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-10",
+        "startMs": 162550,
+        "endMs": 163550,
+        "text": "Stray Kids!",
+        "role": "fan"
+      }
+    ]
+  }
+}

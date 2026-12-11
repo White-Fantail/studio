@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "-2TQMRRmVXs",
+    "sourceDurationMs": 191221,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-landmark-01",
+        "startMs": 0,
+        "endMs": 3000,
+        "text": "함성!",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-02",
+        "startMs": 4000,
+        "endMs": 6000,
+        "text": "DAY6!",
+        "role": "fan"
+      },
+      {
+        "id": "draft-observed-03",
+        "startMs": 53000,
+        "endMs": 55400,
+        "text": "첫 후렴 함께 부르기 (팬 참여 확인)",
+        "role": "guide"
+      },
+      {
+        "id": "draft-landmark-04",
+        "startMs": 156000,
+        "endMs": 158000,
+        "text": "DAY6!",
+        "role": "fan"
+      },
+      {
+        "id": "draft-landmark-05",
+        "startMs": 158000,
+        "endMs": 159200,
+        "text": "함성!",
+        "role": "fan"
+      }
+    ]
+  }
+}

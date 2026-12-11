@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "LRIb-_Iez7s",
+    "sourceDurationMs": 235921,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "draft-observed-01",
+        "startMs": 27600,
+        "endMs": 29100,
+        "text": "Gameplay!",
+        "role": "fan"
+      }
+    ]
+  }
+}
