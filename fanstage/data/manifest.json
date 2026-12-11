@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 9,
+  "version": 10,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "id": "day6-inside-out",
-      "revision": 2,
+      "revision": 3,
       "path": "songs/day6/inside-out.json"
     },
     {
@@ -35,12 +35,12 @@
     },
     {
       "id": "day6-dream-bus",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/day6/dream-bus.json"
     },
     {
       "id": "day6-maybe-tomorrow",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/day6/maybe-tomorrow.json"
     },
     {

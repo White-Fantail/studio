@@ -1,12 +1,12 @@
 {
   "id": "day6-dream-bus",
-  "revision": 1,
+  "revision": 2,
   "artistID": "day6",
   "title": "꿈의 버스 (Dream Bus)",
-  "durationMs": 0,
+  "durationMs": 237481,
   "youtubeID": "hZ6pts6e8dI",
   "kind": "guide",
-  "note": "Official music or performance video and official artist cheering guide. Scored timing chart awaits review against this exact playback source.",
+  "note": "Official JYP music video and DAY6 Singalong Guide verified. The official guide video runs 3:11 and uses a different playback timeline. Follow the official guide; scored cue timing is pending exact source alignment.",
   "cues": [],
   "guideYoutubeID": "-2TQMRRmVXs"
 }
