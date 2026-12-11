@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 8,
+  "version": 9,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -32,6 +32,96 @@
       "id": "day6-melt-down",
       "revision": 2,
       "path": "songs/day6/melt-down.json"
+    },
+    {
+      "id": "day6-dream-bus",
+      "revision": 1,
+      "path": "songs/day6/dream-bus.json"
+    },
+    {
+      "id": "day6-maybe-tomorrow",
+      "revision": 1,
+      "path": "songs/day6/maybe-tomorrow.json"
+    },
+    {
+      "id": "stray-kids-this-and-that",
+      "revision": 1,
+      "path": "songs/stray-kids/this-and-that.json"
+    },
+    {
+      "id": "stray-kids-do-it",
+      "revision": 1,
+      "path": "songs/stray-kids/do-it.json"
+    },
+    {
+      "id": "stray-kids-ceremony",
+      "revision": 1,
+      "path": "songs/stray-kids/ceremony.json"
+    },
+    {
+      "id": "stray-kids-walkin-on-water",
+      "revision": 1,
+      "path": "songs/stray-kids/walkin-on-water.json"
+    },
+    {
+      "id": "stray-kids-chk-chk-boom",
+      "revision": 1,
+      "path": "songs/stray-kids/chk-chk-boom.json"
+    },
+    {
+      "id": "stray-kids-lalalala",
+      "revision": 1,
+      "path": "songs/stray-kids/lalalala.json"
+    },
+    {
+      "id": "stray-kids-s-class",
+      "revision": 1,
+      "path": "songs/stray-kids/s-class.json"
+    },
+    {
+      "id": "stray-kids-case-143",
+      "revision": 1,
+      "path": "songs/stray-kids/case-143.json"
+    },
+    {
+      "id": "stray-kids-maniac",
+      "revision": 1,
+      "path": "songs/stray-kids/maniac.json"
+    },
+    {
+      "id": "stray-kids-thunderous",
+      "revision": 1,
+      "path": "songs/stray-kids/thunderous.json"
+    },
+    {
+      "id": "stray-kids-back-door",
+      "revision": 1,
+      "path": "songs/stray-kids/back-door.json"
+    },
+    {
+      "id": "stray-kids-gods-menu",
+      "revision": 1,
+      "path": "songs/stray-kids/gods-menu.json"
+    },
+    {
+      "id": "idid-chan-ran",
+      "revision": 1,
+      "path": "songs/idid/chan-ran.json"
+    },
+    {
+      "id": "idid-push-back",
+      "revision": 1,
+      "path": "songs/idid/push-back.json"
+    },
+    {
+      "id": "idid-fly",
+      "revision": 1,
+      "path": "songs/idid/fly.json"
+    },
+    {
+      "id": "idid-attention",
+      "revision": 1,
+      "path": "songs/idid/attention.json"
     }
   ]
 }
