@@ -10,5 +10,369 @@
   {
     "id": "idid",
     "name": "IDID"
+  },
+  {
+    "id": "bts",
+    "name": "BTS"
+  },
+  {
+    "id": "blackpink",
+    "name": "BLACKPINK"
+  },
+  {
+    "id": "stray-kids",
+    "name": "Stray Kids"
+  },
+  {
+    "id": "seventeen",
+    "name": "SEVENTEEN"
+  },
+  {
+    "id": "enhypen",
+    "name": "ENHYPEN"
+  },
+  {
+    "id": "twice",
+    "name": "TWICE"
+  },
+  {
+    "id": "aespa",
+    "name": "aespa"
+  },
+  {
+    "id": "ive",
+    "name": "IVE"
+  },
+  {
+    "id": "illit",
+    "name": "ILLIT"
+  },
+  {
+    "id": "le-sserafim",
+    "name": "LE SSERAFIM"
+  },
+  {
+    "id": "ateez",
+    "name": "ATEEZ"
+  },
+  {
+    "id": "txt",
+    "name": "TOMORROW X TOGETHER"
+  },
+  {
+    "id": "newjeans",
+    "name": "NewJeans"
+  },
+  {
+    "id": "i-dle",
+    "name": "i-dle"
+  },
+  {
+    "id": "babymonster",
+    "name": "BABYMONSTER"
+  },
+  {
+    "id": "cortis",
+    "name": "CORTIS"
+  },
+  {
+    "id": "hearts2hearts",
+    "name": "Hearts2Hearts"
+  },
+  {
+    "id": "plave",
+    "name": "PLAVE"
+  },
+  {
+    "id": "kiiikiii",
+    "name": "KiiiKiii"
+  },
+  {
+    "id": "rescene",
+    "name": "RESCENE"
+  },
+  {
+    "id": "lngshot",
+    "name": "LNGSHOT"
+  },
+  {
+    "id": "nct",
+    "name": "NCT"
+  },
+  {
+    "id": "nct-127",
+    "name": "NCT 127"
+  },
+  {
+    "id": "nct-dream",
+    "name": "NCT DREAM"
+  },
+  {
+    "id": "nct-wish",
+    "name": "NCT WISH"
+  },
+  {
+    "id": "wayv",
+    "name": "WayV"
+  },
+  {
+    "id": "riize",
+    "name": "RIIZE"
+  },
+  {
+    "id": "boynextdoor",
+    "name": "BOYNEXTDOOR"
+  },
+  {
+    "id": "tws",
+    "name": "TWS"
+  },
+  {
+    "id": "treasure",
+    "name": "TREASURE"
+  },
+  {
+    "id": "nmixx",
+    "name": "NMIXX"
+  },
+  {
+    "id": "itzy",
+    "name": "ITZY"
+  },
+  {
+    "id": "red-velvet",
+    "name": "Red Velvet"
+  },
+  {
+    "id": "bigbang",
+    "name": "BIGBANG"
+  },
+  {
+    "id": "exo",
+    "name": "EXO"
+  },
+  {
+    "id": "shinee",
+    "name": "SHINee"
+  },
+  {
+    "id": "katseye",
+    "name": "KATSEYE"
+  },
+  {
+    "id": "andteam",
+    "name": "&TEAM"
+  },
+  {
+    "id": "xlov",
+    "name": "XLOV"
+  },
+  {
+    "id": "meovv",
+    "name": "MEOVV"
+  },
+  {
+    "id": "alpha-drive-one",
+    "name": "ALPHA DRIVE ONE"
+  },
+  {
+    "id": "idntt",
+    "name": "idntt"
+  },
+  {
+    "id": "a2o-lite",
+    "name": "A2O LITE"
+  },
+  {
+    "id": "tuide",
+    "name": "TUIDE"
+  },
+  {
+    "id": "zerobaseone",
+    "name": "ZEROBASEONE"
+  },
+  {
+    "id": "the-boyz",
+    "name": "THE BOYZ"
+  },
+  {
+    "id": "monsta-x",
+    "name": "MONSTA X"
+  },
+  {
+    "id": "got7",
+    "name": "GOT7"
+  },
+  {
+    "id": "super-junior",
+    "name": "SUPER JUNIOR"
+  },
+  {
+    "id": "girls-generation",
+    "name": "Girls' Generation"
+  },
+  {
+    "id": "mamamoo",
+    "name": "MAMAMOO"
+  },
+  {
+    "id": "apink",
+    "name": "Apink"
+  },
+  {
+    "id": "oh-my-girl",
+    "name": "OH MY GIRL"
+  },
+  {
+    "id": "infinite",
+    "name": "INFINITE"
+  },
+  {
+    "id": "highlight",
+    "name": "Highlight"
+  },
+  {
+    "id": "btob",
+    "name": "BTOB"
+  },
+  {
+    "id": "tvxq",
+    "name": "TVXQ!"
+  },
+  {
+    "id": "fromis-9",
+    "name": "fromis_9"
+  },
+  {
+    "id": "h1-key",
+    "name": "H1-KEY"
+  },
+  {
+    "id": "billlie",
+    "name": "Billlie"
+  },
+  {
+    "id": "triples",
+    "name": "tripleS"
+  },
+  {
+    "id": "izna",
+    "name": "izna"
+  },
+  {
+    "id": "kep1er",
+    "name": "Kep1er"
+  },
+  {
+    "id": "stayc",
+    "name": "STAYC"
+  },
+  {
+    "id": "fifty-fifty",
+    "name": "FIFTY FIFTY"
+  },
+  {
+    "id": "kiss-of-life",
+    "name": "KISS OF LIFE"
+  },
+  {
+    "id": "viviz",
+    "name": "VIVIZ"
+  },
+  {
+    "id": "unis",
+    "name": "UNIS"
+  },
+  {
+    "id": "cravity",
+    "name": "CRAVITY"
+  },
+  {
+    "id": "kickflip",
+    "name": "KickFlip"
+  },
+  {
+    "id": "evnne",
+    "name": "EVNNE"
+  },
+  {
+    "id": "onf",
+    "name": "ONF"
+  },
+  {
+    "id": "oneus",
+    "name": "ONEUS"
+  },
+  {
+    "id": "sf9",
+    "name": "SF9"
+  },
+  {
+    "id": "niziu",
+    "name": "NiziU"
+  },
+  {
+    "id": "2ne1",
+    "name": "2NE1"
+  },
+  {
+    "id": "2pm",
+    "name": "2PM"
+  },
+  {
+    "id": "astro",
+    "name": "ASTRO"
+  },
+  {
+    "id": "p1harmony",
+    "name": "P1Harmony"
+  },
+  {
+    "id": "xg",
+    "name": "XG"
+  },
+  {
+    "id": "say-my-name",
+    "name": "SAY MY NAME"
+  },
+  {
+    "id": "atheart",
+    "name": "AtHeart"
+  },
+  {
+    "id": "newbeat",
+    "name": "NEWBEAT"
+  },
+  {
+    "id": "uspeer",
+    "name": "USPEER"
+  },
+  {
+    "id": "unchild",
+    "name": "UNCHILD"
+  },
+  {
+    "id": "odd-youth",
+    "name": "ODD YOUTH"
+  },
+  {
+    "id": "b1a4",
+    "name": "B1A4"
+  },
+  {
+    "id": "tempest",
+    "name": "TEMPEST"
+  },
+  {
+    "id": "the-wind",
+    "name": "The Wind"
+  },
+  {
+    "id": "black-swan",
+    "name": "BLACKSWAN"
+  },
+  {
+    "id": "bbgirls",
+    "name": "BBGIRLS"
   }
 ]
