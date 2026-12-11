@@ -1,175 +1,175 @@
 {
   "id": "day6-welcome-to-the-show",
-  "revision": 4,
+  "revision": 5,
   "artistID": "day6",
   "title": "Welcome to the Show",
-  "durationMs": 235801,
-  "youtubeID": "RowlrvmyFEk",
+  "durationMs": 218000,
+  "youtubeID": "AHy7z1ABnZE",
   "kind": "chant",
   "guideYoutubeID": "-UjDhsx8X0Y",
   "note": "Fanstage practice chart based on DAY6's official Singalong Guide and aligned to the exact JYP music video using its caption anchors and the guide's highlighted fan sections. Cue timings are practice estimates, not frame-accurate; fine adjustment may be needed. No competitive leaderboard.",
   "cues": [
     {
       "id": "intro-ready",
-      "startMs": 10562,
+      "startMs": 4113,
       "text": "Get ready for the opening chant",
       "role": "guide",
-      "endMs": 13662
+      "endMs": 7213
     },
     {
       "id": "opening-chant",
-      "startMs": 14162,
+      "startMs": 7713,
       "text": "데! 이! 식! 스! 웰! 컴! 투더! 쇼!",
       "role": "fan",
-      "endMs": 17962,
+      "endMs": 11513,
       "pronunciation": "De! I! Sik! Seu! Wel! Keom! Tu-deo! Syo!"
     },
     {
       "id": "verse-one",
-      "startMs": 18762,
+      "startMs": 12313,
       "text": "Listen during the verse",
       "role": "guide",
-      "endMs": 21762
+      "endMs": 15313
     },
     {
       "id": "echo-one-ready",
-      "startMs": 44262,
+      "startMs": 37813,
       "text": "Echo the short phrases after the band",
       "role": "guide",
-      "endMs": 47162
+      "endMs": 40713
     },
     {
       "id": "echo-one-a",
-      "startMs": 48362,
+      "startMs": 41913,
       "text": "그래도",
       "role": "fan",
-      "endMs": 49162,
+      "endMs": 42713,
       "pronunciation": "Geuraedo"
     },
     {
       "id": "echo-one-b",
-      "startMs": 50162,
+      "startMs": 43713,
       "text": "내 손",
       "role": "fan",
-      "endMs": 50962,
+      "endMs": 44513,
       "pronunciation": "Nae son"
     },
     {
       "id": "echo-one-c",
-      "startMs": 55762,
+      "startMs": 49313,
       "text": "If so",
       "role": "fan",
-      "endMs": 56562
+      "endMs": 50113
     },
     {
       "id": "echo-one-d",
-      "startMs": 57562,
+      "startMs": 51113,
       "text": "Let's go",
       "role": "fan",
-      "endMs": 58362
+      "endMs": 51913
     },
     {
       "id": "singalong-one",
-      "startMs": 61962,
+      "startMs": 55513,
       "text": "Oh",
       "role": "fan",
-      "endMs": 76462
+      "endMs": 70013
     },
     {
       "id": "break-one",
-      "startMs": 91562,
+      "startMs": 85113,
       "text": "함성!",
       "role": "fan",
-      "endMs": 93862,
+      "endMs": 87413,
       "pronunciation": "Cheer!"
     },
     {
       "id": "verse-two",
-      "startMs": 94962,
+      "startMs": 88513,
       "text": "Listen during the verse",
       "role": "guide",
-      "endMs": 97762
+      "endMs": 91313
     },
     {
       "id": "echo-two-ready",
-      "startMs": 106162,
+      "startMs": 99713,
       "text": "Echo the short phrases after the band",
       "role": "guide",
-      "endMs": 108862
+      "endMs": 102413
     },
     {
       "id": "echo-two-a",
-      "startMs": 110162,
+      "startMs": 103713,
       "text": "끝까지",
       "role": "fan",
-      "endMs": 110962,
+      "endMs": 104513,
       "pronunciation": "Kkeutkkaji"
     },
     {
       "id": "echo-two-b",
-      "startMs": 111962,
+      "startMs": 105513,
       "text": "같이",
       "role": "fan",
-      "endMs": 112762,
+      "endMs": 106313,
       "pronunciation": "Gachi"
     },
     {
       "id": "echo-two-c",
-      "startMs": 117562,
+      "startMs": 111113,
       "text": "If so",
       "role": "fan",
-      "endMs": 118362
+      "endMs": 111913
     },
     {
       "id": "echo-two-d",
-      "startMs": 119362,
+      "startMs": 112913,
       "text": "Let's go",
       "role": "fan",
-      "endMs": 120162
+      "endMs": 113713
     },
     {
       "id": "singalong-two",
-      "startMs": 123762,
+      "startMs": 117313,
       "text": "Oh",
       "role": "fan",
-      "endMs": 138262
+      "endMs": 131813
     },
     {
       "id": "bridge-listen",
-      "startMs": 152762,
+      "startMs": 146313,
       "text": "Listen through the bridge",
       "role": "guide",
-      "endMs": 155762
+      "endMs": 149313
     },
     {
       "id": "bridge-cheer",
-      "startMs": 166162,
+      "startMs": 159713,
       "text": "함성!",
       "role": "fan",
-      "endMs": 168562,
+      "endMs": 162113,
       "pronunciation": "Cheer!"
     },
     {
       "id": "final-singalong",
-      "startMs": 183762,
+      "startMs": 177313,
       "text": "Oh",
       "role": "fan",
-      "endMs": 212862
+      "endMs": 206413
     },
     {
       "id": "final-cheer",
-      "startMs": 213262,
+      "startMs": 206813,
       "text": "함성!",
       "role": "fan",
-      "endMs": 222762,
+      "endMs": 216313,
       "pronunciation": "Cheer!"
     },
     {
       "id": "outro",
-      "startMs": 222862,
+      "startMs": 216413,
       "text": "Great job, My Day!",
       "role": "guide",
-      "endMs": 225762
+      "endMs": 218000
     }
   ]
 }
