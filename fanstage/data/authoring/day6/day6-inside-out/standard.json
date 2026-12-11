@@ -7,66 +7,87 @@
     "originMs": null,
     "cues": [
       {
-        "id": "draft-estimated-01",
-        "startMs": 41200,
-        "endMs": 43000,
+        "id": "fan-01",
+        "startMs": 42626,
+        "endMs": 44127,
+        "text": "I can't stop it",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 44503,
+        "endMs": 45712,
         "text": "Inside out",
         "role": "fan"
       },
       {
-        "id": "draft-observed-02",
-        "startMs": 44900,
-        "endMs": 46700,
+        "id": "fan-03",
+        "startMs": 48215,
+        "endMs": 49424,
         "text": "Upside down",
         "role": "fan"
       },
       {
-        "id": "draft-estimated-03",
-        "startMs": 48600,
-        "endMs": 50400,
-        "text": "후렴 함께 외치기",
+        "id": "fan-04",
+        "startMs": 52010,
+        "endMs": 53262,
+        "text": "Get it out",
         "role": "fan"
       },
       {
-        "id": "draft-estimated-04",
-        "startMs": 97200,
-        "endMs": 99000,
+        "id": "fan-05",
+        "startMs": 55806,
+        "endMs": 58934,
+        "text": "Time is now\n가 보자고 Okay",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 95596,
+        "endMs": 96972,
+        "text": "I should say it",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 97431,
+        "endMs": 98682,
         "text": "Inside out",
         "role": "fan"
       },
       {
-        "id": "draft-estimated-05",
-        "startMs": 101000,
-        "endMs": 102800,
+        "id": "fan-08",
+        "startMs": 101143,
+        "endMs": 102352,
         "text": "Upside down",
         "role": "fan"
       },
       {
-        "id": "draft-estimated-06",
-        "startMs": 104800,
-        "endMs": 106600,
-        "text": "후렴 함께 외치기",
+        "id": "fan-09",
+        "startMs": 104938,
+        "endMs": 106189,
+        "text": "Get it out",
         "role": "fan"
       },
       {
-        "id": "draft-estimated-07",
-        "startMs": 149000,
-        "endMs": 150800,
-        "text": "Inside out",
+        "id": "fan-10",
+        "startMs": 108734,
+        "endMs": 111820,
+        "text": "Time is now\n가 보자고 Okay",
         "role": "fan"
       },
       {
-        "id": "draft-estimated-08",
-        "startMs": 152800,
-        "endMs": 154600,
-        "text": "Upside down",
+        "id": "fan-11",
+        "startMs": 152152,
+        "endMs": 153403,
+        "text": "Get it out",
         "role": "fan"
       },
       {
-        "id": "draft-estimated-09",
-        "startMs": 156600,
-        "endMs": 158400,
-        "text": "후렴 함께 외치기",
+        "id": "fan-12",
+        "startMs": 155947,
+        "endMs": 159117,
+        "text": "Time is now\n가 보자고 Okay",
         "role": "fan"
       }
     ]
