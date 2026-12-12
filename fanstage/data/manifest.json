@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 14,
+  "version": 15,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -115,7 +115,7 @@
     },
     {
       "id": "idid-fly",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/idid/fly.json"
     },
     {
