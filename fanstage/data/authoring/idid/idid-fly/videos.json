@@ -4,9 +4,262 @@
   "videos": {
     "fcfv_p_NWx8": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 158000,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "233713d9-3932-4536-b20d-e1d77cd550d1",
+            "startMs": 3047,
+            "text": "함성",
+            "role": "fan",
+            "endMs": 10091
+          },
+          {
+            "id": "f6b95cf8-b82e-45a5-aa55-c78354d53f1a",
+            "startMs": 13808,
+            "text": "아이딧",
+            "role": "fan",
+            "endMs": 14941
+          },
+          {
+            "id": "da2001f6-4321-4612-ba4c-04b1ae0fb2c0",
+            "startMs": 18514,
+            "text": "Right away!",
+            "role": "fan",
+            "endMs": 19684
+          },
+          {
+            "id": "analysis-893ac234709a4ecdb6e1ea8c9f9d4c1d-8f56e3f184ff4aa9883b6b88d4a967cd-local-0004",
+            "startMs": 23873,
+            "text": "ASAP",
+            "role": "fan",
+            "endMs": 24666
+          },
+          {
+            "id": "c30fda86-d7ac-4dfd-b151-f51b4cd59541",
+            "startMs": 26254,
+            "text": "topline",
+            "role": "fan",
+            "endMs": 27073
+          },
+          {
+            "id": "ce08ab81-3c4c-4fe5-b739-14a5a29a7aee",
+            "startMs": 28043,
+            "text": "아이딧",
+            "role": "fan",
+            "endMs": 29154
+          },
+          {
+            "id": "3865f125-33aa-4185-ac34-9a446034ccd5",
+            "startMs": 35712,
+            "text": "함성",
+            "role": "fan",
+            "endMs": 39115
+          },
+          {
+            "id": "34226f71-cacb-4bc0-8364-a231bc7e606a",
+            "startMs": 43009,
+            "text": "give it up",
+            "role": "fan",
+            "endMs": 43824
+          },
+          {
+            "id": "analysis-893ac234709a4ecdb6e1ea8c9f9d4c1d-8f56e3f184ff4aa9883b6b88d4a967cd-local-0014",
+            "startMs": 45386,
+            "text": "zip it up",
+            "role": "fan",
+            "endMs": 46142
+          },
+          {
+            "id": "analysis-893ac234709a4ecdb6e1ea8c9f9d4c1d-8f56e3f184ff4aa9883b6b88d4a967cd-local-0016",
+            "startMs": 50869,
+            "text": "fly",
+            "role": "fan",
+            "endMs": 51752
+          },
+          {
+            "id": "d1dcbbaf-464d-4db0-9a49-94de67ea6f65",
+            "startMs": 55680,
+            "text": "Glide",
+            "role": "fan",
+            "endMs": 56526
+          },
+          {
+            "id": "f161a507-36b8-4fc2-82cc-a06f6644a263",
+            "startMs": 60437,
+            "text": "Hey Hey Hey Hey",
+            "role": "fan",
+            "endMs": 62701
+          },
+          {
+            "id": "analysis-893ac234709a4ecdb6e1ea8c9f9d4c1d-8f56e3f184ff4aa9883b6b88d4a967cd-local-0020",
+            "startMs": 65290,
+            "text": "fly",
+            "role": "fan",
+            "endMs": 66124
+          },
+          {
+            "id": "analysis-893ac234709a4ecdb6e1ea8c9f9d4c1d-8f56e3f184ff4aa9883b6b88d4a967cd-local-0021",
+            "startMs": 73181,
+            "text": "get this started",
+            "role": "fan",
+            "endMs": 74711
+          },
+          {
+            "id": "753a2e5a-0f05-40ac-b708-a408025cb02f",
+            "startMs": 77811,
+            "text": "get this started",
+            "role": "fan",
+            "endMs": 79311
+          },
+          {
+            "id": "0955d5ce-b7db-4d18-85b5-dbcf4bb1004e",
+            "startMs": 79393,
+            "text": "함성",
+            "role": "fan",
+            "endMs": 81093
+          },
+          {
+            "id": "d725dba3-bbc6-4db7-aaea-6883d42e475d",
+            "startMs": 89792,
+            "text": "Make it fresh",
+            "role": "fan",
+            "endMs": 90592
+          },
+          {
+            "id": "0f9be042-e185-4c8e-82ca-7e25a597d97d",
+            "startMs": 92249,
+            "text": "Far away",
+            "role": "fan",
+            "endMs": 93249
+          },
+          {
+            "id": "752dfe2f-0104-43b5-8380-2e185ae3b4dc",
+            "startMs": 95749,
+            "text": "Yeah~~",
+            "role": "fan",
+            "endMs": 97649
+          },
+          {
+            "id": "b53aae40-1b3f-4367-9b51-5c0c86985109",
+            "startMs": 102072,
+            "text": "함성",
+            "role": "fan",
+            "endMs": 102972
+          },
+          {
+            "id": "a0b71157-faa8-4236-b948-c591c3496678",
+            "startMs": 109472,
+            "text": "give it up",
+            "role": "fan",
+            "endMs": 110272
+          },
+          {
+            "id": "34be12ac-7a57-47fc-bca0-5177da28e40b",
+            "startMs": 111672,
+            "text": "zip it up",
+            "role": "fan",
+            "endMs": 112472
+          },
+          {
+            "id": "de89e4e6-b1a8-4d12-9155-b050cfe71ea0",
+            "startMs": 117572,
+            "text": "fly",
+            "role": "fan",
+            "endMs": 118172
+          },
+          {
+            "id": "0a74daa9-7e45-4f17-8662-357a53e16e00",
+            "startMs": 122172,
+            "text": "Glide",
+            "role": "fan",
+            "endMs": 123108
+          },
+          {
+            "id": "3d201f22-ba0e-45bd-8395-fd5a3debf0d8",
+            "startMs": 126954,
+            "text": "Hey Hey Hey Hey",
+            "role": "fan",
+            "endMs": 129154
+          },
+          {
+            "id": "a0a3a36b-ce28-4854-8153-c6cca0c0b650",
+            "startMs": 131825,
+            "text": "fly",
+            "role": "fan",
+            "endMs": 132425
+          },
+          {
+            "id": "4cacb916-4922-4c3b-b221-36561748d81a",
+            "startMs": 136184,
+            "text": "장용훈",
+            "role": "fan",
+            "endMs": 137284
+          },
+          {
+            "id": "6707442e-2119-4ca6-a8e3-34f25aa46de0",
+            "startMs": 137364,
+            "text": "김민재",
+            "role": "fan",
+            "endMs": 138364
+          },
+          {
+            "id": "e41b486a-a419-4558-9bca-5579fe2e6c2e",
+            "startMs": 138464,
+            "text": "박원빈",
+            "role": "fan",
+            "endMs": 139664
+          },
+          {
+            "id": "7608b052-685b-4975-b3a6-4a6e48c97b02",
+            "startMs": 139764,
+            "text": "추유찬",
+            "role": "fan",
+            "endMs": 140964
+          },
+          {
+            "id": "71fcbfb6-a0a3-496d-abb1-65114769e30f",
+            "startMs": 141064,
+            "text": "박성현",
+            "role": "fan",
+            "endMs": 141964
+          },
+          {
+            "id": "60293592-9d6d-4d98-9a43-99b309818174",
+            "startMs": 142064,
+            "text": "백준혁",
+            "role": "fan",
+            "endMs": 143164
+          },
+          {
+            "id": "ec66fd96-de5f-4aa5-9306-d4d5fde64032",
+            "startMs": 143264,
+            "text": "정세민",
+            "role": "fan",
+            "endMs": 144364
+          },
+          {
+            "id": "f84a8de4-e971-4d14-b353-9a92e6bd12a3",
+            "startMs": 144464,
+            "text": "아이딧",
+            "role": "fan",
+            "endMs": 145764
+          },
+          {
+            "id": "ac486f3f-4ef2-4c0b-ab1e-b8a61418a13e",
+            "startMs": 153945,
+            "text": "get this started",
+            "role": "fan",
+            "endMs": 155245
+          },
+          {
+            "id": "af9fee72-5c5e-4916-bc5e-528a7d1d8f04",
+            "startMs": 155345,
+            "text": "함성",
+            "role": "fan",
+            "endMs": 158000
+          }
+        ]
       }
     }
   }
