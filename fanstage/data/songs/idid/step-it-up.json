@@ -1,6 +1,6 @@
 {
   "id": "idid-step-it-up",
-  "revision": 3,
+  "revision": 4,
   "artistID": "idid",
   "title": "STEP IT UP",
   "durationMs": 143000,
@@ -19,9 +19,16 @@
     {
       "id": "cue-4f69c383-7ba9-4461-b845-d093852a8ac5",
       "startMs": 18465,
-      "text": "까지 Ho!",
+      "text": "까지",
       "role": "fan",
-      "endMs": 21115
+      "endMs": 19738
+    },
+    {
+      "id": "363fef3c-4216-4e0d-bb6f-6b4442e11bba",
+      "startMs": 19896,
+      "text": "Ho!",
+      "role": "fan",
+      "endMs": 21008
     },
     {
       "id": "cue-db5b4249-6cdf-4b77-98e5-79ef642fd6a8",
