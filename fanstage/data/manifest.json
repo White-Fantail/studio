@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 12,
+  "version": 13,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "id": "idid-step-it-up",
-      "revision": 2,
+      "revision": 3,
       "path": "songs/idid/step-it-up.json"
     },
     {

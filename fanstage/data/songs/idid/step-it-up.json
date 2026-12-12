@@ -1,12 +1,202 @@
 {
   "id": "idid-step-it-up",
-  "revision": 2,
+  "revision": 3,
   "artistID": "idid",
   "title": "STEP IT UP",
-  "durationMs": 0,
-  "youtubeID": "rr4gKSjmh9Q",
-  "kind": "guide",
-  "note": "Official music or performance video. Original cheering guide available separately; scored timing chart awaits review against this exact playback source.",
-  "cues": [],
-  "guideYoutubeID": "2iqrLNuo3Ro"
+  "durationMs": 143000,
+  "youtubeID": "GYaG2f_rYLg",
+  "kind": "chant",
+  "guideYoutubeID": "2iqrLNuo3Ro",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "cue-b175a46e-e639-4f8e-869b-766c5cef9fca",
+      "startMs": 15963,
+      "text": "Mixin",
+      "role": "fan",
+      "endMs": 17151
+    },
+    {
+      "id": "cue-4f69c383-7ba9-4461-b845-d093852a8ac5",
+      "startMs": 18465,
+      "text": "까지 Ho!",
+      "role": "fan",
+      "endMs": 21115
+    },
+    {
+      "id": "cue-db5b4249-6cdf-4b77-98e5-79ef642fd6a8",
+      "startMs": 24371,
+      "text": "Whoa!",
+      "role": "fan",
+      "endMs": 25664
+    },
+    {
+      "id": "cue-32a342ea-5ea7-4557-8e97-6c4f206d5464",
+      "startMs": 26974,
+      "text": "Whoa!",
+      "role": "fan",
+      "endMs": 28364
+    },
+    {
+      "id": "cue-97137a63-812f-4cb5-ae92-cbed76b20c0e",
+      "startMs": 29610,
+      "text": "Whoa!",
+      "role": "fan",
+      "endMs": 30747
+    },
+    {
+      "id": "cue-58d6fbb9-88ff-4029-bfb3-6e245a2bcc1e",
+      "startMs": 44291,
+      "text": "Listen up",
+      "role": "fan",
+      "endMs": 45226
+    },
+    {
+      "id": "cue-a45804bf-bb55-47cb-8d1d-202faa84b41e",
+      "startMs": 47232,
+      "text": "Guessin!",
+      "role": "fan",
+      "endMs": 48516
+    },
+    {
+      "id": "cue-29e54ae5-307d-425e-ab37-9b2d8a95d669",
+      "startMs": 49815,
+      "text": "넘지",
+      "role": "fan",
+      "endMs": 51057
+    },
+    {
+      "id": "cue-ab054493-a5ab-4cc1-a7ca-07a823f48e2f",
+      "startMs": 51131,
+      "text": "Ho!",
+      "role": "fan",
+      "endMs": 52326
+    },
+    {
+      "id": "cue-cbf062f3-4b7c-4826-8e7a-331616a01e28",
+      "startMs": 56022,
+      "text": "Step, step, step, step it",
+      "role": "fan",
+      "endMs": 58896
+    },
+    {
+      "id": "cue-aaa76559-d9c5-45ad-b392-f6a4dad7a500",
+      "startMs": 61305,
+      "text": "Step, step, step, step it",
+      "role": "fan",
+      "endMs": 64262
+    },
+    {
+      "id": "cue-34c77370-6e4d-4f9d-a443-c36dd07270db",
+      "startMs": 68166,
+      "text": "Follow",
+      "role": "fan",
+      "endMs": 69480
+    },
+    {
+      "id": "cue-1a054899-ec35-497b-b4bc-02ea4ef4a7f2",
+      "startMs": 70718,
+      "text": "위험",
+      "role": "fan",
+      "endMs": 72024
+    },
+    {
+      "id": "cue-93799e06-58c6-4db6-8c21-75599b578d09",
+      "startMs": 75309,
+      "text": "제한 따윈 없지",
+      "role": "fan",
+      "endMs": 77476
+    },
+    {
+      "id": "cue-a8e09a9a-2abd-495c-9c2a-8b263b54b664",
+      "startMs": 79545,
+      "text": "우린 Never don't stop",
+      "role": "fan",
+      "endMs": 81362
+    },
+    {
+      "id": "cue-99692373-900f-41ec-bea6-a548c158ebea",
+      "startMs": 93556,
+      "text": "없어 No way",
+      "role": "fan",
+      "endMs": 95273
+    },
+    {
+      "id": "cue-f5c0118d-c594-4561-9dd9-55b85a02949c",
+      "startMs": 106864,
+      "text": "Wait a minute",
+      "role": "fan",
+      "endMs": 107939
+    },
+    {
+      "id": "cue-9b9a8bc5-9de8-4f68-9150-dcd9b122729f",
+      "startMs": 109810,
+      "text": "Guessin",
+      "role": "fan",
+      "endMs": 110898
+    },
+    {
+      "id": "cue-83b3230e-b8b4-40e6-8731-3de64ac62b19",
+      "startMs": 112411,
+      "text": "넘지",
+      "role": "fan",
+      "endMs": 113453
+    },
+    {
+      "id": "cue-f2f704ed-f05a-4ac2-9be4-00cf92be15f0",
+      "startMs": 113727,
+      "text": "Ho!",
+      "role": "fan",
+      "endMs": 114883
+    },
+    {
+      "id": "draft-observed-01",
+      "startMs": 118665,
+      "text": "Step, step, step, step it!",
+      "role": "fan",
+      "endMs": 121308
+    },
+    {
+      "id": "cue-726b57d1-49dd-4ac5-9a1b-8f43adae9fe9",
+      "startMs": 118668,
+      "text": "Step, step, step, step it",
+      "role": "fan",
+      "endMs": 121237
+    },
+    {
+      "id": "cue-c0ab9839-afd9-407e-8569-d78fbb8fd2b8",
+      "startMs": 123902,
+      "text": "Step, step, step, step it",
+      "role": "fan",
+      "endMs": 126652
+    },
+    {
+      "id": "cue-971f6445-98cc-4d7b-8e68-00c9606da245",
+      "startMs": 128831,
+      "text": "따라갈게 아이딧",
+      "role": "fan",
+      "endMs": 131168
+    },
+    {
+      "id": "cue-f15b9c94-78b5-4862-bd09-fea097983b00",
+      "startMs": 131495,
+      "text": "시작됬어 아이딧",
+      "role": "fan",
+      "endMs": 133830
+    },
+    {
+      "id": "cue-b2cbdc3b-ab05-4809-9762-3422c741df24",
+      "startMs": 134017,
+      "text": "Step it up 아이딧",
+      "role": "fan",
+      "endMs": 136420
+    },
+    {
+      "id": "cue-d157fc50-dbe9-4912-8c52-fa5835931ec7",
+      "startMs": 139227,
+      "text": "함성",
+      "role": "fan",
+      "endMs": 143000
+    }
+  ]
 }
