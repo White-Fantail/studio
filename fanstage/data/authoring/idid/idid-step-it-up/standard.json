@@ -1,206 +1,206 @@
 {
   "schemaVersion": 1,
   "standard": {
-    "sourceVideoID": "GYaG2f_rYLg",
-    "sourceDurationMs": 143000,
-    "sourceKind": "legacy",
+    "sourceVideoID": "2iqrLNuo3Ro",
+    "sourceDurationMs": 165651,
+    "sourceKind": "official-guide",
     "originMs": null,
     "cues": [
       {
         "id": "cue-b175a46e-e639-4f8e-869b-766c5cef9fca",
         "startMs": 15963,
+        "endMs": 17151,
         "text": "Mixin",
-        "role": "fan",
-        "endMs": 17151
+        "role": "fan"
       },
       {
         "id": "cue-4f69c383-7ba9-4461-b845-d093852a8ac5",
         "startMs": 18465,
+        "endMs": 19738,
         "text": "까지",
-        "role": "fan",
-        "endMs": 19738
+        "role": "fan"
       },
       {
         "id": "363fef3c-4216-4e0d-bb6f-6b4442e11bba",
         "startMs": 19896,
+        "endMs": 21008,
         "text": "Ho!",
-        "role": "fan",
-        "endMs": 21008
+        "role": "fan"
       },
       {
         "id": "cue-db5b4249-6cdf-4b77-98e5-79ef642fd6a8",
         "startMs": 24371,
+        "endMs": 25664,
         "text": "Whoa!",
-        "role": "fan",
-        "endMs": 25664
+        "role": "fan"
       },
       {
         "id": "cue-32a342ea-5ea7-4557-8e97-6c4f206d5464",
         "startMs": 26974,
+        "endMs": 28364,
         "text": "Whoa!",
-        "role": "fan",
-        "endMs": 28364
+        "role": "fan"
       },
       {
         "id": "cue-97137a63-812f-4cb5-ae92-cbed76b20c0e",
         "startMs": 29610,
+        "endMs": 30747,
         "text": "Whoa!",
-        "role": "fan",
-        "endMs": 30747
+        "role": "fan"
       },
       {
         "id": "cue-58d6fbb9-88ff-4029-bfb3-6e245a2bcc1e",
         "startMs": 44291,
+        "endMs": 45226,
         "text": "Listen up",
-        "role": "fan",
-        "endMs": 45226
+        "role": "fan"
       },
       {
         "id": "cue-a45804bf-bb55-47cb-8d1d-202faa84b41e",
         "startMs": 47232,
+        "endMs": 48516,
         "text": "Guessin!",
-        "role": "fan",
-        "endMs": 48516
+        "role": "fan"
       },
       {
         "id": "cue-29e54ae5-307d-425e-ab37-9b2d8a95d669",
         "startMs": 49815,
+        "endMs": 51057,
         "text": "넘지",
-        "role": "fan",
-        "endMs": 51057
+        "role": "fan"
       },
       {
         "id": "cue-ab054493-a5ab-4cc1-a7ca-07a823f48e2f",
         "startMs": 51131,
+        "endMs": 52326,
         "text": "Ho!",
-        "role": "fan",
-        "endMs": 52326
+        "role": "fan"
       },
       {
         "id": "cue-cbf062f3-4b7c-4826-8e7a-331616a01e28",
         "startMs": 56022,
+        "endMs": 58896,
         "text": "Step, step, step, step it",
-        "role": "fan",
-        "endMs": 58896
+        "role": "fan"
       },
       {
         "id": "cue-aaa76559-d9c5-45ad-b392-f6a4dad7a500",
         "startMs": 61305,
+        "endMs": 64262,
         "text": "Step, step, step, step it",
-        "role": "fan",
-        "endMs": 64262
+        "role": "fan"
       },
       {
         "id": "cue-34c77370-6e4d-4f9d-a443-c36dd07270db",
         "startMs": 68166,
+        "endMs": 69480,
         "text": "Follow",
-        "role": "fan",
-        "endMs": 69480
+        "role": "fan"
       },
       {
         "id": "cue-1a054899-ec35-497b-b4bc-02ea4ef4a7f2",
         "startMs": 70718,
+        "endMs": 72024,
         "text": "위험",
-        "role": "fan",
-        "endMs": 72024
+        "role": "fan"
       },
       {
         "id": "cue-93799e06-58c6-4db6-8c21-75599b578d09",
         "startMs": 75309,
+        "endMs": 77476,
         "text": "제한 따윈 없지",
-        "role": "fan",
-        "endMs": 77476
+        "role": "fan"
       },
       {
         "id": "cue-a8e09a9a-2abd-495c-9c2a-8b263b54b664",
         "startMs": 79545,
+        "endMs": 81362,
         "text": "우린 Never don't stop",
-        "role": "fan",
-        "endMs": 81362
+        "role": "fan"
       },
       {
         "id": "cue-99692373-900f-41ec-bea6-a548c158ebea",
         "startMs": 93556,
+        "endMs": 95273,
         "text": "없어 No way",
-        "role": "fan",
-        "endMs": 95273
+        "role": "fan"
       },
       {
         "id": "cue-f5c0118d-c594-4561-9dd9-55b85a02949c",
         "startMs": 106864,
+        "endMs": 107939,
         "text": "Wait a minute",
-        "role": "fan",
-        "endMs": 107939
+        "role": "fan"
       },
       {
         "id": "cue-9b9a8bc5-9de8-4f68-9150-dcd9b122729f",
         "startMs": 109810,
+        "endMs": 110898,
         "text": "Guessin",
-        "role": "fan",
-        "endMs": 110898
+        "role": "fan"
       },
       {
         "id": "cue-83b3230e-b8b4-40e6-8731-3de64ac62b19",
         "startMs": 112411,
+        "endMs": 113453,
         "text": "넘지",
-        "role": "fan",
-        "endMs": 113453
+        "role": "fan"
       },
       {
         "id": "cue-f2f704ed-f05a-4ac2-9be4-00cf92be15f0",
         "startMs": 113727,
+        "endMs": 114883,
         "text": "Ho!",
-        "role": "fan",
-        "endMs": 114883
+        "role": "fan"
       },
       {
         "id": "draft-observed-01",
         "startMs": 118665,
+        "endMs": 121308,
         "text": "Step, step, step, step it!",
-        "role": "fan",
-        "endMs": 121308
+        "role": "fan"
       },
       {
         "id": "cue-726b57d1-49dd-4ac5-9a1b-8f43adae9fe9",
         "startMs": 118668,
+        "endMs": 121237,
         "text": "Step, step, step, step it",
-        "role": "fan",
-        "endMs": 121237
+        "role": "fan"
       },
       {
         "id": "cue-c0ab9839-afd9-407e-8569-d78fbb8fd2b8",
         "startMs": 123902,
+        "endMs": 126652,
         "text": "Step, step, step, step it",
-        "role": "fan",
-        "endMs": 126652
+        "role": "fan"
       },
       {
         "id": "cue-971f6445-98cc-4d7b-8e68-00c9606da245",
         "startMs": 128831,
+        "endMs": 131168,
         "text": "따라갈게 아이딧",
-        "role": "fan",
-        "endMs": 131168
+        "role": "fan"
       },
       {
         "id": "cue-f15b9c94-78b5-4862-bd09-fea097983b00",
         "startMs": 131495,
+        "endMs": 133830,
         "text": "시작됬어 아이딧",
-        "role": "fan",
-        "endMs": 133830
+        "role": "fan"
       },
       {
         "id": "cue-b2cbdc3b-ab05-4809-9762-3422c741df24",
         "startMs": 134017,
+        "endMs": 136420,
         "text": "Step it up 아이딧",
-        "role": "fan",
-        "endMs": 136420
+        "role": "fan"
       },
       {
         "id": "cue-d157fc50-dbe9-4912-8c52-fa5835931ec7",
         "startMs": 139227,
+        "endMs": 143000,
         "text": "함성",
-        "role": "fan",
-        "endMs": 143000
+        "role": "fan"
       }
     ]
   }
