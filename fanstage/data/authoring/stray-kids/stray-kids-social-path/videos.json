@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "selectedVideo": "M0c04xfBtyc",
+  "videos": {
+    "M0c04xfBtyc": {
+      "chart": {
+        "durationMs": 0,
+        "kind": "guide",
+        "cues": []
+      }
+    }
+  }
+}

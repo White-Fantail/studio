@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "selectedVideo": "ivijoIfhl0o",
+  "videos": {
+    "ivijoIfhl0o": {
+      "chart": {
+        "durationMs": 0,
+        "kind": "guide",
+        "cues": []
+      }
+    }
+  }
+}

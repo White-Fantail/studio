@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "selectedVideo": "RKJvo6fAMmg",
+  "videos": {
+    "RKJvo6fAMmg": {
+      "chart": {
+        "durationMs": 0,
+        "kind": "guide",
+        "cues": []
+      }
+    }
+  }
+}

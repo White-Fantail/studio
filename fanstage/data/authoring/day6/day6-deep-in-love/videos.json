@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "selectedVideo": "hexhlTrB6WE",
+  "videos": {
+    "hexhlTrB6WE": {
+      "chart": {
+        "durationMs": 0,
+        "kind": "guide",
+        "cues": []
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "selectedVideo": "E8i32NXMxnc",
+  "videos": {
+    "E8i32NXMxnc": {
+      "chart": {
+        "durationMs": 0,
+        "kind": "guide",
+        "cues": []
+      }
+    }
+  }
+}

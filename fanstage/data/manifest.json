@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 16,
+  "version": 17,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -122,6 +122,381 @@
       "id": "idid-attention",
       "revision": 1,
       "path": "songs/idid/attention.json"
+    },
+    {
+      "id": "day6-i-like-you",
+      "revision": 1,
+      "path": "songs/day6/i-like-you.json"
+    },
+    {
+      "id": "day6-shoot-me",
+      "revision": 1,
+      "path": "songs/day6/shoot-me.json"
+    },
+    {
+      "id": "day6-sweet-chaos",
+      "revision": 1,
+      "path": "songs/day6/sweet-chaos.json"
+    },
+    {
+      "id": "day6-days-gone-by",
+      "revision": 1,
+      "path": "songs/day6/days-gone-by.json"
+    },
+    {
+      "id": "day6-time-of-our-life",
+      "revision": 1,
+      "path": "songs/day6/time-of-our-life.json"
+    },
+    {
+      "id": "day6-dance-dance",
+      "revision": 1,
+      "path": "songs/day6/dance-dance.json"
+    },
+    {
+      "id": "day6-congratulations",
+      "revision": 1,
+      "path": "songs/day6/congratulations.json"
+    },
+    {
+      "id": "day6-say-wow",
+      "revision": 1,
+      "path": "songs/day6/say-wow.json"
+    },
+    {
+      "id": "day6-how-can-i-say",
+      "revision": 1,
+      "path": "songs/day6/how-can-i-say.json"
+    },
+    {
+      "id": "day6-i-wait",
+      "revision": 1,
+      "path": "songs/day6/i-wait.json"
+    },
+    {
+      "id": "day6-help-me-rock-and-roll",
+      "revision": 1,
+      "path": "songs/day6/help-me-rock-and-roll.json"
+    },
+    {
+      "id": "day6-first-time",
+      "revision": 1,
+      "path": "songs/day6/first-time.json"
+    },
+    {
+      "id": "day6-she-smiled",
+      "revision": 1,
+      "path": "songs/day6/she-smiled.json"
+    },
+    {
+      "id": "day6-better-better",
+      "revision": 1,
+      "path": "songs/day6/better-better.json"
+    },
+    {
+      "id": "day6-deep-in-love",
+      "revision": 1,
+      "path": "songs/day6/deep-in-love.json"
+    },
+    {
+      "id": "day6-warning",
+      "revision": 1,
+      "path": "songs/day6/warning.json"
+    },
+    {
+      "id": "day6-im-serious",
+      "revision": 1,
+      "path": "songs/day6/im-serious.json"
+    },
+    {
+      "id": "day6-talking-to",
+      "revision": 1,
+      "path": "songs/day6/talking-to.json"
+    },
+    {
+      "id": "day6-121u",
+      "revision": 1,
+      "path": "songs/day6/121u.json"
+    },
+    {
+      "id": "day6-feeling-good",
+      "revision": 1,
+      "path": "songs/day6/feeling-good.json"
+    },
+    {
+      "id": "day6-only",
+      "revision": 1,
+      "path": "songs/day6/only.json"
+    },
+    {
+      "id": "day6-shxtty-game",
+      "revision": 1,
+      "path": "songs/day6/shxtty-game.json"
+    },
+    {
+      "id": "day6-so-cool",
+      "revision": 1,
+      "path": "songs/day6/so-cool.json"
+    },
+    {
+      "id": "day6-wanna-go-back",
+      "revision": 1,
+      "path": "songs/day6/wanna-go-back.json"
+    },
+    {
+      "id": "day6-not-fine",
+      "revision": 1,
+      "path": "songs/day6/not-fine.json"
+    },
+    {
+      "id": "day6-love-me-or-leave-me",
+      "revision": 1,
+      "path": "songs/day6/love-me-or-leave-me.json"
+    },
+    {
+      "id": "day6-happy",
+      "revision": 1,
+      "path": "songs/day6/happy.json"
+    },
+    {
+      "id": "day6-disco-day",
+      "revision": 1,
+      "path": "songs/day6/disco-day.json"
+    },
+    {
+      "id": "day6-the-power-of-love",
+      "revision": 1,
+      "path": "songs/day6/the-power-of-love.json"
+    },
+    {
+      "id": "day6-marathon",
+      "revision": 1,
+      "path": "songs/day6/marathon.json"
+    },
+    {
+      "id": "day6-zombie",
+      "revision": 1,
+      "path": "songs/day6/zombie.json"
+    },
+    {
+      "id": "day6-you-were-beautiful",
+      "revision": 1,
+      "path": "songs/day6/you-were-beautiful.json"
+    },
+    {
+      "id": "day6-letting-go",
+      "revision": 1,
+      "path": "songs/day6/letting-go.json"
+    },
+    {
+      "id": "day6-i-smile",
+      "revision": 1,
+      "path": "songs/day6/i-smile.json"
+    },
+    {
+      "id": "day6-you-make-me",
+      "revision": 1,
+      "path": "songs/day6/you-make-me.json"
+    },
+    {
+      "id": "day6-afraid",
+      "revision": 1,
+      "path": "songs/day6/afraid.json"
+    },
+    {
+      "id": "day6-so-lets-love",
+      "revision": 1,
+      "path": "songs/day6/so-lets-love.json"
+    },
+    {
+      "id": "day6-our-season",
+      "revision": 1,
+      "path": "songs/day6/our-season.json"
+    },
+    {
+      "id": "day6-somehow",
+      "revision": 1,
+      "path": "songs/day6/somehow.json"
+    },
+    {
+      "id": "day6-freely",
+      "revision": 1,
+      "path": "songs/day6/freely.json"
+    },
+    {
+      "id": "day6-best-part",
+      "revision": 1,
+      "path": "songs/day6/best-part.json"
+    },
+    {
+      "id": "stray-kids-yayaya",
+      "revision": 1,
+      "path": "songs/stray-kids/yayaya.json"
+    },
+    {
+      "id": "stray-kids-beware",
+      "revision": 1,
+      "path": "songs/stray-kids/beware.json"
+    },
+    {
+      "id": "stray-kids-spread-my-wings",
+      "revision": 1,
+      "path": "songs/stray-kids/spread-my-wings.json"
+    },
+    {
+      "id": "stray-kids-school-life",
+      "revision": 1,
+      "path": "songs/stray-kids/school-life.json"
+    },
+    {
+      "id": "stray-kids-my-pace",
+      "revision": 1,
+      "path": "songs/stray-kids/my-pace.json"
+    },
+    {
+      "id": "stray-kids-i-am-you",
+      "revision": 1,
+      "path": "songs/stray-kids/i-am-you.json"
+    },
+    {
+      "id": "stray-kids-miroh",
+      "revision": 1,
+      "path": "songs/stray-kids/miroh.json"
+    },
+    {
+      "id": "stray-kids-side-effects",
+      "revision": 1,
+      "path": "songs/stray-kids/side-effects.json"
+    },
+    {
+      "id": "stray-kids-double-knot",
+      "revision": 1,
+      "path": "songs/stray-kids/double-knot.json"
+    },
+    {
+      "id": "stray-kids-levanter",
+      "revision": 1,
+      "path": "songs/stray-kids/levanter.json"
+    },
+    {
+      "id": "stray-kids-easy",
+      "revision": 1,
+      "path": "songs/stray-kids/easy.json"
+    },
+    {
+      "id": "stray-kids-ex",
+      "revision": 1,
+      "path": "songs/stray-kids/ex.json"
+    },
+    {
+      "id": "stray-kids-the-view",
+      "revision": 1,
+      "path": "songs/stray-kids/the-view.json"
+    },
+    {
+      "id": "stray-kids-jjam",
+      "revision": 1,
+      "path": "songs/stray-kids/jjam.json"
+    },
+    {
+      "id": "stray-kids-divine",
+      "revision": 1,
+      "path": "songs/stray-kids/divine.json"
+    },
+    {
+      "id": "stray-kids-all-in",
+      "revision": 1,
+      "path": "songs/stray-kids/all-in.json"
+    },
+    {
+      "id": "stray-kids-scars",
+      "revision": 1,
+      "path": "songs/stray-kids/scars.json"
+    },
+    {
+      "id": "stray-kids-circus",
+      "revision": 1,
+      "path": "songs/stray-kids/circus.json"
+    },
+    {
+      "id": "stray-kids-the-sound",
+      "revision": 1,
+      "path": "songs/stray-kids/the-sound.json"
+    },
+    {
+      "id": "stray-kids-social-path",
+      "revision": 1,
+      "path": "songs/stray-kids/social-path.json"
+    },
+    {
+      "id": "stray-kids-giant",
+      "revision": 1,
+      "path": "songs/stray-kids/giant.json"
+    },
+    {
+      "id": "stray-kids-hollow",
+      "revision": 1,
+      "path": "songs/stray-kids/hollow.json"
+    },
+    {
+      "id": "stray-kids-top-japanese",
+      "revision": 1,
+      "path": "songs/stray-kids/top-japanese.json"
+    },
+    {
+      "id": "stray-kids-my-pace-japanese",
+      "revision": 1,
+      "path": "songs/stray-kids/my-pace-japanese.json"
+    },
+    {
+      "id": "stray-kids-double-knot-japanese",
+      "revision": 1,
+      "path": "songs/stray-kids/double-knot-japanese.json"
+    },
+    {
+      "id": "stray-kids-levanter-japanese",
+      "revision": 1,
+      "path": "songs/stray-kids/levanter-japanese.json"
+    },
+    {
+      "id": "stray-kids-thunderous-japanese",
+      "revision": 1,
+      "path": "songs/stray-kids/thunderous-japanese.json"
+    },
+    {
+      "id": "stray-kids-maniac-japanese",
+      "revision": 1,
+      "path": "songs/stray-kids/maniac-japanese.json"
+    },
+    {
+      "id": "stray-kids-case-143-japanese",
+      "revision": 1,
+      "path": "songs/stray-kids/case-143-japanese.json"
+    },
+    {
+      "id": "stray-kids-super-bowl-japanese",
+      "revision": 1,
+      "path": "songs/stray-kids/super-bowl-japanese.json"
+    },
+    {
+      "id": "stray-kids-district-9",
+      "revision": 1,
+      "path": "songs/stray-kids/district-9.json"
+    },
+    {
+      "id": "stray-kids-get-cool",
+      "revision": 1,
+      "path": "songs/stray-kids/get-cool.json"
+    },
+    {
+      "id": "stray-kids-awkward-silence",
+      "revision": 1,
+      "path": "songs/stray-kids/awkward-silence.json"
+    },
+    {
+      "id": "stray-kids-hellevator",
+      "revision": 1,
+      "path": "songs/stray-kids/hellevator.json"
     }
   ]
 }
