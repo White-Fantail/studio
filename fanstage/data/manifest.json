@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 41,
+  "version": 42,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -95,7 +95,7 @@
     },
     {
       "id": "stray-kids-back-door",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/back-door.json"
     },
     {
