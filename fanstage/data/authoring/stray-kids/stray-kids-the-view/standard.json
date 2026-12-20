@@ -1,4 +1,228 @@
 {
   "schemaVersion": 1,
-  "standard": null
+  "standard": {
+    "sourceVideoID": "zd0VFYm-l6Y",
+    "sourceDurationMs": 209119,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 9343,
+        "endMs": 11378,
+        "text": "그 정도로 예뻐",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 18185,
+        "endMs": 20087,
+        "text": "갑갑한 맘도 없이 편해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 24291,
+        "endMs": 28061,
+        "text": "never ever let it go",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 33534,
+        "endMs": 36503,
+        "text": "(let's go)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 37538,
+        "endMs": 40807,
+        "text": "(yeah yeah)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 41642,
+        "endMs": 45112,
+        "text": "(right now right now)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 45979,
+        "endMs": 49416,
+        "text": "(right now)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 51285,
+        "endMs": 54955,
+        "text": "(eh eh)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 55689,
+        "endMs": 57357,
+        "text": "(공간!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 58191,
+        "endMs": 59526,
+        "text": "(들판!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 63864,
+        "endMs": 67501,
+        "text": "살랑살랑 부는 바람 따라 모두 떠났는지",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 70904,
+        "endMs": 72739,
+        "text": "샹들리에",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 81915,
+        "endMs": 84184,
+        "text": "Running on the field now",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 84184,
+        "endMs": 86286,
+        "text": "걱정 따윈 없이 나",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 94027,
+        "endMs": 97998,
+        "text": "never ever let it go",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 103470,
+        "endMs": 106206,
+        "text": "(let's go)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 107174,
+        "endMs": 110510,
+        "text": "(yeah yeah)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 111278,
+        "endMs": 114815,
+        "text": "(right now right now)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 115582,
+        "endMs": 119119,
+        "text": "(right now)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 120220,
+        "endMs": 125092,
+        "text": "(eh eh)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 128662,
+        "endMs": 132966,
+        "text": "Nanana nanana",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 137471,
+        "endMs": 141208,
+        "text": "Nanana nanana",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 143110,
+        "endMs": 145646,
+        "text": "그때는",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 147547,
+        "endMs": 150817,
+        "text": "그때는",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 150817,
+        "endMs": 152953,
+        "text": "어지럽게 어질러진 머 머릿속에",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 152953,
+        "endMs": 155822,
+        "text": "먼지들이 스친 바람에 좀 날아가 저 저 멀리",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 160794,
+        "endMs": 162796,
+        "text": "I like The View right now",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 169236,
+        "endMs": 171772,
+        "text": "I like The View right now",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 177944,
+        "endMs": 190223,
+        "text": "(woah)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 190223,
+        "endMs": 194428,
+        "text": "(woah)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 194428,
+        "endMs": 198065,
+        "text": "어디로 가도 괜찮아",
+        "role": "fan"
+      }
+    ]
+  }
 }
