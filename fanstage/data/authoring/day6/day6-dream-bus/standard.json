@@ -7,38 +7,143 @@
     "originMs": null,
     "cues": [
       {
-        "id": "draft-landmark-01",
-        "startMs": 0,
-        "endMs": 3000,
-        "text": "함성!",
+        "id": "fan-01",
+        "startMs": 10969,
+        "endMs": 12638,
+        "text": "함성~~",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-02",
-        "startMs": 4000,
-        "endMs": 6000,
-        "text": "DAY6!",
+        "id": "fan-02",
+        "startMs": 14181,
+        "endMs": 15516,
+        "text": "데! 이! 식! 스!",
         "role": "fan"
       },
       {
-        "id": "draft-observed-03",
-        "startMs": 53000,
-        "endMs": 55400,
-        "text": "첫 후렴 함께 부르기 (팬 참여 확인)",
-        "role": "guide"
-      },
-      {
-        "id": "draft-landmark-04",
-        "startMs": 156000,
-        "endMs": 158000,
-        "text": "DAY6!",
+        "id": "fan-03",
+        "startMs": 49716,
+        "endMs": 50050,
+        "text": "(YES)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-05",
-        "startMs": 158000,
-        "endMs": 159200,
-        "text": "함성!",
+        "id": "fan-04",
+        "startMs": 52636,
+        "endMs": 56348,
+        "text": "난 계속 꿈을 꿔요",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 64273,
+        "endMs": 65482,
+        "text": "(흔들려도)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 66858,
+        "endMs": 68277,
+        "text": "(비틀대도)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 96430,
+        "endMs": 96763,
+        "text": "(YES)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 99349,
+        "endMs": 102978,
+        "text": "난 계속 꿈을 꿔요",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 110986,
+        "endMs": 112195,
+        "text": "(흔들려도)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 113572,
+        "endMs": 114781,
+        "text": "(비틀대도)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 118660,
+        "endMs": 120787,
+        "text": "I never wanna let go",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 121204,
+        "endMs": 123332,
+        "text": "I'll never ever let go",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 126168,
+        "endMs": 127085,
+        "text": "Dream on",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 131048,
+        "endMs": 131381,
+        "text": "(YES)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 133967,
+        "endMs": 137596,
+        "text": "난 계속 꿈을 꿔요",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 145604,
+        "endMs": 146813,
+        "text": "(흔들려도)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 148190,
+        "endMs": 149399,
+        "text": "(비틀대도)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 154571,
+        "endMs": 158533,
+        "text": "꿈을 놓지 않을 거예요",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 166333,
+        "endMs": 168502,
+        "text": "데! 이! 식! 스!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 169086,
+        "endMs": 170545,
+        "text": "함성~~",
         "role": "fan"
       }
     ]
