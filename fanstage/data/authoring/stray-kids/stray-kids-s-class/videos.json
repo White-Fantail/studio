@@ -4,9 +4,255 @@
   "videos": {
     "JsOOis4bBFg": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 210767,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 15294,
+            "endMs": 15394,
+            "text": "일으켰지",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 34580,
+            "endMs": 34780,
+            "text": "get back",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 37917,
+            "endMs": 38384,
+            "text": "Kick it kick it kick it",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 45724,
+            "endMs": 45925,
+            "text": "S-Class",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 47960,
+            "endMs": 48093,
+            "text": "First Class",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 49128,
+            "endMs": 49261,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 52831,
+            "endMs": 53032,
+            "text": "and night",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 55734,
+            "endMs": 56135,
+            "text": "so bright",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 62041,
+            "endMs": 62374,
+            "text": "That's me",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 67346,
+            "endMs": 67513,
+            "text": "Everyday",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 71584,
+            "endMs": 71717,
+            "text": "class는 특",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 72651,
+            "endMs": 72818,
+            "text": "빛깔 뻔쩍 빛깔 뻔쩍",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 82795,
+            "endMs": 82962,
+            "text": "특집",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 86031,
+            "endMs": 86131,
+            "text": "특실특실거리 독보적인 특징",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 88500,
+            "endMs": 88601,
+            "text": "두리번두리번 어중떠중 띡얍띡얍 보는 애들이",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 91003,
+            "endMs": 91403,
+            "text": "뻔찍뻔찍 빛나는 것들만 보면 달려 버릇이 no no",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 104149,
+            "endMs": 104350,
+            "text": "S-Class",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 106452,
+            "endMs": 106652,
+            "text": "First Class",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 107753,
+            "endMs": 107853,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 120532,
+            "endMs": 120733,
+            "text": "That's me",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 130075,
+            "endMs": 130142,
+            "text": "class는 특",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 131210,
+            "endMs": 131477,
+            "text": "빛깔 뻔쩍 빛깔 뻔쩍",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 147993,
+            "endMs": 148193,
+            "text": "STAY해 yeah",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 149228,
+            "endMs": 149495,
+            "text": "빛날 광에 사람인",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 154566,
+            "endMs": 154700,
+            "text": "Stray Kids야 뒤의 팀은 특수부대",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 158304,
+            "endMs": 158470,
+            "text": "특별 무대",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 160239,
+            "endMs": 160339,
+            "text": "없지 축제",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 162608,
+            "endMs": 163075,
+            "text": "고백 풀 때",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 164777,
+            "endMs": 164943,
+            "text": "특이한 건 특별해져",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 169481,
+            "endMs": 169581,
+            "text": "돌입하는 맥박",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 171483,
+            "endMs": 171951,
+            "text": "여기 모든 곳을 덮어",
+            "role": "fan"
+          },
+          {
+            "id": "fan-32",
+            "startMs": 184063,
+            "endMs": 184196,
+            "text": "Everyday",
+            "role": "fan"
+          },
+          {
+            "id": "fan-33",
+            "startMs": 188334,
+            "endMs": 188467,
+            "text": "class는 특",
+            "role": "fan"
+          },
+          {
+            "id": "fan-34",
+            "startMs": 189468,
+            "endMs": 189668,
+            "text": "빛깔 뻔쩍 빛깔 뻔쩍",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "3e1be1571365bfad0a393574472763f67a29bf0b23082933fcafcf2534ca530e",
+      "sync": {
+        "referenceMs": 15015,
+        "originMs": 15294,
+        "anchorCueID": "fan-01",
+        "points": []
       }
     }
   }
