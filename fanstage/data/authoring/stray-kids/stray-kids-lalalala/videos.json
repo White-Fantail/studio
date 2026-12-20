@@ -4,9 +4,199 @@
   "videos": {
     "dBDkYofMUs4": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 199552,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 15310,
+            "endMs": 16578,
+            "text": "(락)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 16311,
+            "endMs": 16578,
+            "text": "(락)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 17312,
+            "endMs": 18514,
+            "text": "(락)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 18180,
+            "endMs": 18514,
+            "text": "(락)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 19181,
+            "endMs": 20382,
+            "text": "(락)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 20115,
+            "endMs": 20382,
+            "text": "(락)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 22017,
+            "endMs": 22384,
+            "text": "(락)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 23385,
+            "endMs": 24453,
+            "text": "오키도키",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 25354,
+            "endMs": 26422,
+            "text": "도피도피",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 27256,
+            "endMs": 28424,
+            "text": "벌투성이",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 43605,
+            "endMs": 45140,
+            "text": "Lock lock unlock",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 64693,
+            "endMs": 71700,
+            "text": "(Lalalala la lalalala)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 72267,
+            "endMs": 73535,
+            "text": "가락 락락락",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 74136,
+            "endMs": 75771,
+            "text": "Lalalala",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 82945,
+            "endMs": 83479,
+            "text": "(몸몸)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 87049,
+            "endMs": 88517,
+            "text": "We gon' rock rock,",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 89251,
+            "endMs": 91153,
+            "text": "don't stop stop",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 94857,
+            "endMs": 96758,
+            "text": "걸어 lock 근심에 이 노래는 삼",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 96758,
+            "endMs": 99328,
+            "text": "머리 풀어 장르부터 즐거울 락",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 136031,
+            "endMs": 136965,
+            "text": "타파",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 140469,
+            "endMs": 144273,
+            "text": "Lalalala la lalalala",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 144706,
+            "endMs": 151880,
+            "text": "(Lalalala la lalalala)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 152247,
+            "endMs": 153515,
+            "text": "가락 락락락",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 154183,
+            "endMs": 155817,
+            "text": "Lalalala",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 168864,
+            "endMs": 169831,
+            "text": "here we go",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 169831,
+            "endMs": 171300,
+            "text": "Here we go",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "e26941b9c506fb5333ffb274698160f71aa23c3d9c9de748f7f62aa4358ff4b2",
+      "sync": {
+        "referenceMs": 18785,
+        "originMs": 15310,
+        "anchorCueID": "fan-01",
+        "points": []
       }
     }
   }

@@ -2,120 +2,190 @@
   "schemaVersion": 1,
   "standard": {
     "sourceVideoID": "GH3Y4iudff0",
-    "sourceDurationMs": 192081,
+    "sourceDurationMs": 192075,
     "sourceKind": "official-guide",
     "originMs": null,
     "cues": [
       {
-        "id": "draft-landmark-01",
-        "startMs": 14500,
-        "endMs": 15500,
-        "text": "두 번 응답",
+        "id": "fan-01",
+        "startMs": 18785,
+        "endMs": 20053,
+        "text": "(락)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-02",
-        "startMs": 16610,
-        "endMs": 17610,
-        "text": "두 번 응답",
+        "id": "fan-02",
+        "startMs": 19786,
+        "endMs": 20053,
+        "text": "(락)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-03",
-        "startMs": 18690,
-        "endMs": 19690,
-        "text": "두 번 응답",
+        "id": "fan-03",
+        "startMs": 20787,
+        "endMs": 21989,
+        "text": "(락)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-04",
-        "startMs": 20210,
-        "endMs": 21210,
-        "text": "짧게 응답",
+        "id": "fan-04",
+        "startMs": 21655,
+        "endMs": 21989,
+        "text": "(락)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-05",
-        "startMs": 63990,
-        "endMs": 64990,
-        "text": "후렴 교대 응답",
+        "id": "fan-05",
+        "startMs": 22656,
+        "endMs": 23857,
+        "text": "(락)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-06",
-        "startMs": 65960,
-        "endMs": 66960,
-        "text": "후렴 교대 응답",
+        "id": "fan-06",
+        "startMs": 23590,
+        "endMs": 23857,
+        "text": "(락)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-07",
-        "startMs": 67850,
-        "endMs": 68850,
-        "text": "후렴 교대 응답",
+        "id": "fan-07",
+        "startMs": 25492,
+        "endMs": 25859,
+        "text": "(락)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-08",
-        "startMs": 69850,
-        "endMs": 70850,
-        "text": "후렴 교대 응답",
+        "id": "fan-08",
+        "startMs": 26860,
+        "endMs": 27928,
+        "text": "오키도키",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-09",
-        "startMs": 79140,
-        "endMs": 80140,
-        "text": "문장 끝 응답",
+        "id": "fan-09",
+        "startMs": 28829,
+        "endMs": 29897,
+        "text": "도피도피",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-10",
-        "startMs": 87070,
-        "endMs": 88070,
-        "text": "문장 끝 응답",
+        "id": "fan-10",
+        "startMs": 30731,
+        "endMs": 31899,
+        "text": "벌투성이",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-11",
-        "startMs": 96870,
-        "endMs": 97870,
-        "text": "문장 끝 응답",
+        "id": "fan-11",
+        "startMs": 47080,
+        "endMs": 48615,
+        "text": "Lock lock unlock",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-12",
-        "startMs": 144180,
-        "endMs": 145180,
-        "text": "후렴 교대 응답",
+        "id": "fan-12",
+        "startMs": 68168,
+        "endMs": 75175,
+        "text": "(Lalalala la lalalala)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-13",
-        "startMs": 146170,
-        "endMs": 147170,
-        "text": "후렴 교대 응답",
+        "id": "fan-13",
+        "startMs": 75742,
+        "endMs": 77010,
+        "text": "가락 락락락",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-14",
-        "startMs": 147670,
-        "endMs": 148670,
-        "text": "후렴 교대 응답",
+        "id": "fan-14",
+        "startMs": 77611,
+        "endMs": 79246,
+        "text": "Lalalala",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-15",
-        "startMs": 149670,
-        "endMs": 150670,
-        "text": "후렴 교대 응답",
+        "id": "fan-15",
+        "startMs": 86420,
+        "endMs": 86954,
+        "text": "(몸몸)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-16",
-        "startMs": 167180,
-        "endMs": 168180,
-        "text": "마지막 함께 외치기",
+        "id": "fan-16",
+        "startMs": 90524,
+        "endMs": 91992,
+        "text": "We gon' rock rock,",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 92726,
+        "endMs": 94628,
+        "text": "don't stop stop",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 98332,
+        "endMs": 100233,
+        "text": "걸어 lock 근심에 이 노래는 삼",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 100233,
+        "endMs": 102803,
+        "text": "머리 풀어 장르부터 즐거울 락",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 139506,
+        "endMs": 140440,
+        "text": "타파",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 143944,
+        "endMs": 147748,
+        "text": "Lalalala la lalalala",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 148181,
+        "endMs": 155355,
+        "text": "(Lalalala la lalalala)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 155722,
+        "endMs": 156990,
+        "text": "가락 락락락",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 157658,
+        "endMs": 159292,
+        "text": "Lalalala",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 172339,
+        "endMs": 173306,
+        "text": "here we go",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 173306,
+        "endMs": 174775,
+        "text": "Here we go",
         "role": "fan"
       }
     ]
