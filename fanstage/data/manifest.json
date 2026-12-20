@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 35,
+  "version": 36,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -80,7 +80,7 @@
     },
     {
       "id": "stray-kids-case-143",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/case-143.json"
     },
     {

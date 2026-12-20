@@ -1,12 +1,293 @@
 {
   "id": "stray-kids-case-143",
-  "revision": 1,
+  "revision": 2,
   "artistID": "stray-kids",
   "title": "CASE 143",
-  "durationMs": 0,
+  "durationMs": 220357,
   "youtubeID": "jYSlpC6Ud2A",
-  "kind": "guide",
-  "note": "Official music or performance video and official artist cheering guide. Scored timing chart awaits review against this exact playback source.",
-  "cues": [],
-  "guideYoutubeID": "vLNjYrqb3EI"
+  "kind": "chant",
+  "guideYoutubeID": "vLNjYrqb3EI",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 13834,
+      "text": "사건",
+      "role": "fan",
+      "endMs": 14101
+    },
+    {
+      "id": "fan-02",
+      "startMs": 16570,
+      "text": "빠져",
+      "role": "fan",
+      "endMs": 16804
+    },
+    {
+      "id": "fan-03",
+      "startMs": 17171,
+      "text": "자꾸 나를 자극하는 넌",
+      "role": "fan",
+      "endMs": 19006
+    },
+    {
+      "id": "fan-04",
+      "startMs": 21909,
+      "text": "숙제야",
+      "role": "fan",
+      "endMs": 22109
+    },
+    {
+      "id": "fan-05",
+      "startMs": 22943,
+      "text": "(함성)",
+      "role": "fan",
+      "endMs": 23244
+    },
+    {
+      "id": "fan-06",
+      "startMs": 25646,
+      "text": "no cap",
+      "role": "fan",
+      "endMs": 25846
+    },
+    {
+      "id": "fan-07",
+      "startMs": 26580,
+      "text": "너에게 하고 싶은 말로 가득 찼어",
+      "role": "fan",
+      "endMs": 28649
+    },
+    {
+      "id": "fan-08",
+      "startMs": 32152,
+      "text": "(함성)",
+      "role": "fan",
+      "endMs": 32753
+    },
+    {
+      "id": "fan-09",
+      "startMs": 45366,
+      "text": "무장해제",
+      "role": "fan",
+      "endMs": 45599
+    },
+    {
+      "id": "fan-10",
+      "startMs": 48569,
+      "text": "moving, on my way",
+      "role": "fan",
+      "endMs": 49503
+    },
+    {
+      "id": "fan-11",
+      "startMs": 54842,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 55009
+    },
+    {
+      "id": "fan-12",
+      "startMs": 59647,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 59847
+    },
+    {
+      "id": "fan-13",
+      "startMs": 64385,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 64551
+    },
+    {
+      "id": "fan-14",
+      "startMs": 67688,
+      "text": "143",
+      "role": "fan",
+      "endMs": 68689
+    },
+    {
+      "id": "fan-15",
+      "startMs": 69290,
+      "text": "I LOVE YOU",
+      "role": "fan",
+      "endMs": 69623
+    },
+    {
+      "id": "fan-16",
+      "startMs": 81535,
+      "text": "barricade",
+      "role": "fan",
+      "endMs": 81735
+    },
+    {
+      "id": "fan-17",
+      "startMs": 83938,
+      "text": "code name",
+      "role": "fan",
+      "endMs": 84171
+    },
+    {
+      "id": "fan-18",
+      "startMs": 86407,
+      "text": "soulmate",
+      "role": "fan",
+      "endMs": 86607
+    },
+    {
+      "id": "fan-19",
+      "startMs": 89543,
+      "text": "(함성)",
+      "role": "fan",
+      "endMs": 89777
+    },
+    {
+      "id": "fan-20",
+      "startMs": 102756,
+      "text": "무장해제",
+      "role": "fan",
+      "endMs": 102990
+    },
+    {
+      "id": "fan-21",
+      "startMs": 105960,
+      "text": "moving, on my way",
+      "role": "fan",
+      "endMs": 106894
+    },
+    {
+      "id": "fan-22",
+      "startMs": 112232,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 112399
+    },
+    {
+      "id": "fan-23",
+      "startMs": 117037,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 117237
+    },
+    {
+      "id": "fan-24",
+      "startMs": 121775,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 122009
+    },
+    {
+      "id": "fan-25",
+      "startMs": 125079,
+      "text": "143",
+      "role": "fan",
+      "endMs": 126046
+    },
+    {
+      "id": "fan-26",
+      "startMs": 126680,
+      "text": "I LOVE YOU",
+      "role": "fan",
+      "endMs": 126980
+    },
+    {
+      "id": "fan-27",
+      "startMs": 131618,
+      "text": "(위기)",
+      "role": "fan",
+      "endMs": 131852
+    },
+    {
+      "id": "fan-28",
+      "startMs": 136490,
+      "text": "(repeat)",
+      "role": "fan",
+      "endMs": 136690
+    },
+    {
+      "id": "fan-29",
+      "startMs": 137791,
+      "text": "(함성)",
+      "role": "fan",
+      "endMs": 138092
+    },
+    {
+      "id": "fan-30",
+      "startMs": 153874,
+      "text": "Moving, I'm on my way",
+      "role": "fan",
+      "endMs": 155242
+    },
+    {
+      "id": "fan-31",
+      "startMs": 160280,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 160514
+    },
+    {
+      "id": "fan-32",
+      "startMs": 163650,
+      "text": "143",
+      "role": "fan",
+      "endMs": 164585
+    },
+    {
+      "id": "fan-33",
+      "startMs": 165219,
+      "text": "I LOVE YOU",
+      "role": "fan",
+      "endMs": 165519
+    },
+    {
+      "id": "fan-34",
+      "startMs": 175613,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 175813
+    },
+    {
+      "id": "fan-35",
+      "startMs": 181185,
+      "text": "(know)",
+      "role": "fan",
+      "endMs": 181452
+    },
+    {
+      "id": "fan-36",
+      "startMs": 182486,
+      "text": "(go)",
+      "role": "fan",
+      "endMs": 182653
+    },
+    {
+      "id": "fan-37",
+      "startMs": 185990,
+      "text": "(know)",
+      "role": "fan",
+      "endMs": 186223
+    },
+    {
+      "id": "fan-38",
+      "startMs": 187458,
+      "text": "(just go)",
+      "role": "fan",
+      "endMs": 187691
+    },
+    {
+      "id": "fan-39",
+      "startMs": 198068,
+      "text": "143",
+      "role": "fan",
+      "endMs": 199103
+    },
+    {
+      "id": "fan-40",
+      "startMs": 199670,
+      "text": "I LOVE YOU",
+      "role": "fan",
+      "endMs": 199970
+    }
+  ]
 }

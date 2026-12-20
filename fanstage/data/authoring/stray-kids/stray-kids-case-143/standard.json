@@ -2,99 +2,288 @@
   "schemaVersion": 1,
   "standard": {
     "sourceVideoID": "vLNjYrqb3EI",
-    "sourceDurationMs": 202721,
+    "sourceDurationMs": 202687,
     "sourceKind": "official-guide",
     "originMs": null,
     "cues": [
       {
-        "id": "draft-landmark-01",
-        "startMs": 14640,
-        "endMs": 15840,
-        "text": "함성!",
+        "id": "fan-01",
+        "startMs": 7474,
+        "endMs": 7741,
+        "text": "사건",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-02",
-        "startMs": 23630,
-        "endMs": 24830,
-        "text": "함성!",
+        "id": "fan-02",
+        "startMs": 10210,
+        "endMs": 10444,
+        "text": "빠져",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-03",
-        "startMs": 45570,
-        "endMs": 46570,
-        "text": "문장 끝 응답",
+        "id": "fan-03",
+        "startMs": 10811,
+        "endMs": 12646,
+        "text": "자꾸 나를 자극하는 넌",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-04",
-        "startMs": 50260,
-        "endMs": 51260,
-        "text": "문장 끝 응답",
+        "id": "fan-04",
+        "startMs": 15549,
+        "endMs": 15749,
+        "text": "숙제야",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-05",
-        "startMs": 55010,
-        "endMs": 56010,
-        "text": "문장 끝 응답",
+        "id": "fan-05",
+        "startMs": 16583,
+        "endMs": 16884,
+        "text": "(함성)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-06",
-        "startMs": 72030,
-        "endMs": 73030,
-        "text": "문장 끝 응답",
+        "id": "fan-06",
+        "startMs": 19286,
+        "endMs": 19486,
+        "text": "no cap",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-07",
-        "startMs": 74690,
-        "endMs": 75690,
-        "text": "문장 끝 응답",
+        "id": "fan-07",
+        "startMs": 20220,
+        "endMs": 22289,
+        "text": "너에게 하고 싶은 말로 가득 찼어",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-08",
-        "startMs": 77100,
-        "endMs": 78100,
-        "text": "문장 끝 응답",
+        "id": "fan-08",
+        "startMs": 25792,
+        "endMs": 26393,
+        "text": "(함성)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-09",
-        "startMs": 103040,
-        "endMs": 104040,
-        "text": "문장 끝 응답",
+        "id": "fan-09",
+        "startMs": 39006,
+        "endMs": 39239,
+        "text": "무장해제",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-10",
-        "startMs": 107770,
-        "endMs": 108770,
-        "text": "문장 끝 응답",
+        "id": "fan-10",
+        "startMs": 42209,
+        "endMs": 43143,
+        "text": "moving, on my way",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-11",
-        "startMs": 112670,
-        "endMs": 113670,
-        "text": "문장 끝 응답",
+        "id": "fan-11",
+        "startMs": 48482,
+        "endMs": 48649,
+        "text": "(oh)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-12",
-        "startMs": 120030,
-        "endMs": 121030,
-        "text": "문장 끝 응답",
+        "id": "fan-12",
+        "startMs": 53287,
+        "endMs": 53487,
+        "text": "(oh)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-13",
-        "startMs": 126920,
-        "endMs": 127920,
-        "text": "문장 끝 응답",
+        "id": "fan-13",
+        "startMs": 58025,
+        "endMs": 58191,
+        "text": "(oh)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 61328,
+        "endMs": 62329,
+        "text": "143",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 62930,
+        "endMs": 63263,
+        "text": "I LOVE YOU",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 75175,
+        "endMs": 75375,
+        "text": "barricade",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 77578,
+        "endMs": 77811,
+        "text": "code name",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 80047,
+        "endMs": 80247,
+        "text": "soulmate",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 83183,
+        "endMs": 83417,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 96396,
+        "endMs": 96630,
+        "text": "무장해제",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 99600,
+        "endMs": 100534,
+        "text": "moving, on my way",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 105872,
+        "endMs": 106039,
+        "text": "(oh)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 110677,
+        "endMs": 110877,
+        "text": "(oh)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 115415,
+        "endMs": 115649,
+        "text": "(oh)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 118719,
+        "endMs": 119686,
+        "text": "143",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 120320,
+        "endMs": 120620,
+        "text": "I LOVE YOU",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 125258,
+        "endMs": 125492,
+        "text": "(위기)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 130130,
+        "endMs": 130330,
+        "text": "(repeat)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 131431,
+        "endMs": 131732,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 147514,
+        "endMs": 148882,
+        "text": "Moving, I'm on my way",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 153920,
+        "endMs": 154154,
+        "text": "(oh)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-32",
+        "startMs": 157290,
+        "endMs": 158225,
+        "text": "143",
+        "role": "fan"
+      },
+      {
+        "id": "fan-33",
+        "startMs": 158859,
+        "endMs": 159159,
+        "text": "I LOVE YOU",
+        "role": "fan"
+      },
+      {
+        "id": "fan-34",
+        "startMs": 163664,
+        "endMs": 163864,
+        "text": "(oh)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-35",
+        "startMs": 169236,
+        "endMs": 169503,
+        "text": "(know)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-36",
+        "startMs": 170537,
+        "endMs": 170704,
+        "text": "(go)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-37",
+        "startMs": 174041,
+        "endMs": 174274,
+        "text": "(know)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-38",
+        "startMs": 175509,
+        "endMs": 175742,
+        "text": "(just go)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-39",
+        "startMs": 186119,
+        "endMs": 187154,
+        "text": "143",
+        "role": "fan"
+      },
+      {
+        "id": "fan-40",
+        "startMs": 187721,
+        "endMs": 188021,
+        "text": "I LOVE YOU",
         "role": "fan"
       }
     ]
