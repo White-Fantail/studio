@@ -1,12 +1,125 @@
 {
   "id": "stray-kids-gods-menu",
-  "revision": 1,
+  "revision": 2,
   "artistID": "stray-kids",
   "title": "神메뉴 (God's Menu)",
-  "durationMs": 0,
+  "durationMs": 186247,
   "youtubeID": "TQTlCHxyuu8",
-  "kind": "guide",
-  "note": "Official music or performance video and official artist cheering guide. Scored timing chart awaits review against this exact playback source.",
-  "cues": [],
-  "guideYoutubeID": "el4E0v62MRc"
+  "kind": "chant",
+  "guideYoutubeID": "el4E0v62MRc",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 3662,
+      "text": "(스/트/레/이/키/즈)",
+      "role": "fan",
+      "endMs": 6365
+    },
+    {
+      "id": "fan-02",
+      "startMs": 12938,
+      "text": "하지",
+      "role": "fan",
+      "endMs": 13472
+    },
+    {
+      "id": "fan-03",
+      "startMs": 15507,
+      "text": "비둘기까지",
+      "role": "fan",
+      "endMs": 15908
+    },
+    {
+      "id": "fan-04",
+      "startMs": 16008,
+      "text": "까치까지 까마귀들까지",
+      "role": "fan",
+      "endMs": 18811
+    },
+    {
+      "id": "fan-05",
+      "startMs": 30889,
+      "text": "(함성)",
+      "role": "fan",
+      "endMs": 33459
+    },
+    {
+      "id": "fan-06",
+      "startMs": 51577,
+      "text": "싹 다",
+      "role": "fan",
+      "endMs": 52144
+    },
+    {
+      "id": "fan-07",
+      "startMs": 68560,
+      "text": "(DU!)",
+      "role": "fan",
+      "endMs": 68961
+    },
+    {
+      "id": "fan-08",
+      "startMs": 91116,
+      "text": "감전",
+      "role": "fan",
+      "endMs": 91750
+    },
+    {
+      "id": "fan-09",
+      "startMs": 93018,
+      "text": "(따!)",
+      "role": "fan",
+      "endMs": 94553
+    },
+    {
+      "id": "fan-10",
+      "startMs": 94553,
+      "text": "(락!)",
+      "role": "fan",
+      "endMs": 94887
+    },
+    {
+      "id": "fan-11",
+      "startMs": 100292,
+      "text": "(하따핀!)",
+      "role": "fan",
+      "endMs": 100726
+    },
+    {
+      "id": "fan-12",
+      "startMs": 103395,
+      "text": "(함성)",
+      "role": "fan",
+      "endMs": 106799
+    },
+    {
+      "id": "fan-13",
+      "startMs": 124917,
+      "text": "싹 다",
+      "role": "fan",
+      "endMs": 125484
+    },
+    {
+      "id": "fan-14",
+      "startMs": 138430,
+      "text": "비벼 비벼",
+      "role": "fan",
+      "endMs": 139231
+    },
+    {
+      "id": "fan-15",
+      "startMs": 159585,
+      "text": "하지",
+      "role": "fan",
+      "endMs": 160119
+    },
+    {
+      "id": "fan-16",
+      "startMs": 160219,
+      "text": "지나가던 나그네, 비둘기까지 까치까지",
+      "role": "fan",
+      "endMs": 163622
+    }
+  ]
 }

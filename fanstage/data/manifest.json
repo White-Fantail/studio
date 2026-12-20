@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 33,
+  "version": 34,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -100,7 +100,7 @@
     },
     {
       "id": "stray-kids-gods-menu",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/gods-menu.json"
     },
     {
