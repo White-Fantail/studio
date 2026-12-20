@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 42,
+  "version": 46,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -330,22 +330,22 @@
     },
     {
       "id": "stray-kids-yayaya",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/yayaya.json"
     },
     {
       "id": "stray-kids-beware",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/beware.json"
     },
     {
       "id": "stray-kids-spread-my-wings",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/spread-my-wings.json"
     },
     {
       "id": "stray-kids-school-life",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/school-life.json"
     },
     {

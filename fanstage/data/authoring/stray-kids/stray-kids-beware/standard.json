@@ -1,4 +1,235 @@
 {
   "schemaVersion": 1,
-  "standard": null
+  "standard": {
+    "sourceVideoID": "k2kqVG8XZiY",
+    "sourceDurationMs": 195837,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 24791,
+        "endMs": 27461,
+        "text": "짖어 분해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 27461,
+        "endMs": 29997,
+        "text": "처분해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 34201,
+        "endMs": 37104,
+        "text": "전쟁 중",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 37104,
+        "endMs": 39740,
+        "text": "싱숭생숭",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 39740,
+        "endMs": 44978,
+        "text": "상태",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 39740,
+        "endMs": 44978,
+        "text": "행동",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 52452,
+        "endMs": 55789,
+        "text": "몰라",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 57791,
+        "endMs": 59927,
+        "text": "말 붙이지마",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 62896,
+        "endMs": 65666,
+        "text": "말 붙이지마 (ey)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 67734,
+        "endMs": 69837,
+        "text": "마주치지마",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 72606,
+        "endMs": 75542,
+        "text": "마주치지마 (ey)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 75542,
+        "endMs": 78946,
+        "text": "답답해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 83383,
+        "endMs": 85919,
+        "text": "부셔 버릴",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 90290,
+        "endMs": 92826,
+        "text": "양아치고",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 95596,
+        "endMs": 98532,
+        "text": "폭망해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 98532,
+        "endMs": 103770,
+        "text": "상태",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 98532,
+        "endMs": 103770,
+        "text": "행동",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 111245,
+        "endMs": 114581,
+        "text": "몰라",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 116583,
+        "endMs": 118719,
+        "text": "말 붙이지마",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 121688,
+        "endMs": 124458,
+        "text": "말 붙이지마 (ey)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 126527,
+        "endMs": 128629,
+        "text": "마주치지마",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 131398,
+        "endMs": 134334,
+        "text": "마주치지마 (ey)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 134334,
+        "endMs": 137504,
+        "text": "답답해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 139973,
+        "endMs": 142476,
+        "text": "차오를 때까지",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 144845,
+        "endMs": 147147,
+        "text": "다시 괴물같이",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 150684,
+        "endMs": 152653,
+        "text": "참아줘",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 154188,
+        "endMs": 158192,
+        "text": "눈 한번 딱 감아줘",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 158192,
+        "endMs": 163130,
+        "text": "헤매야 돼",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 163130,
+        "endMs": 168101,
+        "text": "백만 킬로",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 168101,
+        "endMs": 172639,
+        "text": "이건 뭔데",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 172639,
+        "endMs": 177444,
+        "text": "천만 킬로",
+        "role": "fan"
+      },
+      {
+        "id": "fan-32",
+        "startMs": 177444,
+        "endMs": 183784,
+        "text": "(랄랄라랄라랄랄라)",
+        "role": "fan"
+      }
+    ]
+  }
 }

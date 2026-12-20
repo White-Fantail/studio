@@ -1,12 +1,251 @@
 {
   "id": "stray-kids-school-life",
-  "revision": 1,
+  "revision": 2,
   "artistID": "stray-kids",
   "title": "School Life",
-  "durationMs": 0,
+  "durationMs": 216364,
   "youtubeID": "MlNeZJtEQeE",
-  "kind": "guide",
-  "note": "Official artist cheering guide and official playback video. Interactive fan chant timing has not been authored yet.",
-  "cues": [],
-  "guideYoutubeID": "RtmnB7Ba4ks"
+  "kind": "chant",
+  "guideYoutubeID": "RtmnB7Ba4ks",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 7541,
+      "text": "땡",
+      "role": "fan",
+      "endMs": 11979
+    },
+    {
+      "id": "fan-02",
+      "startMs": 7575,
+      "text": "삥",
+      "role": "fan",
+      "endMs": 11979
+    },
+    {
+      "id": "fan-03",
+      "startMs": 13848,
+      "text": "모깃소리",
+      "role": "fan",
+      "endMs": 15583
+    },
+    {
+      "id": "fan-04",
+      "startMs": 17418,
+      "text": "두 겹",
+      "role": "fan",
+      "endMs": 19420
+    },
+    {
+      "id": "fan-05",
+      "startMs": 26260,
+      "text": "수업 종 땡",
+      "role": "fan",
+      "endMs": 29897
+    },
+    {
+      "id": "fan-06",
+      "startMs": 26260,
+      "text": "자는 애들 잔소리해",
+      "role": "fan",
+      "endMs": 29897
+    },
+    {
+      "id": "fan-07",
+      "startMs": 29897,
+      "text": "아 쌤",
+      "role": "fan",
+      "endMs": 33968
+    },
+    {
+      "id": "fan-08",
+      "startMs": 33968,
+      "text": "아 왜",
+      "role": "fan",
+      "endMs": 35669
+    },
+    {
+      "id": "fan-09",
+      "startMs": 37538,
+      "text": "땡땡땡",
+      "role": "fan",
+      "endMs": 41242
+    },
+    {
+      "id": "fan-10",
+      "startMs": 45646,
+      "text": "School life (ey)",
+      "role": "fan",
+      "endMs": 48883
+    },
+    {
+      "id": "fan-11",
+      "startMs": 53053,
+      "text": "School life (ey)",
+      "role": "fan",
+      "endMs": 56290
+    },
+    {
+      "id": "fan-12",
+      "startMs": 56290,
+      "text": "(whoo) (whoo)",
+      "role": "fan",
+      "endMs": 59960
+    },
+    {
+      "id": "fan-13",
+      "startMs": 59960,
+      "text": "오늘도 난",
+      "role": "fan",
+      "endMs": 63697
+    },
+    {
+      "id": "fan-14",
+      "startMs": 63697,
+      "text": "(whoo) (whoo)",
+      "role": "fan",
+      "endMs": 67368
+    },
+    {
+      "id": "fan-15",
+      "startMs": 67368,
+      "text": "오늘도 난",
+      "role": "fan",
+      "endMs": 71105
+    },
+    {
+      "id": "fan-16",
+      "startMs": 71105,
+      "text": "시비는 일상",
+      "role": "fan",
+      "endMs": 74742
+    },
+    {
+      "id": "fan-17",
+      "startMs": 76544,
+      "text": "12와 1 사이",
+      "role": "fan",
+      "endMs": 78412
+    },
+    {
+      "id": "fan-18",
+      "startMs": 85786,
+      "text": "짜증나",
+      "role": "fan",
+      "endMs": 89490
+    },
+    {
+      "id": "fan-19",
+      "startMs": 89490,
+      "text": "작은 나",
+      "role": "fan",
+      "endMs": 93194
+    },
+    {
+      "id": "fan-20",
+      "startMs": 100234,
+      "text": "땡땡땡",
+      "role": "fan",
+      "endMs": 104004
+    },
+    {
+      "id": "fan-21",
+      "startMs": 108409,
+      "text": "School life (ey)",
+      "role": "fan",
+      "endMs": 111645
+    },
+    {
+      "id": "fan-22",
+      "startMs": 115816,
+      "text": "School life (ey)",
+      "role": "fan",
+      "endMs": 119053
+    },
+    {
+      "id": "fan-23",
+      "startMs": 119053,
+      "text": "(whoo) (whoo)",
+      "role": "fan",
+      "endMs": 122723
+    },
+    {
+      "id": "fan-24",
+      "startMs": 122723,
+      "text": "오늘도 난",
+      "role": "fan",
+      "endMs": 126460
+    },
+    {
+      "id": "fan-25",
+      "startMs": 126460,
+      "text": "(whoo) (whoo)",
+      "role": "fan",
+      "endMs": 130130
+    },
+    {
+      "id": "fan-26",
+      "startMs": 130130,
+      "text": "오늘도 난",
+      "role": "fan",
+      "endMs": 134235
+    },
+    {
+      "id": "fan-27",
+      "startMs": 163697,
+      "text": "(ey)",
+      "role": "fan",
+      "endMs": 166967
+    },
+    {
+      "id": "fan-28",
+      "startMs": 163697,
+      "text": "(ha)",
+      "role": "fan",
+      "endMs": 166967
+    },
+    {
+      "id": "fan-29",
+      "startMs": 166967,
+      "text": "(whoo) (whoo)",
+      "role": "fan",
+      "endMs": 170771
+    },
+    {
+      "id": "fan-30",
+      "startMs": 170771,
+      "text": "오늘도 난",
+      "role": "fan",
+      "endMs": 174441
+    },
+    {
+      "id": "fan-31",
+      "startMs": 174441,
+      "text": "(whoo) (whoo)",
+      "role": "fan",
+      "endMs": 178045
+    },
+    {
+      "id": "fan-32",
+      "startMs": 178045,
+      "text": "오늘도 난",
+      "role": "fan",
+      "endMs": 181749
+    },
+    {
+      "id": "fan-33",
+      "startMs": 185886,
+      "text": "School life (ey)",
+      "role": "fan",
+      "endMs": 189123
+    },
+    {
+      "id": "fan-34",
+      "startMs": 193294,
+      "text": "School life (ey)",
+      "role": "fan",
+      "endMs": 196530
+    }
+  ]
 }
