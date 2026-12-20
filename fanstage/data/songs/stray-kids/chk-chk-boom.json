@@ -1,12 +1,454 @@
 {
   "id": "stray-kids-chk-chk-boom",
-  "revision": 1,
+  "revision": 2,
   "artistID": "stray-kids",
   "title": "Chk Chk Boom",
-  "durationMs": 0,
+  "durationMs": 205891,
   "youtubeID": "0P0aQreFs8w",
-  "kind": "guide",
-  "note": "Official music or performance video and official artist cheering guide. Scored timing chart awaits review against this exact playback source.",
-  "cues": [],
-  "guideYoutubeID": "bj1MmIfLyF8"
+  "kind": "chant",
+  "guideYoutubeID": "bj1MmIfLyF8",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 26122,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 26755
+    },
+    {
+      "id": "fan-02",
+      "startMs": 26755,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 27356
+    },
+    {
+      "id": "fan-03",
+      "startMs": 27356,
+      "text": "Chk",
+      "role": "fan",
+      "endMs": 27656
+    },
+    {
+      "id": "fan-04",
+      "startMs": 27656,
+      "text": "Chk",
+      "role": "fan",
+      "endMs": 28057
+    },
+    {
+      "id": "fan-05",
+      "startMs": 28057,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 28591
+    },
+    {
+      "id": "fan-06",
+      "startMs": 41971,
+      "text": "(Ay Ay)",
+      "role": "fan",
+      "endMs": 42938
+    },
+    {
+      "id": "fan-07",
+      "startMs": 52681,
+      "text": "pop pop pop",
+      "role": "fan",
+      "endMs": 54617
+    },
+    {
+      "id": "fan-08",
+      "startMs": 60756,
+      "text": "(Boom)",
+      "role": "fan",
+      "endMs": 62124
+    },
+    {
+      "id": "fan-09",
+      "startMs": 66295,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 66996
+    },
+    {
+      "id": "fan-10",
+      "startMs": 68597,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 69298
+    },
+    {
+      "id": "fan-11",
+      "startMs": 70933,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 71634
+    },
+    {
+      "id": "fan-12",
+      "startMs": 73302,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 73936
+    },
+    {
+      "id": "fan-13",
+      "startMs": 73936,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 74537
+    },
+    {
+      "id": "fan-14",
+      "startMs": 74537,
+      "text": "Chk",
+      "role": "fan",
+      "endMs": 74837
+    },
+    {
+      "id": "fan-15",
+      "startMs": 74837,
+      "text": "Chk",
+      "role": "fan",
+      "endMs": 75237
+    },
+    {
+      "id": "fan-16",
+      "startMs": 75237,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 75771
+    },
+    {
+      "id": "fan-17",
+      "startMs": 75771,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 76472
+    },
+    {
+      "id": "fan-18",
+      "startMs": 78007,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 78707
+    },
+    {
+      "id": "fan-19",
+      "startMs": 80342,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 81043
+    },
+    {
+      "id": "fan-20",
+      "startMs": 82678,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 83312
+    },
+    {
+      "id": "fan-21",
+      "startMs": 83312,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 83913
+    },
+    {
+      "id": "fan-22",
+      "startMs": 83913,
+      "text": "Chk",
+      "role": "fan",
+      "endMs": 84213
+    },
+    {
+      "id": "fan-23",
+      "startMs": 84213,
+      "text": "Chk",
+      "role": "fan",
+      "endMs": 84613
+    },
+    {
+      "id": "fan-24",
+      "startMs": 84613,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 85147
+    },
+    {
+      "id": "fan-25",
+      "startMs": 85147,
+      "text": "(Boom)",
+      "role": "fan",
+      "endMs": 85881
+    },
+    {
+      "id": "fan-26",
+      "startMs": 87516,
+      "text": "(Boom)",
+      "role": "fan",
+      "endMs": 88083
+    },
+    {
+      "id": "fan-27",
+      "startMs": 89785,
+      "text": "(Boom)",
+      "role": "fan",
+      "endMs": 90319
+    },
+    {
+      "id": "fan-28",
+      "startMs": 95024,
+      "text": "목표치에 한 발씩",
+      "role": "fan",
+      "endMs": 96692
+    },
+    {
+      "id": "fan-29",
+      "startMs": 96692,
+      "text": "한발치 더 다다랐지",
+      "role": "fan",
+      "endMs": 99161
+    },
+    {
+      "id": "fan-30",
+      "startMs": 102765,
+      "text": "조준 clear",
+      "role": "fan",
+      "endMs": 104266
+    },
+    {
+      "id": "fan-31",
+      "startMs": 108237,
+      "text": "(fire)",
+      "role": "fan",
+      "endMs": 109371
+    },
+    {
+      "id": "fan-32",
+      "startMs": 112041,
+      "text": "My amigo",
+      "role": "fan",
+      "endMs": 113909
+    },
+    {
+      "id": "fan-33",
+      "startMs": 117246,
+      "text": "(Boom)",
+      "role": "fan",
+      "endMs": 118447
+    },
+    {
+      "id": "fan-34",
+      "startMs": 122618,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 123385
+    },
+    {
+      "id": "fan-35",
+      "startMs": 125087,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 125855
+    },
+    {
+      "id": "fan-36",
+      "startMs": 127389,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 128157
+    },
+    {
+      "id": "fan-37",
+      "startMs": 129758,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 130392
+    },
+    {
+      "id": "fan-38",
+      "startMs": 130392,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 130993
+    },
+    {
+      "id": "fan-39",
+      "startMs": 130993,
+      "text": "Chk",
+      "role": "fan",
+      "endMs": 131293
+    },
+    {
+      "id": "fan-40",
+      "startMs": 131293,
+      "text": "Chk",
+      "role": "fan",
+      "endMs": 131694
+    },
+    {
+      "id": "fan-41",
+      "startMs": 131694,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 132228
+    },
+    {
+      "id": "fan-42",
+      "startMs": 132228,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 132995
+    },
+    {
+      "id": "fan-43",
+      "startMs": 134463,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 135231
+    },
+    {
+      "id": "fan-44",
+      "startMs": 136832,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 137600
+    },
+    {
+      "id": "fan-45",
+      "startMs": 139168,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 139802
+    },
+    {
+      "id": "fan-46",
+      "startMs": 139802,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 140402
+    },
+    {
+      "id": "fan-47",
+      "startMs": 140402,
+      "text": "Chk",
+      "role": "fan",
+      "endMs": 140703
+    },
+    {
+      "id": "fan-48",
+      "startMs": 140703,
+      "text": "Chk",
+      "role": "fan",
+      "endMs": 141103
+    },
+    {
+      "id": "fan-49",
+      "startMs": 141103,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 141637
+    },
+    {
+      "id": "fan-50",
+      "startMs": 141637,
+      "text": "깊이 더 파고들어",
+      "role": "fan",
+      "endMs": 143906
+    },
+    {
+      "id": "fan-51",
+      "startMs": 143906,
+      "text": "My bullet goes",
+      "role": "fan",
+      "endMs": 145107
+    },
+    {
+      "id": "fan-52",
+      "startMs": 145107,
+      "text": "당당당",
+      "role": "fan",
+      "endMs": 146275
+    },
+    {
+      "id": "fan-53",
+      "startMs": 146275,
+      "text": "이건 La Vida Loca",
+      "role": "fan",
+      "endMs": 148611
+    },
+    {
+      "id": "fan-54",
+      "startMs": 148611,
+      "text": "이건, good shot shot shot",
+      "role": "fan",
+      "endMs": 151013
+    },
+    {
+      "id": "fan-55",
+      "startMs": 151013,
+      "text": "깊이 더 파고들어",
+      "role": "fan",
+      "endMs": 153315
+    },
+    {
+      "id": "fan-56",
+      "startMs": 153315,
+      "text": "My bullet goes",
+      "role": "fan",
+      "endMs": 154516
+    },
+    {
+      "id": "fan-57",
+      "startMs": 154516,
+      "text": "당당당",
+      "role": "fan",
+      "endMs": 155684
+    },
+    {
+      "id": "fan-58",
+      "startMs": 155684,
+      "text": "이건 La Vida Loca",
+      "role": "fan",
+      "endMs": 157987
+    },
+    {
+      "id": "fan-59",
+      "startMs": 157987,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 158621
+    },
+    {
+      "id": "fan-60",
+      "startMs": 158621,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 159221
+    },
+    {
+      "id": "fan-61",
+      "startMs": 159221,
+      "text": "Chk",
+      "role": "fan",
+      "endMs": 159521
+    },
+    {
+      "id": "fan-62",
+      "startMs": 159521,
+      "text": "Chk",
+      "role": "fan",
+      "endMs": 159922
+    },
+    {
+      "id": "fan-63",
+      "startMs": 159922,
+      "text": "Boom",
+      "role": "fan",
+      "endMs": 160456
+    }
+  ]
 }
