@@ -4,9 +4,248 @@
   "videos": {
     "Xo8FPXlI3CU": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 204266,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 29784,
+            "endMs": 32687,
+            "text": "눈길을 돌려",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 32687,
+            "endMs": 35991,
+            "text": "짧게 느껴져",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 40328,
+            "endMs": 43131,
+            "text": "떨리고 있어",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 44699,
+            "endMs": 47068,
+            "text": "바쁠듯해",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 48904,
+            "endMs": 50372,
+            "text": "듯 반듯해",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 55844,
+            "endMs": 59281,
+            "text": "(ey) (ey)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 59281,
+            "endMs": 62717,
+            "text": "(ey) (ey)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 66721,
+            "endMs": 69758,
+            "text": "듣는데도",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 69758,
+            "endMs": 74129,
+            "text": "(좋아)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 77999,
+            "endMs": 81503,
+            "text": "어려워",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 77999,
+            "endMs": 81503,
+            "text": "된단 말",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 81503,
+            "endMs": 86074,
+            "text": "두려워",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 81503,
+            "endMs": 86074,
+            "text": "되는 날",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 94382,
+            "endMs": 97118,
+            "text": "척척",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 97118,
+            "endMs": 100388,
+            "text": "벙쪄",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 108630,
+            "endMs": 110432,
+            "text": "책임",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 112434,
+            "endMs": 115871,
+            "text": "(ey) (ey)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 115871,
+            "endMs": 119274,
+            "text": "(ey) (ey)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 123345,
+            "endMs": 126348,
+            "text": "듣는데도",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 126348,
+            "endMs": 130719,
+            "text": "(좋아)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 134556,
+            "endMs": 138059,
+            "text": "어려워",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 134556,
+            "endMs": 138059,
+            "text": "된단 말",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 138059,
+            "endMs": 142664,
+            "text": "두려워",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 138059,
+            "endMs": 142664,
+            "text": "되는 날",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 155076,
+            "endMs": 157012,
+            "text": "이젠 안 해",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 157012,
+            "endMs": 160448,
+            "text": "(ey) (ey)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 160448,
+            "endMs": 163885,
+            "text": "(ey) (ey)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 167856,
+            "endMs": 170926,
+            "text": "듣는데도",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 170926,
+            "endMs": 175297,
+            "text": "(좋아)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 177632,
+            "endMs": 180936,
+            "text": "어려워",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 180936,
+            "endMs": 184406,
+            "text": "된단 말",
+            "role": "fan"
+          },
+          {
+            "id": "fan-32",
+            "startMs": 180936,
+            "endMs": 184406,
+            "text": "두려워",
+            "role": "fan"
+          },
+          {
+            "id": "fan-33",
+            "startMs": 184406,
+            "endMs": 189978,
+            "text": "되는 날",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "291d034e6f31c7a90b1784a06c1ac9d66c36aef5c312ee254f70f034b5f065bf",
+      "sync": {
+        "referenceMs": 27794,
+        "originMs": 29784,
+        "anchorCueID": "fan-01",
+        "points": []
       }
     }
   }
