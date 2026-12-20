@@ -4,9 +4,245 @@
   "videos": {
     "BZ4UzthYTss": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 193120,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 8212,
+            "endMs": 10481,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 13617,
+            "endMs": 15819,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 19256,
+            "endMs": 21425,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 24628,
+            "endMs": 26930,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 29400,
+            "endMs": 30000,
+            "text": "(me, me)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 38075,
+            "endMs": 38509,
+            "text": "내비둬",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 48619,
+            "endMs": 49353,
+            "text": "(우리가 나왔어)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 57728,
+            "endMs": 60064,
+            "text": "(이것저것 다)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 63067,
+            "endMs": 65402,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 68539,
+            "endMs": 70741,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 74111,
+            "endMs": 76347,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 79550,
+            "endMs": 81852,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 90194,
+            "text": "(pain!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 91562,
+            "text": "(way!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 95699,
+            "endMs": 95866,
+            "text": "Yeah",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 98335,
+            "endMs": 98569,
+            "text": "내",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 101105,
+            "endMs": 101238,
+            "text": "내",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 102640,
+            "endMs": 103741,
+            "text": "Stray Kids 배지",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 111115,
+            "endMs": 112116,
+            "text": "(에게 에게 에게)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 112516,
+            "endMs": 114818,
+            "text": "(이것저것 다)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 117821,
+            "endMs": 120157,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 123294,
+            "endMs": 125496,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 128866,
+            "endMs": 131101,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 134304,
+            "endMs": 136607,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 137641,
+            "endMs": 139977,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 147684,
+            "text": "(Go)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 150854,
+            "endMs": 153190,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 156326,
+            "endMs": 158529,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 161899,
+            "endMs": 164168,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 167338,
+            "endMs": 169640,
+            "text": "this and that, this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 169773,
+            "endMs": 173177,
+            "text": "Talking this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-32",
+            "startMs": 175212,
+            "endMs": 178582,
+            "text": "Talking this and that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-33",
+            "startMs": 179683,
+            "endMs": 180584,
+            "text": "this and that",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "f806ffe47f02ad95acc5ba523ce54b8d5649cb1c5f67f2137a4f5f2d369eeded",
+      "sync": {
+        "referenceMs": 11178,
+        "originMs": 8212,
+        "anchorCueID": "fan-01",
+        "points": []
       }
     }
   }

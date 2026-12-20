@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 17,
+  "version": 18,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "id": "stray-kids-this-and-that",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/this-and-that.json"
     },
     {
