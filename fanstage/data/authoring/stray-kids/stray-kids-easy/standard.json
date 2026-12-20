@@ -1,4 +1,347 @@
 {
   "schemaVersion": 1,
-  "standard": null
+  "standard": {
+    "sourceVideoID": "Z0NhpHQYG3c",
+    "sourceDurationMs": 195163,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 2669,
+        "endMs": 7090,
+        "text": "(스/트/레/이/키/즈/이/지)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 9676,
+        "endMs": 10761,
+        "text": "깡대로 해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 12638,
+        "endMs": 14097,
+        "text": "제패하게",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 31990,
+        "endMs": 33659,
+        "text": "live your life",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 33659,
+        "endMs": 37955,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 35994,
+        "endMs": 37955,
+        "text": "마치",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 39331,
+        "endMs": 41333,
+        "text": "마치",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 41625,
+        "endMs": 43669,
+        "text": "easy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 43835,
+        "endMs": 45337,
+        "text": "easy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 45337,
+        "endMs": 46672,
+        "text": "다 다 다",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 46880,
+        "endMs": 48298,
+        "text": "(wow!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 50133,
+        "endMs": 51551,
+        "text": "(now!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 53303,
+        "endMs": 54805,
+        "text": "(wow!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 56431,
+        "endMs": 58392,
+        "text": "(now!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 60560,
+        "endMs": 63772,
+        "text": "(now!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 61937,
+        "endMs": 63772,
+        "text": "(난!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 64398,
+        "endMs": 66775,
+        "text": "look so easy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 67234,
+        "endMs": 70404,
+        "text": "(now!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 68568,
+        "endMs": 70404,
+        "text": "(다!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 70570,
+        "endMs": 73657,
+        "text": "it's so easy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 80122,
+        "endMs": 81164,
+        "text": "팔러 가",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 81164,
+        "endMs": 82165,
+        "text": "바람 따라 가다 보니",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 82165,
+        "endMs": 83834,
+        "text": "원한 대로 말한 대로 다 돼 이렇게",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 87087,
+        "endMs": 90340,
+        "text": "엄마 몰래",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 90424,
+        "endMs": 93594,
+        "text": "모두 놀래",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 100350,
+        "endMs": 104646,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 102728,
+        "endMs": 104646,
+        "text": "마치",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 106023,
+        "endMs": 108025,
+        "text": "마치",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 108317,
+        "endMs": 110360,
+        "text": "easy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 110569,
+        "endMs": 112029,
+        "text": "easy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 112029,
+        "endMs": 113363,
+        "text": "다 다 다",
+        "role": "fan"
+      },
+      {
+        "id": "fan-32",
+        "startMs": 113572,
+        "endMs": 114990,
+        "text": "(wow!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-33",
+        "startMs": 116825,
+        "endMs": 118243,
+        "text": "(now!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-34",
+        "startMs": 120078,
+        "endMs": 121496,
+        "text": "(wow!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-35",
+        "startMs": 123290,
+        "endMs": 125083,
+        "text": "(now!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-36",
+        "startMs": 127294,
+        "endMs": 130464,
+        "text": "(now!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-37",
+        "startMs": 128628,
+        "endMs": 130464,
+        "text": "(난!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-38",
+        "startMs": 131173,
+        "endMs": 133467,
+        "text": "look so easy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-39",
+        "startMs": 133925,
+        "endMs": 137095,
+        "text": "(now!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-40",
+        "startMs": 135302,
+        "endMs": 137095,
+        "text": "(다!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-41",
+        "startMs": 137304,
+        "endMs": 140349,
+        "text": "it's so easy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-42",
+        "startMs": 163664,
+        "endMs": 166958,
+        "text": "다 다 다 다",
+        "role": "fan"
+      },
+      {
+        "id": "fan-43",
+        "startMs": 167250,
+        "endMs": 170504,
+        "text": "(now!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-44",
+        "startMs": 168668,
+        "endMs": 170504,
+        "text": "(난!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-45",
+        "startMs": 171129,
+        "endMs": 173507,
+        "text": "look so easy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-46",
+        "startMs": 173882,
+        "endMs": 177135,
+        "text": "(now!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-47",
+        "startMs": 175300,
+        "endMs": 177135,
+        "text": "(다!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-48",
+        "startMs": 177260,
+        "endMs": 180389,
+        "text": "할 거야 it's so easy",
+        "role": "fan"
+      }
+    ]
+  }
 }
