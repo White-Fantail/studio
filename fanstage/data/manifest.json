@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 29,
+  "version": 30,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -60,7 +60,7 @@
     },
     {
       "id": "stray-kids-walkin-on-water",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/walkin-on-water.json"
     },
     {
