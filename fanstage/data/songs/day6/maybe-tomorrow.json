@@ -1,12 +1,125 @@
 {
   "id": "day6-maybe-tomorrow",
-  "revision": 2,
+  "revision": 3,
   "artistID": "day6",
   "title": "Maybe Tomorrow",
   "durationMs": 238401,
   "youtubeID": "0fyZqS0N19o",
-  "kind": "guide",
-  "note": "Official JYP music video and DAY6 Singalong Guide verified. The official guide video runs 3:56 and uses a different playback timeline. Follow the official guide; scored cue timing is pending exact source alignment.",
-  "cues": [],
-  "guideYoutubeID": "4qTfWNL6oVM"
+  "kind": "chant",
+  "guideYoutubeID": "4qTfWNL6oVM",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 3988,
+      "text": "[ 환호 ]",
+      "role": "fan",
+      "endMs": 5782
+    },
+    {
+      "id": "fan-02",
+      "startMs": 22006,
+      "text": "데!이!식!스!",
+      "role": "fan",
+      "endMs": 23383
+    },
+    {
+      "id": "fan-03",
+      "startMs": 42152,
+      "text": "계속될 것 같아",
+      "role": "fan",
+      "endMs": 43611
+    },
+    {
+      "id": "fan-04",
+      "startMs": 44529,
+      "text": "시간아 흘러가",
+      "role": "fan",
+      "endMs": 46281
+    },
+    {
+      "id": "fan-05",
+      "startMs": 49325,
+      "text": "눈물만 차올라",
+      "role": "fan",
+      "endMs": 51244
+    },
+    {
+      "id": "fan-06",
+      "startMs": 59335,
+      "text": "I don't know, no",
+      "role": "fan",
+      "endMs": 61588
+    },
+    {
+      "id": "fan-07",
+      "startMs": 66217,
+      "text": "나아지겠지",
+      "role": "fan",
+      "endMs": 67427
+    },
+    {
+      "id": "fan-08",
+      "startMs": 76561,
+      "text": "Maybe tomorrow tomorrow tomorrow",
+      "role": "fan",
+      "endMs": 80106
+    },
+    {
+      "id": "fan-09",
+      "startMs": 85361,
+      "text": "[나아지겠지]",
+      "role": "fan",
+      "endMs": 86571
+    },
+    {
+      "id": "fan-10",
+      "startMs": 95789,
+      "text": "Maybe tomorrow tomorrow tomorrow",
+      "role": "fan",
+      "endMs": 99334
+    },
+    {
+      "id": "fan-11",
+      "startMs": 119103,
+      "text": "낫겠어",
+      "role": "fan",
+      "endMs": 120480
+    },
+    {
+      "id": "fan-12",
+      "startMs": 123775,
+      "text": "나아지겠지",
+      "role": "fan",
+      "endMs": 124984
+    },
+    {
+      "id": "fan-13",
+      "startMs": 134118,
+      "text": "Maybe tomorrow tomorrow tomorrow",
+      "role": "fan",
+      "endMs": 137664
+    },
+    {
+      "id": "fan-14",
+      "startMs": 183835,
+      "text": "[나아지겠지]",
+      "role": "fan",
+      "endMs": 185044
+    },
+    {
+      "id": "fan-15",
+      "startMs": 194262,
+      "text": "Maybe tomorrow tomorrow tomorrow",
+      "role": "fan",
+      "endMs": 197765
+    },
+    {
+      "id": "fan-16",
+      "startMs": 201019,
+      "text": "[ 함성 ]",
+      "role": "fan",
+      "endMs": 203771
+    }
+  ]
 }

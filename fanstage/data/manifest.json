@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 23,
+  "version": 24,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "id": "day6-maybe-tomorrow",
-      "revision": 2,
+      "revision": 3,
       "path": "songs/day6/maybe-tomorrow.json"
     },
     {
