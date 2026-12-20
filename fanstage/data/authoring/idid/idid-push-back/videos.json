@@ -4,9 +4,269 @@
   "videos": {
     "dWZCMV5ZEFk": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 164420,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 1355,
+            "endMs": 2690,
+            "text": "[함성]",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 4191,
+            "endMs": 5985,
+            "text": "Don't push back",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 6861,
+            "endMs": 7778,
+            "text": "like that",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 11824,
+            "endMs": 12324,
+            "text": "Price tag",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 13367,
+            "endMs": 14285,
+            "text": "My way",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 16453,
+            "endMs": 17246,
+            "text": "Savage",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 18247,
+            "endMs": 19623,
+            "text": "교복 바지는 색깔",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 23919,
+            "endMs": 25171,
+            "text": "Rockin'",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 26922,
+            "endMs": 27464,
+            "text": "(Got that)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 29341,
+            "endMs": 30009,
+            "text": "(Right there)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 44148,
+            "endMs": 47401,
+            "text": "[함성]",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 47401,
+            "endMs": 48861,
+            "text": "기다려왔어",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 52072,
+            "endMs": 53741,
+            "text": "we 'bout to blow",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 55409,
+            "endMs": 56118,
+            "text": "몰라",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 57745,
+            "endMs": 58245,
+            "text": "찾아",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 62541,
+            "endMs": 63709,
+            "text": "Step back",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 69173,
+            "endMs": 70090,
+            "text": "Price tag",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 71383,
+            "endMs": 79516,
+            "text": "Don't push back",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 80935,
+            "endMs": 81852,
+            "text": "don't push back",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 83103,
+            "endMs": 84271,
+            "text": "switchin'",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 85689,
+            "endMs": 86649,
+            "text": "Swimming",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 88150,
+            "endMs": 89276,
+            "text": "ambition",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 90527,
+            "endMs": 91070,
+            "text": "Vision",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 101747,
+            "endMs": 105000,
+            "text": "[함성]",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 105000,
+            "endMs": 106460,
+            "text": "기다려왔어",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 109755,
+            "endMs": 111340,
+            "text": "we 'bout to blow",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 113008,
+            "endMs": 113717,
+            "text": "몰라",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 115344,
+            "endMs": 115844,
+            "text": "찾아",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 120140,
+            "endMs": 121308,
+            "text": "Step back",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 126855,
+            "endMs": 127690,
+            "text": "Price tag",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 128899,
+            "endMs": 137116,
+            "text": "Don't push back",
+            "role": "fan"
+          },
+          {
+            "id": "fan-32",
+            "startMs": 138659,
+            "endMs": 140411,
+            "text": "don't push back",
+            "role": "fan"
+          },
+          {
+            "id": "fan-33",
+            "startMs": 141495,
+            "endMs": 142705,
+            "text": "(아!이!딧!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-34",
+            "startMs": 143872,
+            "endMs": 145165,
+            "text": "(아!이!딧!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-35",
+            "startMs": 149920,
+            "endMs": 157511,
+            "text": "Don't push back",
+            "role": "fan"
+          },
+          {
+            "id": "fan-36",
+            "startMs": 159847,
+            "endMs": 163267,
+            "text": "[함성]",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "cd6aed53b78afe1f942447216901a1a538ebce5ab96efb23517ec4328a2986da",
+      "sync": {
+        "referenceMs": 30739,
+        "originMs": 1355,
+        "anchorCueID": "fan-01",
+        "points": []
       }
     }
   }
