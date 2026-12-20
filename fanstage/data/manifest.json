@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 43,
+  "version": 44,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -330,7 +330,7 @@
     },
     {
       "id": "stray-kids-yayaya",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/yayaya.json"
     },
     {

@@ -1,4 +1,340 @@
 {
   "schemaVersion": 1,
-  "standard": null
+  "standard": {
+    "sourceVideoID": "bxdr2gtr1sQ",
+    "sourceDurationMs": 208956,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 8275,
+        "endMs": 12112,
+        "text": "Stray Kids",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 12112,
+        "endMs": 15082,
+        "text": "Watch out",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 16850,
+        "endMs": 24558,
+        "text": "야야 야야 야야 야야 야야 야야 야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 24558,
+        "endMs": 28161,
+        "text": "(야)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 24558,
+        "endMs": 28161,
+        "text": "(whoo)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 28161,
+        "endMs": 31498,
+        "text": "(아 왜?)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 39039,
+        "endMs": 42075,
+        "text": "I said, they the best, that's true 빨리 섭외해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 42075,
+        "endMs": 45879,
+        "text": "무대들을 볼 때",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 50551,
+        "endMs": 53153,
+        "text": "골칫거리 (ye)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 60194,
+        "endMs": 64131,
+        "text": "(day day day)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 64131,
+        "endMs": 66867,
+        "text": "내 손을 꼭 붙잡아줘",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 66867,
+        "endMs": 70437,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 70437,
+        "endMs": 74208,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 74208,
+        "endMs": 77711,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 77711,
+        "endMs": 79546,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 79546,
+        "endMs": 80848,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 81915,
+        "endMs": 86453,
+        "text": "(ey)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 86453,
+        "endMs": 89990,
+        "text": "(uh)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 92659,
+        "endMs": 96396,
+        "text": "분출",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 96396,
+        "endMs": 98165,
+        "text": "Pop, pop, pop, pop, pop",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 98165,
+        "endMs": 100033,
+        "text": "Dot, dot, dot, dot 당",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 102736,
+        "endMs": 107241,
+        "text": "(ey)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 102736,
+        "endMs": 107241,
+        "text": "(ey)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 107241,
+        "endMs": 111478,
+        "text": "treasure (ey)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 118452,
+        "endMs": 122389,
+        "text": "(day day day)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 122389,
+        "endMs": 124892,
+        "text": "내 손을 꼭 붙잡아줘",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 124892,
+        "endMs": 128462,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 128462,
+        "endMs": 132199,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 132199,
+        "endMs": 135769,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 135769,
+        "endMs": 137604,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 137604,
+        "endMs": 139106,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-32",
+        "startMs": 139106,
+        "endMs": 143377,
+        "text": "뭐 어때 (whoo)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-33",
+        "startMs": 143377,
+        "endMs": 147414,
+        "text": "뭐 어때 (whoo)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-34",
+        "startMs": 151018,
+        "endMs": 154655,
+        "text": "baby baby (ah)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-35",
+        "startMs": 154655,
+        "endMs": 158091,
+        "text": "듣길",
+        "role": "fan"
+      },
+      {
+        "id": "fan-36",
+        "startMs": 158091,
+        "endMs": 161695,
+        "text": "준비",
+        "role": "fan"
+      },
+      {
+        "id": "fan-37",
+        "startMs": 167301,
+        "endMs": 170437,
+        "text": "네가 하나 알려줬어 출구 없어 no way",
+        "role": "fan"
+      },
+      {
+        "id": "fan-38",
+        "startMs": 170437,
+        "endMs": 173974,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-39",
+        "startMs": 173974,
+        "endMs": 177744,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-40",
+        "startMs": 177744,
+        "endMs": 181281,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-41",
+        "startMs": 181281,
+        "endMs": 183116,
+        "text": "야야야 Say what",
+        "role": "fan"
+      },
+      {
+        "id": "fan-42",
+        "startMs": 183116,
+        "endMs": 184952,
+        "text": "야야야 One more time",
+        "role": "fan"
+      },
+      {
+        "id": "fan-43",
+        "startMs": 184952,
+        "endMs": 188522,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-44",
+        "startMs": 188522,
+        "endMs": 192259,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-45",
+        "startMs": 192259,
+        "endMs": 195829,
+        "text": "야야야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-46",
+        "startMs": 195829,
+        "endMs": 197664,
+        "text": "야야야 Say what",
+        "role": "fan"
+      },
+      {
+        "id": "fan-47",
+        "startMs": 197664,
+        "endMs": 200868,
+        "text": "야야야",
+        "role": "fan"
+      }
+    ]
+  }
 }
