@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 28,
+  "version": 29,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -395,7 +395,7 @@
     },
     {
       "id": "stray-kids-jjam",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/jjam.json"
     },
     {
