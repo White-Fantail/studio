@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 37,
+  "version": 38,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -350,7 +350,7 @@
     },
     {
       "id": "stray-kids-my-pace",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/my-pace.json"
     },
     {
