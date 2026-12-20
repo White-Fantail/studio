@@ -4,9 +4,255 @@
   "videos": {
     "Dab4EENTW5I": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 257300,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 64115,
+            "endMs": 68185,
+            "text": "(스/트/레/이/키/즈/미/로)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 70454,
+            "endMs": 75893,
+            "text": "(I'm okay)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 77928,
+            "endMs": 83567,
+            "text": "(Fly all day)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 83567,
+            "endMs": 87538,
+            "text": "저 위로 갈래",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 87538,
+            "endMs": 91375,
+            "text": "더 높이 날래",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 91375,
+            "endMs": 95112,
+            "text": "저 위로 갈래",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 95112,
+            "endMs": 98749,
+            "text": "더 높이 날래",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 98749,
+            "endMs": 102520,
+            "text": "(yuh)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 102520,
+            "endMs": 104255,
+            "text": "(yuh)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 104255,
+            "endMs": 106123,
+            "text": "처음이라서 다 처음이라서 다",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 112029,
+            "endMs": 114131,
+            "text": "탑은 하나 뭐든 까고 보면 돼 (whoo!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 120304,
+            "endMs": 122106,
+            "text": "(Stray Kids)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 131382,
+            "endMs": 136820,
+            "text": "(I'm okay)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 138856,
+            "endMs": 144495,
+            "text": "(Fly all day)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 144495,
+            "endMs": 148465,
+            "text": "저 위로 갈래",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 148465,
+            "endMs": 152303,
+            "text": "더 높이 날래",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 152303,
+            "endMs": 156040,
+            "text": "저 위로 갈래",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 156040,
+            "endMs": 159677,
+            "text": "더 높이 날래",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 161845,
+            "endMs": 167284,
+            "text": "(I'm okay)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 169320,
+            "endMs": 174959,
+            "text": "(Fly all day)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 174959,
+            "endMs": 177027,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 177027,
+            "endMs": 178762,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 178762,
+            "endMs": 182433,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 187371,
+            "endMs": 188505,
+            "text": "먹어 치워",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 188505,
+            "endMs": 190274,
+            "text": "난 달려 내 꿈을 향하는 모험",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 196580,
+            "endMs": 198382,
+            "text": "(Stray Kids)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 207625,
+            "endMs": 213063,
+            "text": "(I'm okay)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 215099,
+            "endMs": 220738,
+            "text": "(Fly all day)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 222806,
+            "endMs": 228245,
+            "text": "(I'm okay)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 230280,
+            "endMs": 235919,
+            "text": "(Fly all day)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 235919,
+            "endMs": 239890,
+            "text": "저 위로 갈래",
+            "role": "fan"
+          },
+          {
+            "id": "fan-32",
+            "startMs": 239890,
+            "endMs": 243727,
+            "text": "더 높이 날래",
+            "role": "fan"
+          },
+          {
+            "id": "fan-33",
+            "startMs": 243727,
+            "endMs": 247464,
+            "text": "저 위로 갈래",
+            "role": "fan"
+          },
+          {
+            "id": "fan-34",
+            "startMs": 247464,
+            "endMs": 252503,
+            "text": "더 높이 날래",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "dd1034a720b2520d4e13df6f8fbb5c48334e373ec030dbea07302a070f6631f3",
+      "sync": {
+        "referenceMs": 20521,
+        "originMs": 64115,
+        "anchorCueID": "fan-01",
+        "points": []
       }
     }
   }
