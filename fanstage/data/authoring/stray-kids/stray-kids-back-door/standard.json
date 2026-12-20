@@ -2,78 +2,316 @@
   "schemaVersion": 1,
   "standard": {
     "sourceVideoID": "eWna36aY7gA",
-    "sourceDurationMs": 200161,
+    "sourceDurationMs": 200156,
     "sourceKind": "official-guide",
     "originMs": null,
     "cues": [
       {
-        "id": "draft-landmark-01",
-        "startMs": 26660,
-        "endMs": 27860,
-        "text": "함성!",
+        "id": "fan-01",
+        "startMs": 17217,
+        "endMs": 17718,
+        "text": "에고 어기어차",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-02",
-        "startMs": 60880,
-        "endMs": 61880,
-        "text": "문장 끝 응답",
+        "id": "fan-02",
+        "startMs": 17217,
+        "endMs": 19119,
+        "text": "뻐근한 거",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-03",
-        "startMs": 64010,
-        "endMs": 65010,
-        "text": "문장 끝 응답",
+        "id": "fan-03",
+        "startMs": 19853,
+        "endMs": 21321,
+        "text": "누구라도",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-04",
-        "startMs": 66360,
-        "endMs": 67360,
-        "text": "문장 끝 응답",
+        "id": "fan-04",
+        "startMs": 22155,
+        "endMs": 23557,
+        "text": "밤새",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-05",
-        "startMs": 79520,
-        "endMs": 80720,
-        "text": "함성!",
+        "id": "fan-05",
+        "startMs": 24291,
+        "endMs": 25759,
+        "text": "방생",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-06",
-        "startMs": 114780,
-        "endMs": 115980,
-        "text": "함성!",
+        "id": "fan-06",
+        "startMs": 26493,
+        "endMs": 26593,
+        "text": "(함성)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-07",
-        "startMs": 124230,
-        "endMs": 125230,
-        "text": "문장 끝 응답",
+        "id": "fan-07",
+        "startMs": 45746,
+        "endMs": 46546,
+        "text": "Hey",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-08",
-        "startMs": 126640,
-        "endMs": 127640,
-        "text": "문장 끝 응답",
+        "id": "fan-08",
+        "startMs": 49983,
+        "endMs": 50884,
+        "text": "Hey",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-09",
-        "startMs": 140040,
-        "endMs": 141040,
-        "text": "스키즈!",
+        "id": "fan-09",
+        "startMs": 52686,
+        "endMs": 54054,
+        "text": "back door",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-10",
-        "startMs": 162550,
-        "endMs": 163550,
-        "text": "Stray Kids!",
+        "id": "fan-10",
+        "startMs": 54855,
+        "endMs": 56223,
+        "text": "back door",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 57024,
+        "endMs": 58525,
+        "text": "back door",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 60794,
+        "endMs": 64131,
+        "text": "(보!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 64564,
+        "endMs": 66266,
+        "text": "(go!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 66566,
+        "endMs": 68502,
+        "text": "(몸!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 68769,
+        "endMs": 71038,
+        "text": "호강 시켜 줄게 따라와라와라 back door",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 71271,
+        "endMs": 72539,
+        "text": "괜찮네",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 73140,
+        "endMs": 74675,
+        "text": "팡파르",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 75342,
+        "endMs": 77444,
+        "text": "caffeine",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 78111,
+        "endMs": 79880,
+        "text": "참깨",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 80614,
+        "endMs": 80747,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 99132,
+        "endMs": 99933,
+        "text": "Hey",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 103370,
+        "endMs": 104237,
+        "text": "Hey",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 106073,
+        "endMs": 107407,
+        "text": "back door",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 108241,
+        "endMs": 109576,
+        "text": "back door",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 110410,
+        "endMs": 111878,
+        "text": "back door",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 113981,
+        "endMs": 115382,
+        "text": "Knock knock",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 115382,
+        "endMs": 115515,
+        "text": "Lights out",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 116783,
+        "endMs": 116950,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 124925,
+        "endMs": 126927,
+        "text": "(려!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 127260,
+        "endMs": 129029,
+        "text": "(아!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 129463,
+        "endMs": 130764,
+        "text": "rum pum pum pum",
+        "role": "fan"
+      },
+      {
+        "id": "fan-32",
+        "startMs": 133934,
+        "endMs": 135602,
+        "text": "wow wow wow yeah",
+        "role": "fan"
+      },
+      {
+        "id": "fan-33",
+        "startMs": 136269,
+        "endMs": 137738,
+        "text": "와 와 와 ey",
+        "role": "fan"
+      },
+      {
+        "id": "fan-34",
+        "startMs": 138338,
+        "endMs": 139906,
+        "text": "라 라 라 hey",
+        "role": "fan"
+      },
+      {
+        "id": "fan-35",
+        "startMs": 140240,
+        "endMs": 141675,
+        "text": "(스/키/즈)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-36",
+        "startMs": 141675,
+        "endMs": 143010,
+        "text": "back door",
+        "role": "fan"
+      },
+      {
+        "id": "fan-37",
+        "startMs": 143844,
+        "endMs": 145178,
+        "text": "back door",
+        "role": "fan"
+      },
+      {
+        "id": "fan-38",
+        "startMs": 146013,
+        "endMs": 147514,
+        "text": "back door",
+        "role": "fan"
+      },
+      {
+        "id": "fan-39",
+        "startMs": 149449,
+        "endMs": 150584,
+        "text": "Knock Knock",
+        "role": "fan"
+      },
+      {
+        "id": "fan-40",
+        "startMs": 153353,
+        "endMs": 154621,
+        "text": "오늘도 we do our thang",
+        "role": "fan"
+      },
+      {
+        "id": "fan-41",
+        "startMs": 157724,
+        "endMs": 159026,
+        "text": "오늘 밤도 짖어 ey",
+        "role": "fan"
+      },
+      {
+        "id": "fan-42",
+        "startMs": 162162,
+        "endMs": 163430,
+        "text": "오늘도 we do our thang",
+        "role": "fan"
+      },
+      {
+        "id": "fan-43",
+        "startMs": 177077,
+        "endMs": 182015,
+        "text": "(스/트/레/이/키/즈/백도어)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-44",
+        "startMs": 182015,
+        "endMs": 185152,
+        "text": "(스/키/즈)",
         "role": "fan"
       }
     ]
