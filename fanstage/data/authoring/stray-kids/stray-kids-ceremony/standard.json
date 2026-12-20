@@ -7,130 +7,172 @@
     "originMs": null,
     "cues": [
       {
-        "id": "draft-custom-01",
-        "startMs": 47050,
-        "endMs": 48000,
-        "text": "CEREMONY! (임시 음성 응원)",
+        "id": "fan-01",
+        "startMs": 8575,
+        "endMs": 8909,
+        "text": "hooray",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-02",
-        "startMs": 47050,
-        "endMs": 47850,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-02",
+        "startMs": 10510,
+        "endMs": 10844,
+        "text": "hooray",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-03",
-        "startMs": 48960,
-        "endMs": 49760,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-03",
+        "startMs": 13881,
+        "endMs": 14281,
+        "text": "Yuh, yuh, yuh, yuh",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-04",
-        "startMs": 53080,
-        "endMs": 53880,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-04",
+        "startMs": 19786,
+        "endMs": 20153,
+        "text": "pop it",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-05",
-        "startMs": 58370,
-        "endMs": 59170,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-05",
+        "startMs": 21722,
+        "endMs": 22089,
+        "text": "big news topic",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-06",
-        "startMs": 60990,
-        "endMs": 61790,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-06",
+        "startMs": 23790,
+        "endMs": 24124,
+        "text": "trophy",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-07",
-        "startMs": 65010,
-        "endMs": 65810,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-07",
+        "startMs": 48282,
+        "endMs": 48582,
+        "text": "hooray",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-08",
-        "startMs": 68800,
-        "endMs": 69600,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-08",
+        "startMs": 50150,
+        "endMs": 50584,
+        "text": "hooray",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-09",
-        "startMs": 118430,
-        "endMs": 119230,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-09",
+        "startMs": 53587,
+        "endMs": 55255,
+        "text": "Karma, karma, karma, karma",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-10",
-        "startMs": 120410,
-        "endMs": 121210,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-10",
+        "startMs": 58892,
+        "endMs": 59259,
+        "text": "CEREMONY",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-11",
-        "startMs": 124580,
-        "endMs": 125380,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-11",
+        "startMs": 62930,
+        "endMs": 63297,
+        "text": "hooray",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-12",
-        "startMs": 129910,
-        "endMs": 130710,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-12",
+        "startMs": 66934,
+        "endMs": 67301,
+        "text": "CEREMONY",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-13",
-        "startMs": 132490,
-        "endMs": 133290,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-13",
+        "startMs": 70804,
+        "endMs": 71138,
+        "text": "hooray",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-14",
-        "startMs": 136380,
-        "endMs": 137180,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-14",
+        "startMs": 85252,
+        "endMs": 85686,
+        "text": "봉 봉 봉 ho",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-15",
-        "startMs": 140450,
-        "endMs": 141250,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-15",
+        "startMs": 119620,
+        "endMs": 119953,
+        "text": "hooray",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-16",
-        "startMs": 153550,
-        "endMs": 154350,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-16",
+        "startMs": 121555,
+        "endMs": 122055,
+        "text": "hooray",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-17",
-        "startMs": 156020,
-        "endMs": 156820,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-17",
+        "startMs": 124958,
+        "endMs": 126626,
+        "text": "Karma, karma, karma, karma",
+        "role": "fan"
       },
       {
-        "id": "draft-landmark-18",
-        "startMs": 157620,
-        "endMs": 158420,
-        "text": "응원봉 위로",
-        "role": "guide"
+        "id": "fan-18",
+        "startMs": 130263,
+        "endMs": 130630,
+        "text": "CEREMONY",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 134334,
+        "endMs": 134668,
+        "text": "hooray",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 138305,
+        "endMs": 138638,
+        "text": "CEREMONY",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 142209,
+        "endMs": 142509,
+        "text": "hooray",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 154721,
+        "endMs": 156356,
+        "text": "Karma, karma, karma, karma",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 156690,
+        "endMs": 157891,
+        "text": "Calmer, calmer, calmer",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 158392,
+        "endMs": 158658,
+        "text": "CEREMONY",
+        "role": "fan"
       }
     ]
   }
