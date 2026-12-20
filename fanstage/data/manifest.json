@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 46,
+  "version": 48,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -365,7 +365,7 @@
     },
     {
       "id": "stray-kids-side-effects",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/side-effects.json"
     },
     {
@@ -390,7 +390,7 @@
     },
     {
       "id": "stray-kids-the-view",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/the-view.json"
     },
     {
