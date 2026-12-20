@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 38,
+  "version": 39,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -355,7 +355,7 @@
     },
     {
       "id": "stray-kids-i-am-you",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/i-am-you.json"
     },
     {
