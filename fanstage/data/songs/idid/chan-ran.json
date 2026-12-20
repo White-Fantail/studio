@@ -1,12 +1,265 @@
 {
   "id": "idid-chan-ran",
-  "revision": 1,
+  "revision": 2,
   "artistID": "idid",
   "title": "제멋대로 찬란하게 (CHAN-RAN)",
-  "durationMs": 0,
+  "durationMs": 192610,
   "youtubeID": "ddzl1LDe9Ec",
-  "kind": "guide",
-  "note": "Official music or performance video and official artist cheering guide. Scored timing chart awaits review against this exact playback source.",
-  "cues": [],
-  "guideYoutubeID": "LRIb-_Iez7s"
+  "kind": "chant",
+  "guideYoutubeID": "LRIb-_Iez7s",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 390,
+      "endMs": 2475,
+      "text": "(함성)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-02",
+      "startMs": 4436,
+      "endMs": 4811,
+      "text": "(Gameplay!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-03",
+      "startMs": 7397,
+      "endMs": 7814,
+      "text": "(Main stage!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-04",
+      "startMs": 13653,
+      "endMs": 15447,
+      "text": "Let's go",
+      "role": "fan"
+    },
+    {
+      "id": "fan-05",
+      "startMs": 17073,
+      "endMs": 18450,
+      "text": "(어딨어!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-06",
+      "startMs": 20118,
+      "endMs": 21453,
+      "text": "(뒤집어!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-07",
+      "startMs": 30503,
+      "endMs": 32756,
+      "text": "우리들만의 속도를",
+      "role": "fan"
+    },
+    {
+      "id": "fan-08",
+      "startMs": 40388,
+      "endMs": 41014,
+      "text": "(생각해!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-09",
+      "startMs": 42390,
+      "endMs": 43641,
+      "text": "Like it",
+      "role": "fan"
+    },
+    {
+      "id": "fan-10",
+      "startMs": 48229,
+      "endMs": 49230,
+      "text": "(Feel the flow)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-11",
+      "startMs": 54986,
+      "endMs": 55695,
+      "text": "(Ah yeah)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-12",
+      "startMs": 57989,
+      "endMs": 58782,
+      "text": "(E-Oh!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-13",
+      "startMs": 60575,
+      "endMs": 61242,
+      "text": "(Feel! Feel! Feel! Feel!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-14",
+      "startMs": 62702,
+      "endMs": 64371,
+      "text": "(맞아 내 멋대로!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-15",
+      "startMs": 66247,
+      "endMs": 67040,
+      "text": "Oh yeah",
+      "role": "fan"
+    },
+    {
+      "id": "fan-16",
+      "startMs": 68583,
+      "endMs": 72045,
+      "text": "(함성)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-17",
+      "startMs": 80845,
+      "endMs": 81679,
+      "text": "OK",
+      "role": "fan"
+    },
+    {
+      "id": "fan-18",
+      "startMs": 81679,
+      "endMs": 82055,
+      "text": "OK",
+      "role": "fan"
+    },
+    {
+      "id": "fan-19",
+      "startMs": 90480,
+      "endMs": 92524,
+      "text": "우리들만의",
+      "role": "fan"
+    },
+    {
+      "id": "fan-20",
+      "startMs": 100365,
+      "endMs": 100990,
+      "text": "(생각해!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-21",
+      "startMs": 102367,
+      "endMs": 103618,
+      "text": "Like it",
+      "role": "fan"
+    },
+    {
+      "id": "fan-22",
+      "startMs": 108206,
+      "endMs": 109249,
+      "text": "(Feel the flow)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-23",
+      "startMs": 114963,
+      "endMs": 115713,
+      "text": "(Ah yeah)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-24",
+      "startMs": 117966,
+      "endMs": 118758,
+      "text": "(E-Oh!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-25",
+      "startMs": 120635,
+      "endMs": 121261,
+      "text": "(Feel! Feel! Feel! Feel!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-26",
+      "startMs": 122720,
+      "endMs": 124347,
+      "text": "(맞아 내 멋대로!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-27",
+      "startMs": 126224,
+      "endMs": 127058,
+      "text": "Oh yeah",
+      "role": "fan"
+    },
+    {
+      "id": "fan-28",
+      "startMs": 132230,
+      "endMs": 132689,
+      "text": "(hey!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-29",
+      "startMs": 135233,
+      "endMs": 136276,
+      "text": "(hey! hey!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-30",
+      "startMs": 150540,
+      "endMs": 153084,
+      "text": "아!이!딧!",
+      "role": "fan"
+    },
+    {
+      "id": "fan-31",
+      "startMs": 157755,
+      "endMs": 158673,
+      "text": "(Feel the flow)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-32",
+      "startMs": 164471,
+      "endMs": 165138,
+      "text": "(Ah yeah)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-33",
+      "startMs": 167474,
+      "endMs": 168224,
+      "text": "(E-Oh!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-34",
+      "startMs": 170143,
+      "endMs": 170685,
+      "text": "(Feel! Feel! Feel! Feel!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-35",
+      "startMs": 172187,
+      "endMs": 173313,
+      "text": "(맞아 내 멋대로!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-36",
+      "startMs": 176107,
+      "endMs": 180653,
+      "text": "아!이!딧! Let's Go!",
+      "role": "fan"
+    }
+  ]
 }

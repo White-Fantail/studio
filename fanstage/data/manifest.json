@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 19,
+  "version": 20,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -105,7 +105,7 @@
     },
     {
       "id": "idid-chan-ran",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/idid/chan-ran.json"
     },
     {
