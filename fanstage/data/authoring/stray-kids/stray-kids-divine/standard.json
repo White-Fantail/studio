@@ -1,4 +1,172 @@
 {
   "schemaVersion": 1,
-  "standard": null
+  "standard": {
+    "sourceVideoID": "wIJ2TcnDKPs",
+    "sourceDurationMs": 194444,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 36603,
+        "endMs": 37004,
+        "text": "DU DU DU",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 42376,
+        "endMs": 43143,
+        "text": "(Uh yeah)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 44711,
+        "endMs": 45245,
+        "text": "(Uh yeah)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 47047,
+        "endMs": 47347,
+        "text": "(Uh yeah)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 53487,
+        "endMs": 53921,
+        "text": "masterpiece",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 58091,
+        "endMs": 58759,
+        "text": "inner peace",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 63730,
+        "endMs": 64031,
+        "text": "(We make it right, we make it right)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 68502,
+        "endMs": 68936,
+        "text": "(We make it right, we make it right)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 78178,
+        "endMs": 78612,
+        "text": "(We make it right, we make it right)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 102169,
+        "endMs": 102736,
+        "text": "masterpiece",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 106707,
+        "endMs": 107174,
+        "text": "inner peace",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 112212,
+        "endMs": 112546,
+        "text": "(We make it right, we make it right)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 116917,
+        "endMs": 117250,
+        "text": "(We make it right, we make it right)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 126593,
+        "endMs": 127127,
+        "text": "(We make it right, we make it right)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 146613,
+        "endMs": 146947,
+        "text": "덩 기덕 쿵 더러러",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 150784,
+        "endMs": 151118,
+        "text": "(We make it right, we make it right)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 153086,
+        "endMs": 154154,
+        "text": "덩 기덕 쿵 더러러 (THIS THAT NEW POP)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 156089,
+        "endMs": 156723,
+        "text": "덩 기덕 쿵 더러러 (WATCH IT GO POP)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 158525,
+        "endMs": 158859,
+        "text": "덩 기덕 쿵 더러러 (THIS THAT NEW POP)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 165132,
+        "endMs": 165932,
+        "text": "(We make it right, we make it right)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 170437,
+        "endMs": 170804,
+        "text": "(We make it right, we make it right)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 175208,
+        "endMs": 175609,
+        "text": "(We make it right, we make it right)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 183984,
+        "endMs": 184151,
+        "text": "잘 놀았다",
+        "role": "fan"
+      }
+    ]
+  }
 }

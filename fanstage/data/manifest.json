@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 26,
+  "version": 27,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -400,7 +400,7 @@
     },
     {
       "id": "stray-kids-divine",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/divine.json"
     },
     {
