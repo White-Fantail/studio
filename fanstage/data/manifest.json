@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 45,
+  "version": 46,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -335,7 +335,7 @@
     },
     {
       "id": "stray-kids-beware",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/beware.json"
     },
     {
