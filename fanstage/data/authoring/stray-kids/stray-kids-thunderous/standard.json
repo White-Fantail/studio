@@ -2,127 +2,232 @@
   "schemaVersion": 1,
   "standard": {
     "sourceVideoID": "oph82d7yaSY",
-    "sourceDurationMs": 190021,
+    "sourceDurationMs": 190009,
     "sourceKind": "official-guide",
     "originMs": null,
     "cues": [
       {
-        "id": "draft-landmark-01",
-        "startMs": 34780,
-        "endMs": 35780,
-        "text": "문장 끝 응답",
+        "id": "fan-01",
+        "startMs": 13180,
+        "endMs": 15649,
+        "text": "창빈이란다",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-02",
-        "startMs": 58480,
-        "endMs": 59480,
-        "text": "후렴 응답",
+        "id": "fan-02",
+        "startMs": 16650,
+        "endMs": 18418,
+        "text": "ey",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-03",
-        "startMs": 61280,
-        "endMs": 62280,
-        "text": "후렴 응답",
+        "id": "fan-03",
+        "startMs": 28629,
+        "endMs": 30030,
+        "text": "콧대 목 핏대와 함께 세운 줏대",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-04",
-        "startMs": 65730,
-        "endMs": 66730,
-        "text": "후렴 응답",
+        "id": "fan-04",
+        "startMs": 32766,
+        "endMs": 35168,
+        "text": "빵빵 빵빵",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-05",
-        "startMs": 69270,
-        "endMs": 70270,
-        "text": "후렴 응답",
+        "id": "fan-05",
+        "startMs": 39473,
+        "endMs": 41108,
+        "text": "(번져!)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-06",
-        "startMs": 73260,
-        "endMs": 74260,
-        "text": "후렴 응답",
+        "id": "fan-06",
+        "startMs": 55055,
+        "endMs": 56490,
+        "text": "퉤 퉤 퉤",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-07",
-        "startMs": 95130,
-        "endMs": 96130,
-        "text": "두 번 응답",
+        "id": "fan-07",
+        "startMs": 60193,
+        "endMs": 61995,
+        "text": "(퉤 퉤 퉤)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-08",
-        "startMs": 101660,
-        "endMs": 102660,
-        "text": "문장 끝 응답",
+        "id": "fan-08",
+        "startMs": 69503,
+        "endMs": 70804,
+        "text": "(빠라바밤)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-09",
-        "startMs": 126800,
-        "endMs": 127800,
-        "text": "후렴 응답",
+        "id": "fan-09",
+        "startMs": 72306,
+        "endMs": 73473,
+        "text": "(빠라바밤)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-10",
-        "startMs": 129820,
-        "endMs": 130820,
-        "text": "후렴 응답",
+        "id": "fan-10",
+        "startMs": 74975,
+        "endMs": 76043,
+        "text": "BANG BANG BANG BOOM",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-11",
-        "startMs": 135160,
-        "endMs": 136160,
-        "text": "짧게 응답",
+        "id": "fan-11",
+        "startMs": 80714,
+        "endMs": 81548,
+        "text": "소리소리소리",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-12",
-        "startMs": 138130,
-        "endMs": 139130,
-        "text": "짧게 응답",
+        "id": "fan-12",
+        "startMs": 84685,
+        "endMs": 85786,
+        "text": "도리도리",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-13",
-        "startMs": 151540,
-        "endMs": 152540,
-        "text": "두 번 응답",
+        "id": "fan-13",
+        "startMs": 85819,
+        "endMs": 86453,
+        "text": "많아",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-14",
-        "startMs": 163120,
-        "endMs": 164120,
-        "text": "후렴 응답",
+        "id": "fan-14",
+        "startMs": 85819,
+        "endMs": 87821,
+        "text": "말아",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-15",
-        "startMs": 167510,
-        "endMs": 168510,
-        "text": "후렴 응답",
+        "id": "fan-15",
+        "startMs": 88355,
+        "endMs": 89923,
+        "text": "틱틱틱",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-16",
-        "startMs": 170930,
-        "endMs": 171930,
-        "text": "후렴 응답",
+        "id": "fan-16",
+        "startMs": 94027,
+        "endMs": 96930,
+        "text": "(whoo)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-17",
-        "startMs": 175020,
-        "endMs": 176020,
-        "text": "후렴 응답",
+        "id": "fan-17",
+        "startMs": 97397,
+        "endMs": 98065,
+        "text": "(What's up?)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 98598,
+        "endMs": 99366,
+        "text": "(나나 봐)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 99900,
+        "endMs": 100767,
+        "text": "치워놓고 버려",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 106373,
+        "endMs": 108008,
+        "text": "(번져!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 121955,
+        "endMs": 123390,
+        "text": "퉤 퉤 퉤",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 128695,
+        "endMs": 130464,
+        "text": "(퉤 퉤 퉤)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 139873,
+        "endMs": 141908,
+        "text": "(비켜라)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 147814,
+        "endMs": 148915,
+        "text": "(해!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 147814,
+        "endMs": 150584,
+        "text": "(백!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 150617,
+        "endMs": 152319,
+        "text": "대답해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 154821,
+        "endMs": 155422,
+        "text": "뱉어",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 156156,
+        "endMs": 156957,
+        "text": "Back off",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 156990,
+        "endMs": 158291,
+        "text": "퉤 퉤 퉤",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 171271,
+        "endMs": 172572,
+        "text": "(빠라바밤)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 174074,
+        "endMs": 175242,
+        "text": "(빠라바밤)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-32",
+        "startMs": 176743,
+        "endMs": 177811,
+        "text": "BANG BANG BANG BOOM",
         "role": "fan"
       }
     ]

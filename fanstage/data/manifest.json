@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 30,
+  "version": 31,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -90,7 +90,7 @@
     },
     {
       "id": "stray-kids-thunderous",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/thunderous.json"
     },
     {
