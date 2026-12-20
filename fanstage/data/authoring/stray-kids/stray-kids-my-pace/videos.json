@@ -4,9 +4,371 @@
   "videos": {
     "pok5yDw77uM": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 226858,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 32276,
+            "endMs": 37081,
+            "text": "NaNaNaNaNa",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 38509,
+            "endMs": 43256,
+            "text": "NaNaNaNaNa",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 43256,
+            "endMs": 47692,
+            "text": "(Yes I'm) (Yes I'm)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 50895,
+            "endMs": 53831,
+            "text": "(내가) (내가)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 56701,
+            "endMs": 59337,
+            "text": "하지 마 하지 마",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 59337,
+            "endMs": 62807,
+            "text": "(ey ey)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 62807,
+            "endMs": 65409,
+            "text": "Stop it now",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 68646,
+            "endMs": 71749,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 71749,
+            "endMs": 74852,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 74852,
+            "endMs": 78389,
+            "text": "아냐 Baby",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 78389,
+            "endMs": 80358,
+            "text": "Take your time",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 80358,
+            "endMs": 83194,
+            "text": "(My Pace)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 83194,
+            "endMs": 84862,
+            "text": "(하지마)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 84862,
+            "endMs": 86697,
+            "text": "괜찮아",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 86697,
+            "endMs": 89100,
+            "text": "(hey!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 89100,
+            "endMs": 90835,
+            "text": "(ho!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 90835,
+            "endMs": 92870,
+            "text": "보고 달려가 Oh!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 94205,
+            "endMs": 99010,
+            "text": "NaNaNaNaNa",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 100378,
+            "endMs": 105449,
+            "text": "NaNaNaNaNa",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 107018,
+            "endMs": 110354,
+            "text": "(쳐다봐) (uh)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 113090,
+            "endMs": 116427,
+            "text": "왜 일까 (ha) 왜 일까 (uh)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 118896,
+            "endMs": 121499,
+            "text": "모르고 고르는 선택의 연속 이거라도 뭐라도",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 124502,
+            "endMs": 125836,
+            "text": "(다른 애들 봐)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 125836,
+            "endMs": 127438,
+            "text": "(다른 애들관)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 127438,
+            "endMs": 130574,
+            "text": "욕심만 가득",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 130574,
+            "endMs": 131575,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 131642,
+            "endMs": 133678,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 133678,
+            "endMs": 136781,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 136781,
+            "endMs": 140318,
+            "text": "아냐 Baby",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 140318,
+            "endMs": 142286,
+            "text": "Take your time",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 142286,
+            "endMs": 145122,
+            "text": "(My Pace)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-32",
+            "startMs": 145122,
+            "endMs": 146791,
+            "text": "(하지마)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-33",
+            "startMs": 146791,
+            "endMs": 148626,
+            "text": "괜찮아",
+            "role": "fan"
+          },
+          {
+            "id": "fan-34",
+            "startMs": 148626,
+            "endMs": 151028,
+            "text": "(hey!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-35",
+            "startMs": 151028,
+            "endMs": 152763,
+            "text": "(ho!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-36",
+            "startMs": 152763,
+            "endMs": 154799,
+            "text": "보고 달려가 Oh!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-37",
+            "startMs": 154799,
+            "endMs": 172558,
+            "text": "I don't know",
+            "role": "fan"
+          },
+          {
+            "id": "fan-38",
+            "startMs": 172558,
+            "endMs": 178797,
+            "text": "I want to know",
+            "role": "fan"
+          },
+          {
+            "id": "fan-39",
+            "startMs": 181467,
+            "endMs": 185204,
+            "text": "길에서",
+            "role": "fan"
+          },
+          {
+            "id": "fan-40",
+            "startMs": 192578,
+            "endMs": 194713,
+            "text": "My Pace",
+            "role": "fan"
+          },
+          {
+            "id": "fan-41",
+            "startMs": 194713,
+            "endMs": 196248,
+            "text": "하지마",
+            "role": "fan"
+          },
+          {
+            "id": "fan-42",
+            "startMs": 196248,
+            "endMs": 198884,
+            "text": "달려도 괜찮아",
+            "role": "fan"
+          },
+          {
+            "id": "fan-43",
+            "startMs": 198884,
+            "endMs": 201287,
+            "text": "(hey!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-44",
+            "startMs": 201287,
+            "endMs": 203055,
+            "text": "(ho!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-45",
+            "startMs": 203055,
+            "endMs": 205057,
+            "text": "보고 달려가 Oh!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-46",
+            "startMs": 206392,
+            "endMs": 211197,
+            "text": "NaNaNaNaNa",
+            "role": "fan"
+          },
+          {
+            "id": "fan-47",
+            "startMs": 212598,
+            "endMs": 218304,
+            "text": "NaNaNaNaNa",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "162a2a671da5464aeb0add813f023726b445e68db22c848f18c2b58c53171a4f",
+      "sync": {
+        "referenceMs": 12846,
+        "originMs": 32276,
+        "anchorCueID": "fan-01",
+        "points": [
+          {
+            "referenceMs": 18000,
+            "playbackMs": 37430
+          },
+          {
+            "referenceMs": 18500,
+            "playbackMs": 37996
+          },
+          {
+            "referenceMs": 24000,
+            "playbackMs": 43430
+          },
+          {
+            "referenceMs": 135600,
+            "playbackMs": 155030
+          },
+          {
+            "referenceMs": 136000,
+            "playbackMs": 166983
+          },
+          {
+            "referenceMs": 188000,
+            "playbackMs": 218983
+          }
+        ]
       }
     }
   }

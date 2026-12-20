@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 36,
+  "version": 39,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -350,17 +350,17 @@
     },
     {
       "id": "stray-kids-my-pace",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/my-pace.json"
     },
     {
       "id": "stray-kids-i-am-you",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/i-am-you.json"
     },
     {
       "id": "stray-kids-miroh",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/miroh.json"
     },
     {
