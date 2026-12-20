@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 34,
+  "version": 36,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -70,7 +70,7 @@
     },
     {
       "id": "stray-kids-lalalala",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/lalalala.json"
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "id": "stray-kids-case-143",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/case-143.json"
     },
     {
