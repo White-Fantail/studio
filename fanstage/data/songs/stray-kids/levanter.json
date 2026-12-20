@@ -1,12 +1,244 @@
 {
   "id": "stray-kids-levanter",
-  "revision": 1,
+  "revision": 2,
   "artistID": "stray-kids",
   "title": "Levanter (바람)",
-  "durationMs": 0,
+  "durationMs": 206472,
   "youtubeID": "Fpgd3ac3_nM",
-  "kind": "guide",
-  "note": "Official artist cheering guide and official playback video. Interactive fan chant timing has not been authored yet.",
-  "cues": [],
-  "guideYoutubeID": "-i_hIglS5Qc"
+  "kind": "chant",
+  "guideYoutubeID": "-i_hIglS5Qc",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 8775,
+      "text": "(스/트/레/이/키/즈/레반터)",
+      "role": "fan",
+      "endMs": 13080
+    },
+    {
+      "id": "fan-02",
+      "startMs": 14248,
+      "text": "(어!)",
+      "role": "fan",
+      "endMs": 17017
+    },
+    {
+      "id": "fan-03",
+      "startMs": 18018,
+      "text": "(어!)",
+      "role": "fan",
+      "endMs": 20087
+    },
+    {
+      "id": "fan-04",
+      "startMs": 27160,
+      "text": "(만!)",
+      "role": "fan",
+      "endMs": 29730
+    },
+    {
+      "id": "fan-05",
+      "startMs": 30497,
+      "text": "(다!)",
+      "role": "fan",
+      "endMs": 32966
+    },
+    {
+      "id": "fan-06",
+      "startMs": 38639,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 41875
+    },
+    {
+      "id": "fan-07",
+      "startMs": 41875,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 44945
+    },
+    {
+      "id": "fan-08",
+      "startMs": 44945,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 50651
+    },
+    {
+      "id": "fan-09",
+      "startMs": 45579,
+      "text": "(껴!)",
+      "role": "fan",
+      "endMs": 50651
+    },
+    {
+      "id": "fan-10",
+      "startMs": 45646,
+      "text": "(느!)",
+      "role": "fan",
+      "endMs": 50651
+    },
+    {
+      "id": "fan-11",
+      "startMs": 46046,
+      "text": "(져!)",
+      "role": "fan",
+      "endMs": 50651
+    },
+    {
+      "id": "fan-12",
+      "startMs": 51418,
+      "text": "(I don't care)",
+      "role": "fan",
+      "endMs": 53453
+    },
+    {
+      "id": "fan-13",
+      "startMs": 53954,
+      "text": "(Just don't care)",
+      "role": "fan",
+      "endMs": 56623
+    },
+    {
+      "id": "fan-14",
+      "startMs": 60027,
+      "text": "모든 게 다,",
+      "role": "fan",
+      "endMs": 63297
+    },
+    {
+      "id": "fan-15",
+      "startMs": 63830,
+      "text": "(Now I know)",
+      "role": "fan",
+      "endMs": 66400
+    },
+    {
+      "id": "fan-16",
+      "startMs": 72940,
+      "text": "I feel the light, I feel the light",
+      "role": "fan",
+      "endMs": 77578
+    },
+    {
+      "id": "fan-17",
+      "startMs": 90257,
+      "text": "처럼",
+      "role": "fan",
+      "endMs": 93126
+    },
+    {
+      "id": "fan-18",
+      "startMs": 93560,
+      "text": "해도",
+      "role": "fan",
+      "endMs": 96530
+    },
+    {
+      "id": "fan-19",
+      "startMs": 102536,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 105806
+    },
+    {
+      "id": "fan-20",
+      "startMs": 105806,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 108942
+    },
+    {
+      "id": "fan-21",
+      "startMs": 108942,
+      "text": "(oh)",
+      "role": "fan",
+      "endMs": 114648
+    },
+    {
+      "id": "fan-22",
+      "startMs": 109843,
+      "text": "(느!)",
+      "role": "fan",
+      "endMs": 114648
+    },
+    {
+      "id": "fan-23",
+      "startMs": 109977,
+      "text": "(껴!)",
+      "role": "fan",
+      "endMs": 114648
+    },
+    {
+      "id": "fan-24",
+      "startMs": 110177,
+      "text": "(져!)",
+      "role": "fan",
+      "endMs": 114648
+    },
+    {
+      "id": "fan-25",
+      "startMs": 115449,
+      "text": "(I don't care)",
+      "role": "fan",
+      "endMs": 117451
+    },
+    {
+      "id": "fan-26",
+      "startMs": 117985,
+      "text": "(Just don't care)",
+      "role": "fan",
+      "endMs": 120620
+    },
+    {
+      "id": "fan-27",
+      "startMs": 124024,
+      "text": "모든 게 다,",
+      "role": "fan",
+      "endMs": 127294
+    },
+    {
+      "id": "fan-28",
+      "startMs": 127828,
+      "text": "(Now I know)",
+      "role": "fan",
+      "endMs": 130397
+    },
+    {
+      "id": "fan-29",
+      "startMs": 136937,
+      "text": "I feel the light, I feel the light",
+      "role": "fan",
+      "endMs": 141575
+    },
+    {
+      "id": "fan-30",
+      "startMs": 165666,
+      "text": "(스/트/레/이/키/즈)",
+      "role": "fan",
+      "endMs": 169036
+    },
+    {
+      "id": "fan-31",
+      "startMs": 169836,
+      "text": "(I don't care)",
+      "role": "fan",
+      "endMs": 171838
+    },
+    {
+      "id": "fan-32",
+      "startMs": 172339,
+      "text": "(Just don't care)",
+      "role": "fan",
+      "endMs": 175008
+    },
+    {
+      "id": "fan-33",
+      "startMs": 178845,
+      "text": "눈앞이 다 (함성)",
+      "role": "fan",
+      "endMs": 188255
+    }
+  ]
 }
