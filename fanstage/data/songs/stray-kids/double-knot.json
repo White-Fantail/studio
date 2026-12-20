@@ -1,12 +1,272 @@
 {
   "id": "stray-kids-double-knot",
-  "revision": 1,
+  "revision": 2,
   "artistID": "stray-kids",
   "title": "Double Knot",
-  "durationMs": 0,
+  "durationMs": 199366,
   "youtubeID": "UWoyeuwj9c0",
-  "kind": "guide",
-  "note": "Official artist cheering guide and official playback video. Interactive fan chant timing has not been authored yet.",
-  "cues": [],
-  "guideYoutubeID": "faRPYDd3EVI"
+  "kind": "chant",
+  "guideYoutubeID": "faRPYDd3EVI",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 12497,
+      "text": "(스/트/레/이/키/즈/더블낫)",
+      "role": "fan",
+      "endMs": 16535
+    },
+    {
+      "id": "fan-02",
+      "startMs": 16535,
+      "text": "털어",
+      "role": "fan",
+      "endMs": 19638
+    },
+    {
+      "id": "fan-03",
+      "startMs": 19638,
+      "text": "없어",
+      "role": "fan",
+      "endMs": 23108
+    },
+    {
+      "id": "fan-04",
+      "startMs": 29214,
+      "text": "Get up",
+      "role": "fan",
+      "endMs": 31083
+    },
+    {
+      "id": "fan-05",
+      "startMs": 32818,
+      "text": "Get up",
+      "role": "fan",
+      "endMs": 34386
+    },
+    {
+      "id": "fan-06",
+      "startMs": 35921,
+      "text": "Get out",
+      "role": "fan",
+      "endMs": 37689
+    },
+    {
+      "id": "fan-07",
+      "startMs": 39257,
+      "text": "다 다다다 다다 다 다 다",
+      "role": "fan",
+      "endMs": 42794
+    },
+    {
+      "id": "fan-08",
+      "startMs": 53872,
+      "text": "꽉 꽉 끈질기게",
+      "role": "fan",
+      "endMs": 56241
+    },
+    {
+      "id": "fan-09",
+      "startMs": 60946,
+      "text": "(Stray Kids)",
+      "role": "fan",
+      "endMs": 62347
+    },
+    {
+      "id": "fan-10",
+      "startMs": 67486,
+      "text": "(Stray Kids)",
+      "role": "fan",
+      "endMs": 68887
+    },
+    {
+      "id": "fan-11",
+      "startMs": 70522,
+      "text": "go go",
+      "role": "fan",
+      "endMs": 73992
+    },
+    {
+      "id": "fan-12",
+      "startMs": 73992,
+      "text": "go go",
+      "role": "fan",
+      "endMs": 77229
+    },
+    {
+      "id": "fan-13",
+      "startMs": 77229,
+      "text": "go go",
+      "role": "fan",
+      "endMs": 80232
+    },
+    {
+      "id": "fan-14",
+      "startMs": 81700,
+      "text": "다 다다다 다다 다 다",
+      "role": "fan",
+      "endMs": 85103
+    },
+    {
+      "id": "fan-15",
+      "startMs": 85103,
+      "text": "(스/트/레/이/키/즈/더블낫)",
+      "role": "fan",
+      "endMs": 88373
+    },
+    {
+      "id": "fan-16",
+      "startMs": 94913,
+      "text": "많은 걸 얻지 못하더라도",
+      "role": "fan",
+      "endMs": 96548
+    },
+    {
+      "id": "fan-17",
+      "startMs": 96548,
+      "text": "괜찮아 백 중에 하나라도",
+      "role": "fan",
+      "endMs": 98550
+    },
+    {
+      "id": "fan-18",
+      "startMs": 101386,
+      "text": "Get up",
+      "role": "fan",
+      "endMs": 103021
+    },
+    {
+      "id": "fan-19",
+      "startMs": 104756,
+      "text": "Get up",
+      "role": "fan",
+      "endMs": 106324
+    },
+    {
+      "id": "fan-20",
+      "startMs": 107859,
+      "text": "Get out",
+      "role": "fan",
+      "endMs": 109628
+    },
+    {
+      "id": "fan-21",
+      "startMs": 111196,
+      "text": "다 다다다 다다 다 다 다",
+      "role": "fan",
+      "endMs": 114332
+    },
+    {
+      "id": "fan-22",
+      "startMs": 120906,
+      "text": "Go! Break all the, break all the rules",
+      "role": "fan",
+      "endMs": 122908
+    },
+    {
+      "id": "fan-23",
+      "startMs": 125844,
+      "text": "꽉 꽉 끈질기게",
+      "role": "fan",
+      "endMs": 128213
+    },
+    {
+      "id": "fan-24",
+      "startMs": 132784,
+      "text": "(Stray Kids)",
+      "role": "fan",
+      "endMs": 134186
+    },
+    {
+      "id": "fan-25",
+      "startMs": 139324,
+      "text": "(Stray Kids)",
+      "role": "fan",
+      "endMs": 140725
+    },
+    {
+      "id": "fan-26",
+      "startMs": 142360,
+      "text": "go go",
+      "role": "fan",
+      "endMs": 145830
+    },
+    {
+      "id": "fan-27",
+      "startMs": 145830,
+      "text": "go go",
+      "role": "fan",
+      "endMs": 149067
+    },
+    {
+      "id": "fan-28",
+      "startMs": 149067,
+      "text": "go go",
+      "role": "fan",
+      "endMs": 152070
+    },
+    {
+      "id": "fan-29",
+      "startMs": 153538,
+      "text": "다 다다다 다다 다 다",
+      "role": "fan",
+      "endMs": 157142
+    },
+    {
+      "id": "fan-30",
+      "startMs": 157142,
+      "text": "Ey ey",
+      "role": "fan",
+      "endMs": 158877
+    },
+    {
+      "id": "fan-31",
+      "startMs": 158877,
+      "text": "ey ey",
+      "role": "fan",
+      "endMs": 160612
+    },
+    {
+      "id": "fan-32",
+      "startMs": 166751,
+      "text": "(스/트/레/이/키/즈)",
+      "role": "fan",
+      "endMs": 169087
+    },
+    {
+      "id": "fan-33",
+      "startMs": 169087,
+      "text": "Double knot",
+      "role": "fan",
+      "endMs": 170021
+    },
+    {
+      "id": "fan-34",
+      "startMs": 173291,
+      "text": "(스/트/레/이/키/즈)",
+      "role": "fan",
+      "endMs": 175627
+    },
+    {
+      "id": "fan-35",
+      "startMs": 175627,
+      "text": "Double knot",
+      "role": "fan",
+      "endMs": 176561
+    },
+    {
+      "id": "fan-36",
+      "startMs": 180966,
+      "text": "가! 가!",
+      "role": "fan",
+      "endMs": 183134
+    },
+    {
+      "id": "fan-37",
+      "startMs": 187272,
+      "text": "가! 가! Double knot",
+      "role": "fan",
+      "endMs": 190208
+    }
+  ]
 }
