@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 28,
+  "version": 31,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -60,7 +60,7 @@
     },
     {
       "id": "stray-kids-walkin-on-water",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/walkin-on-water.json"
     },
     {
@@ -90,7 +90,7 @@
     },
     {
       "id": "stray-kids-thunderous",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/thunderous.json"
     },
     {
@@ -395,7 +395,7 @@
     },
     {
       "id": "stray-kids-jjam",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/jjam.json"
     },
     {

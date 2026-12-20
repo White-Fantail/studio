@@ -2,64 +2,169 @@
   "schemaVersion": 1,
   "standard": {
     "sourceVideoID": "RhHN0UzfkpM",
-    "sourceDurationMs": 157981,
+    "sourceDurationMs": 157965,
     "sourceKind": "official-guide",
     "originMs": null,
     "cues": [
       {
-        "id": "draft-landmark-01",
-        "startMs": 54060,
-        "endMs": 55060,
-        "text": "후렴 교대 응답",
+        "id": "fan-01",
+        "startMs": 14708,
+        "endMs": 15083,
+        "text": "Water water walkin on",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-02",
-        "startMs": 58970,
-        "endMs": 59970,
-        "text": "후렴 교대 응답",
+        "id": "fan-02",
+        "startMs": 17375,
+        "endMs": 17917,
+        "text": "Water water walk it off",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-03",
-        "startMs": 83750,
-        "endMs": 84750,
-        "text": "두 번 응답",
+        "id": "fan-03",
+        "startMs": 19917,
+        "endMs": 20333,
+        "text": "Water water walkin on",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-04",
-        "startMs": 88530,
-        "endMs": 89530,
-        "text": "두 번 응답",
+        "id": "fan-04",
+        "startMs": 44667,
+        "endMs": 45292,
+        "text": "Splash",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-05",
-        "startMs": 104500,
-        "endMs": 105500,
-        "text": "후렴 교대 응답",
+        "id": "fan-05",
+        "startMs": 47250,
+        "endMs": 47625,
+        "text": "Crash",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-06",
-        "startMs": 109570,
-        "endMs": 110570,
-        "text": "후렴 교대 응답",
+        "id": "fan-06",
+        "startMs": 49792,
+        "endMs": 50250,
+        "text": "Dance",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-07",
-        "startMs": 143470,
-        "endMs": 144470,
-        "text": "마무리 응답",
+        "id": "fan-07",
+        "startMs": 55417,
+        "endMs": 55875,
+        "text": "Water water walkin on",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-08",
-        "startMs": 145790,
-        "endMs": 146790,
-        "text": "마무리 응답",
+        "id": "fan-08",
+        "startMs": 60500,
+        "endMs": 61042,
+        "text": "Water water walk it off",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 69208,
+        "endMs": 69500,
+        "text": "(스플)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 85458,
+        "endMs": 86042,
+        "text": "waves",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 86500,
+        "endMs": 86708,
+        "text": "play",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 90333,
+        "endMs": 90958,
+        "text": "stay",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 91667,
+        "endMs": 91792,
+        "text": "game",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 95208,
+        "endMs": 95667,
+        "text": "Splash",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 97667,
+        "endMs": 98083,
+        "text": "Crash",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 100167,
+        "endMs": 100583,
+        "text": "Dance",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 105875,
+        "endMs": 106375,
+        "text": "Water water walkin on",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 111125,
+        "endMs": 111625,
+        "text": "Water water walk it off",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 136250,
+        "endMs": 136583,
+        "text": "Water water walkin on",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 138667,
+        "endMs": 139417,
+        "text": "Water water walk it off",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 141375,
+        "endMs": 141792,
+        "text": "Water water walkin on",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 144167,
+        "endMs": 144542,
+        "text": "walkin on water",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 146833,
+        "endMs": 147792,
+        "text": "walkin on water",
         "role": "fan"
       }
     ]

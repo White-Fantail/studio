@@ -1,12 +1,174 @@
 {
   "id": "stray-kids-walkin-on-water",
-  "revision": 1,
+  "revision": 2,
   "artistID": "stray-kids",
   "title": "Walkin On Water",
-  "durationMs": 0,
+  "durationMs": 172060,
   "youtubeID": "ovHoY8UBIu8",
-  "kind": "guide",
-  "note": "Official music or performance video and official artist cheering guide. Scored timing chart awaits review against this exact playback source.",
-  "cues": [],
-  "guideYoutubeID": "RhHN0UzfkpM"
+  "kind": "chant",
+  "guideYoutubeID": "RhHN0UzfkpM",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 24770,
+      "text": "Water water walkin on",
+      "role": "fan",
+      "endMs": 25145
+    },
+    {
+      "id": "fan-02",
+      "startMs": 27437,
+      "text": "Water water walk it off",
+      "role": "fan",
+      "endMs": 27979
+    },
+    {
+      "id": "fan-03",
+      "startMs": 29979,
+      "text": "Water water walkin on",
+      "role": "fan",
+      "endMs": 30395
+    },
+    {
+      "id": "fan-04",
+      "startMs": 54729,
+      "text": "Splash",
+      "role": "fan",
+      "endMs": 55354
+    },
+    {
+      "id": "fan-05",
+      "startMs": 57312,
+      "text": "Crash",
+      "role": "fan",
+      "endMs": 57687
+    },
+    {
+      "id": "fan-06",
+      "startMs": 59854,
+      "text": "Dance",
+      "role": "fan",
+      "endMs": 60312
+    },
+    {
+      "id": "fan-07",
+      "startMs": 65479,
+      "text": "Water water walkin on",
+      "role": "fan",
+      "endMs": 65937
+    },
+    {
+      "id": "fan-08",
+      "startMs": 70562,
+      "text": "Water water walk it off",
+      "role": "fan",
+      "endMs": 71104
+    },
+    {
+      "id": "fan-09",
+      "startMs": 79270,
+      "text": "(스플)",
+      "role": "fan",
+      "endMs": 79562
+    },
+    {
+      "id": "fan-10",
+      "startMs": 95520,
+      "text": "waves",
+      "role": "fan",
+      "endMs": 96104
+    },
+    {
+      "id": "fan-11",
+      "startMs": 96562,
+      "text": "play",
+      "role": "fan",
+      "endMs": 96770
+    },
+    {
+      "id": "fan-12",
+      "startMs": 100395,
+      "text": "stay",
+      "role": "fan",
+      "endMs": 101020
+    },
+    {
+      "id": "fan-13",
+      "startMs": 101729,
+      "text": "game",
+      "role": "fan",
+      "endMs": 101854
+    },
+    {
+      "id": "fan-14",
+      "startMs": 105270,
+      "text": "Splash",
+      "role": "fan",
+      "endMs": 105729
+    },
+    {
+      "id": "fan-15",
+      "startMs": 107729,
+      "text": "Crash",
+      "role": "fan",
+      "endMs": 108145
+    },
+    {
+      "id": "fan-16",
+      "startMs": 110229,
+      "text": "Dance",
+      "role": "fan",
+      "endMs": 110645
+    },
+    {
+      "id": "fan-17",
+      "startMs": 115937,
+      "text": "Water water walkin on",
+      "role": "fan",
+      "endMs": 116437
+    },
+    {
+      "id": "fan-18",
+      "startMs": 121187,
+      "text": "Water water walk it off",
+      "role": "fan",
+      "endMs": 121687
+    },
+    {
+      "id": "fan-19",
+      "startMs": 146312,
+      "text": "Water water walkin on",
+      "role": "fan",
+      "endMs": 146645
+    },
+    {
+      "id": "fan-20",
+      "startMs": 148729,
+      "text": "Water water walk it off",
+      "role": "fan",
+      "endMs": 149479
+    },
+    {
+      "id": "fan-21",
+      "startMs": 151437,
+      "text": "Water water walkin on",
+      "role": "fan",
+      "endMs": 151854
+    },
+    {
+      "id": "fan-22",
+      "startMs": 154229,
+      "text": "walkin on water",
+      "role": "fan",
+      "endMs": 154604
+    },
+    {
+      "id": "fan-23",
+      "startMs": 156895,
+      "text": "walkin on water",
+      "role": "fan",
+      "endMs": 157854
+    }
+  ]
 }

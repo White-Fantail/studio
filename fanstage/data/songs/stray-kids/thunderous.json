@@ -1,12 +1,237 @@
 {
   "id": "stray-kids-thunderous",
-  "revision": 1,
+  "revision": 2,
   "artistID": "stray-kids",
   "title": "소리꾼 (Thunderous)",
-  "durationMs": 0,
+  "durationMs": 198716,
   "youtubeID": "EaswWiwMVs8",
-  "kind": "guide",
-  "note": "Official music or performance video and official artist cheering guide. Scored timing chart awaits review against this exact playback source.",
-  "cues": [],
-  "guideYoutubeID": "oph82d7yaSY"
+  "kind": "chant",
+  "guideYoutubeID": "oph82d7yaSY",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 12229,
+      "text": "창빈이란다",
+      "role": "fan",
+      "endMs": 14698
+    },
+    {
+      "id": "fan-02",
+      "startMs": 15699,
+      "text": "ey",
+      "role": "fan",
+      "endMs": 17467
+    },
+    {
+      "id": "fan-03",
+      "startMs": 27678,
+      "text": "콧대 목 핏대와 함께 세운 줏대",
+      "role": "fan",
+      "endMs": 29079
+    },
+    {
+      "id": "fan-04",
+      "startMs": 31815,
+      "text": "빵빵 빵빵",
+      "role": "fan",
+      "endMs": 34217
+    },
+    {
+      "id": "fan-05",
+      "startMs": 38522,
+      "text": "(번져!)",
+      "role": "fan",
+      "endMs": 40157
+    },
+    {
+      "id": "fan-06",
+      "startMs": 54104,
+      "text": "퉤 퉤 퉤",
+      "role": "fan",
+      "endMs": 55539
+    },
+    {
+      "id": "fan-07",
+      "startMs": 59242,
+      "text": "(퉤 퉤 퉤)",
+      "role": "fan",
+      "endMs": 61044
+    },
+    {
+      "id": "fan-08",
+      "startMs": 68552,
+      "text": "(빠라바밤)",
+      "role": "fan",
+      "endMs": 69853
+    },
+    {
+      "id": "fan-09",
+      "startMs": 71355,
+      "text": "(빠라바밤)",
+      "role": "fan",
+      "endMs": 72522
+    },
+    {
+      "id": "fan-10",
+      "startMs": 74024,
+      "text": "BANG BANG BANG BOOM",
+      "role": "fan",
+      "endMs": 75092
+    },
+    {
+      "id": "fan-11",
+      "startMs": 79763,
+      "text": "소리소리소리",
+      "role": "fan",
+      "endMs": 80597
+    },
+    {
+      "id": "fan-12",
+      "startMs": 83734,
+      "text": "도리도리",
+      "role": "fan",
+      "endMs": 84835
+    },
+    {
+      "id": "fan-13",
+      "startMs": 84868,
+      "text": "많아",
+      "role": "fan",
+      "endMs": 85502
+    },
+    {
+      "id": "fan-14",
+      "startMs": 84868,
+      "text": "말아",
+      "role": "fan",
+      "endMs": 86870
+    },
+    {
+      "id": "fan-15",
+      "startMs": 87404,
+      "text": "틱틱틱",
+      "role": "fan",
+      "endMs": 88972
+    },
+    {
+      "id": "fan-16",
+      "startMs": 93076,
+      "text": "(whoo)",
+      "role": "fan",
+      "endMs": 95979
+    },
+    {
+      "id": "fan-17",
+      "startMs": 96446,
+      "text": "(What's up?)",
+      "role": "fan",
+      "endMs": 97114
+    },
+    {
+      "id": "fan-18",
+      "startMs": 97647,
+      "text": "(나나 봐)",
+      "role": "fan",
+      "endMs": 98415
+    },
+    {
+      "id": "fan-19",
+      "startMs": 98949,
+      "text": "치워놓고 버려",
+      "role": "fan",
+      "endMs": 99816
+    },
+    {
+      "id": "fan-20",
+      "startMs": 105422,
+      "text": "(번져!)",
+      "role": "fan",
+      "endMs": 107057
+    },
+    {
+      "id": "fan-21",
+      "startMs": 121004,
+      "text": "퉤 퉤 퉤",
+      "role": "fan",
+      "endMs": 122439
+    },
+    {
+      "id": "fan-22",
+      "startMs": 127744,
+      "text": "(퉤 퉤 퉤)",
+      "role": "fan",
+      "endMs": 129513
+    },
+    {
+      "id": "fan-23",
+      "startMs": 138922,
+      "text": "(비켜라)",
+      "role": "fan",
+      "endMs": 140957
+    },
+    {
+      "id": "fan-24",
+      "startMs": 146863,
+      "text": "(해!)",
+      "role": "fan",
+      "endMs": 147964
+    },
+    {
+      "id": "fan-25",
+      "startMs": 146863,
+      "text": "(백!)",
+      "role": "fan",
+      "endMs": 149633
+    },
+    {
+      "id": "fan-26",
+      "startMs": 149666,
+      "text": "대답해",
+      "role": "fan",
+      "endMs": 151368
+    },
+    {
+      "id": "fan-27",
+      "startMs": 153870,
+      "text": "뱉어",
+      "role": "fan",
+      "endMs": 154471
+    },
+    {
+      "id": "fan-28",
+      "startMs": 155205,
+      "text": "Back off",
+      "role": "fan",
+      "endMs": 156006
+    },
+    {
+      "id": "fan-29",
+      "startMs": 156039,
+      "text": "퉤 퉤 퉤",
+      "role": "fan",
+      "endMs": 157340
+    },
+    {
+      "id": "fan-30",
+      "startMs": 170320,
+      "text": "(빠라바밤)",
+      "role": "fan",
+      "endMs": 171621
+    },
+    {
+      "id": "fan-31",
+      "startMs": 173123,
+      "text": "(빠라바밤)",
+      "role": "fan",
+      "endMs": 174291
+    },
+    {
+      "id": "fan-32",
+      "startMs": 175792,
+      "text": "BANG BANG BANG BOOM",
+      "role": "fan",
+      "endMs": 176860
+    }
+  ]
 }

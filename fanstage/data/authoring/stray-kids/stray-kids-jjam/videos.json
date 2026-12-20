@@ -4,9 +4,269 @@
   "videos": {
     "i-h8LrVUrlQ": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 190543,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 9835,
+            "endMs": 10369,
+            "text": "ey",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 12872,
+            "endMs": 15508,
+            "text": "다채로움을",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 15541,
+            "endMs": 19144,
+            "text": "자",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 18010,
+            "endMs": 19144,
+            "text": "jam jam",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 23015,
+            "endMs": 24550,
+            "text": "You can't stop it",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 28287,
+            "endMs": 30189,
+            "text": "바라던 대로 take",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 50442,
+            "endMs": 54446,
+            "text": "(spread)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 51911,
+            "endMs": 54446,
+            "text": "(it)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 53345,
+            "endMs": 54446,
+            "text": "(out)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 55447,
+            "endMs": 56182,
+            "text": "jam",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 57182,
+            "endMs": 59118,
+            "text": "Sticky sticky sticky jam",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 60819,
+            "endMs": 61620,
+            "text": "got them",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 63556,
+            "endMs": 64490,
+            "text": "(잼잼)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 65424,
+            "endMs": 67059,
+            "text": "도리도리 잼잼",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 74400,
+            "endMs": 75668,
+            "text": "catch up",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 76735,
+            "endMs": 77937,
+            "text": "도리도리 잼잼",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 82775,
+            "endMs": 84910,
+            "text": "(애드립 )",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 100826,
+            "endMs": 108767,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 109468,
+            "endMs": 111670,
+            "text": "jam",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 110869,
+            "endMs": 111670,
+            "text": "jam",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 120746,
+            "endMs": 121480,
+            "text": "I know,",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 121513,
+            "endMs": 122314,
+            "text": "you know,",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 122348,
+            "endMs": 122748,
+            "text": "Lee Know",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 134126,
+            "endMs": 134393,
+            "text": "예찌",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 140799,
+            "endMs": 145004,
+            "text": "(spread)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 142201,
+            "endMs": 145004,
+            "text": "(it)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 143802,
+            "endMs": 145004,
+            "text": "(out)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 147606,
+            "endMs": 149541,
+            "text": "Sticky sticky sticky jam",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 151143,
+            "endMs": 151810,
+            "text": "got them",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 153846,
+            "endMs": 154780,
+            "text": "(잼잼)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 155781,
+            "endMs": 157483,
+            "text": "도리도리 잼잼",
+            "role": "fan"
+          },
+          {
+            "id": "fan-32",
+            "startMs": 159551,
+            "endMs": 160653,
+            "text": "JAM",
+            "role": "fan"
+          },
+          {
+            "id": "fan-33",
+            "startMs": 165224,
+            "endMs": 166325,
+            "text": "(JAM)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-34",
+            "startMs": 173699,
+            "endMs": 174300,
+            "text": "(yeah)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-35",
+            "startMs": 178971,
+            "endMs": 180039,
+            "text": "catch up",
+            "role": "fan"
+          },
+          {
+            "id": "fan-36",
+            "startMs": 181140,
+            "endMs": 182841,
+            "text": "도리도리 잼잼",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "4dfe66e755adb53617fa37e0332cf1321ed1ec398dd9f75d737a1a1f132b4592",
+      "sync": {
+        "referenceMs": 11211,
+        "originMs": 9835,
+        "anchorCueID": "fan-01",
+        "points": []
       }
     }
   }
