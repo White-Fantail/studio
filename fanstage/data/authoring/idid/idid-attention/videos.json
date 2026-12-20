@@ -4,9 +4,332 @@
   "videos": {
     "3Y92Th1naLQ": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 198252,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 7492,
+            "endMs": 8159,
+            "text": "용훈!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 8159,
+            "endMs": 8743,
+            "text": "민재!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 8743,
+            "endMs": 9285,
+            "text": "원빈!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 9285,
+            "endMs": 9953,
+            "text": "유찬!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 9953,
+            "endMs": 10495,
+            "text": "성현!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 10495,
+            "endMs": 11079,
+            "text": "준혁!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 11079,
+            "endMs": 11663,
+            "text": "세민!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 11663,
+            "endMs": 12163,
+            "text": "아이딧!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 16709,
+            "endMs": 18962,
+            "text": "attention",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 18962,
+            "endMs": 21172,
+            "text": "reaction",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 26177,
+            "endMs": 28763,
+            "text": "attention",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 28763,
+            "endMs": 32392,
+            "text": "You know I run it like that yeah",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 50201,
+            "endMs": 52578,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 52578,
+            "endMs": 54998,
+            "text": "(아이딧!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 54998,
+            "endMs": 58209,
+            "text": "heartbeat",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 58960,
+            "endMs": 59669,
+            "text": "you want",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 65299,
+            "endMs": 68678,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 73725,
+            "endMs": 75977,
+            "text": "attention",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 75977,
+            "endMs": 78187,
+            "text": "reaction",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 83192,
+            "endMs": 85778,
+            "text": "attention",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 85778,
+            "endMs": 88489,
+            "text": "You know I run it like that yeah",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 88489,
+            "endMs": 90950,
+            "text": "(with me!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 90950,
+            "endMs": 93327,
+            "text": "(with me!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 93327,
+            "endMs": 95121,
+            "text": "attention",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 95121,
+            "endMs": 98041,
+            "text": "attention",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 98041,
+            "endMs": 100460,
+            "text": "(with me!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 100460,
+            "endMs": 102754,
+            "text": "(아이딧!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 102754,
+            "endMs": 104839,
+            "text": "attention",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 104839,
+            "endMs": 107550,
+            "text": "You know I run it like that yeah",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 126194,
+            "endMs": 128571,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 128571,
+            "endMs": 130990,
+            "text": "(아이딧!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-32",
+            "startMs": 130990,
+            "endMs": 134327,
+            "text": "moving",
+            "role": "fan"
+          },
+          {
+            "id": "fan-33",
+            "startMs": 141292,
+            "endMs": 144670,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-34",
+            "startMs": 149717,
+            "endMs": 151969,
+            "text": "attention",
+            "role": "fan"
+          },
+          {
+            "id": "fan-35",
+            "startMs": 151969,
+            "endMs": 154180,
+            "text": "reaction",
+            "role": "fan"
+          },
+          {
+            "id": "fan-36",
+            "startMs": 159185,
+            "endMs": 161771,
+            "text": "attention",
+            "role": "fan"
+          },
+          {
+            "id": "fan-37",
+            "startMs": 161771,
+            "endMs": 164482,
+            "text": "You know I run it like that yeah",
+            "role": "fan"
+          },
+          {
+            "id": "fan-38",
+            "startMs": 164482,
+            "endMs": 166943,
+            "text": "say with me",
+            "role": "fan"
+          },
+          {
+            "id": "fan-39",
+            "startMs": 166943,
+            "endMs": 169112,
+            "text": "Come with me",
+            "role": "fan"
+          },
+          {
+            "id": "fan-40",
+            "startMs": 169112,
+            "endMs": 171114,
+            "text": "attention",
+            "role": "fan"
+          },
+          {
+            "id": "fan-41",
+            "startMs": 171114,
+            "endMs": 174033,
+            "text": "attention",
+            "role": "fan"
+          },
+          {
+            "id": "fan-42",
+            "startMs": 174033,
+            "endMs": 176452,
+            "text": "say with me",
+            "role": "fan"
+          },
+          {
+            "id": "fan-43",
+            "startMs": 176452,
+            "endMs": 178621,
+            "text": "Loud and clear",
+            "role": "fan"
+          },
+          {
+            "id": "fan-44",
+            "startMs": 178621,
+            "endMs": 180832,
+            "text": "attention",
+            "role": "fan"
+          },
+          {
+            "id": "fan-45",
+            "startMs": 180832,
+            "endMs": 185920,
+            "text": "You know I run it like that yeah (함성)",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "03088b1d3149bff7ba985913ec54b44d8d79077dd522ce55e9b9ee60dcf49880",
+      "sync": {
+        "referenceMs": 5047,
+        "originMs": 7492,
+        "anchorCueID": "fan-01",
+        "points": []
       }
     }
   }

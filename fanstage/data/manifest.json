@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 18,
+  "version": 19,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -120,7 +120,7 @@
     },
     {
       "id": "idid-attention",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/idid/attention.json"
     },
     {
