@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 48,
+  "version": 49,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -375,7 +375,7 @@
     },
     {
       "id": "stray-kids-levanter",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/levanter.json"
     },
     {
