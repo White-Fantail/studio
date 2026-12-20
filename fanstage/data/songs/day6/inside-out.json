@@ -1,12 +1,97 @@
 {
   "id": "day6-inside-out",
-  "revision": 3,
+  "revision": 4,
   "artistID": "day6",
   "title": "INSIDE OUT",
   "durationMs": 203561,
   "youtubeID": "-N-pmPKS-bE",
-  "kind": "guide",
-  "note": "Official JYP music video and DAY6 Singalong Guide verified. The official guide video runs 3:17 and uses a different playback timeline. Follow the official guide; scored cue timing is pending exact source alignment.",
-  "cues": [],
-  "guideYoutubeID": "rAvVRRK9XBY"
+  "kind": "chant",
+  "guideYoutubeID": "rAvVRRK9XBY",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 36328,
+      "text": "I can't stop it",
+      "role": "fan",
+      "endMs": 37829
+    },
+    {
+      "id": "fan-02",
+      "startMs": 38205,
+      "text": "Inside out",
+      "role": "fan",
+      "endMs": 39414
+    },
+    {
+      "id": "fan-03",
+      "startMs": 41917,
+      "text": "Upside down",
+      "role": "fan",
+      "endMs": 43126
+    },
+    {
+      "id": "fan-04",
+      "startMs": 45712,
+      "text": "Get it out",
+      "role": "fan",
+      "endMs": 46964
+    },
+    {
+      "id": "fan-05",
+      "startMs": 49508,
+      "text": "Time is now\n가 보자고 Okay",
+      "role": "fan",
+      "endMs": 52636
+    },
+    {
+      "id": "fan-06",
+      "startMs": 89298,
+      "text": "I should say it",
+      "role": "fan",
+      "endMs": 90674
+    },
+    {
+      "id": "fan-07",
+      "startMs": 91133,
+      "text": "Inside out",
+      "role": "fan",
+      "endMs": 92384
+    },
+    {
+      "id": "fan-08",
+      "startMs": 94845,
+      "text": "Upside down",
+      "role": "fan",
+      "endMs": 96054
+    },
+    {
+      "id": "fan-09",
+      "startMs": 98640,
+      "text": "Get it out",
+      "role": "fan",
+      "endMs": 99891
+    },
+    {
+      "id": "fan-10",
+      "startMs": 102436,
+      "text": "Time is now\n가 보자고 Okay",
+      "role": "fan",
+      "endMs": 105522
+    },
+    {
+      "id": "fan-11",
+      "startMs": 145854,
+      "text": "Get it out",
+      "role": "fan",
+      "endMs": 147105
+    },
+    {
+      "id": "fan-12",
+      "startMs": 149649,
+      "text": "Time is now\n가 보자고 Okay",
+      "role": "fan",
+      "endMs": 152819
+    }
+  ]
 }

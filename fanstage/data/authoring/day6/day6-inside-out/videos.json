@@ -5,8 +5,100 @@
     "-N-pmPKS-bE": {
       "chart": {
         "durationMs": 203561,
-        "kind": "guide",
-        "cues": []
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 36328,
+            "endMs": 37829,
+            "text": "I can't stop it",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 38205,
+            "endMs": 39414,
+            "text": "Inside out",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 41917,
+            "endMs": 43126,
+            "text": "Upside down",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 45712,
+            "endMs": 46964,
+            "text": "Get it out",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 49508,
+            "endMs": 52636,
+            "text": "Time is now\n가 보자고 Okay",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 89298,
+            "endMs": 90674,
+            "text": "I should say it",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 91133,
+            "endMs": 92384,
+            "text": "Inside out",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 94845,
+            "endMs": 96054,
+            "text": "Upside down",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 98640,
+            "endMs": 99891,
+            "text": "Get it out",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 102436,
+            "endMs": 105522,
+            "text": "Time is now\n가 보자고 Okay",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 145854,
+            "endMs": 147105,
+            "text": "Get it out",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 149649,
+            "endMs": 152819,
+            "text": "Time is now\n가 보자고 Okay",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "c7ba34409f75b4b13126c6d0e6d607200b021e599b70206fdfe9434aa62da9bd",
+      "sync": {
+        "referenceMs": 42626,
+        "originMs": 36328,
+        "anchorCueID": "fan-01",
+        "points": []
       }
     }
   }
