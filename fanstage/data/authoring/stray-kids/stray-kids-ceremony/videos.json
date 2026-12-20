@@ -4,9 +4,185 @@
   "videos": {
     "P7vBoGWoReg": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 171270,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 8602,
+            "endMs": 8936,
+            "text": "hooray",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 10537,
+            "endMs": 10871,
+            "text": "hooray",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 13908,
+            "endMs": 14308,
+            "text": "Yuh, yuh, yuh, yuh",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 19813,
+            "endMs": 20180,
+            "text": "pop it",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 21749,
+            "endMs": 22116,
+            "text": "big news topic",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 23817,
+            "endMs": 24151,
+            "text": "trophy",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 48309,
+            "endMs": 48609,
+            "text": "hooray",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 50177,
+            "endMs": 50611,
+            "text": "hooray",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 53614,
+            "endMs": 55282,
+            "text": "Karma, karma, karma, karma",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 58919,
+            "endMs": 59286,
+            "text": "CEREMONY",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 62957,
+            "endMs": 63324,
+            "text": "hooray",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 66961,
+            "endMs": 67328,
+            "text": "CEREMONY",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 70831,
+            "endMs": 71165,
+            "text": "hooray",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 85279,
+            "endMs": 85713,
+            "text": "봉 봉 봉 ho",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 119647,
+            "endMs": 119980,
+            "text": "hooray",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 121582,
+            "endMs": 122082,
+            "text": "hooray",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 124985,
+            "endMs": 126653,
+            "text": "Karma, karma, karma, karma",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 130290,
+            "endMs": 130657,
+            "text": "CEREMONY",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 134361,
+            "endMs": 134695,
+            "text": "hooray",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 138332,
+            "endMs": 138665,
+            "text": "CEREMONY",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 142236,
+            "endMs": 142536,
+            "text": "hooray",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 154748,
+            "endMs": 156383,
+            "text": "Karma, karma, karma, karma",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 156717,
+            "endMs": 157918,
+            "text": "Calmer, calmer, calmer",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 158419,
+            "endMs": 158685,
+            "text": "CEREMONY",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "7e706e9c82e9adb61c13817c078624890cd8bd3dc8f413f6beae83a55d175bfa",
+      "sync": {
+        "referenceMs": 8575,
+        "originMs": 8602,
+        "anchorCueID": "fan-01",
+        "points": []
       }
     }
   }

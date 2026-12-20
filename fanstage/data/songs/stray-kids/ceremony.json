@@ -1,12 +1,181 @@
 {
   "id": "stray-kids-ceremony",
-  "revision": 1,
+  "revision": 2,
   "artistID": "stray-kids",
   "title": "CEREMONY",
-  "durationMs": 0,
+  "durationMs": 171270,
   "youtubeID": "P7vBoGWoReg",
-  "kind": "guide",
-  "note": "Official music or performance video and official artist cheering guide. Scored timing chart awaits review against this exact playback source.",
-  "cues": [],
-  "guideYoutubeID": "DlCSHozfl04"
+  "kind": "chant",
+  "guideYoutubeID": "DlCSHozfl04",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 8602,
+      "text": "hooray",
+      "role": "fan",
+      "endMs": 8936
+    },
+    {
+      "id": "fan-02",
+      "startMs": 10537,
+      "text": "hooray",
+      "role": "fan",
+      "endMs": 10871
+    },
+    {
+      "id": "fan-03",
+      "startMs": 13908,
+      "text": "Yuh, yuh, yuh, yuh",
+      "role": "fan",
+      "endMs": 14308
+    },
+    {
+      "id": "fan-04",
+      "startMs": 19813,
+      "text": "pop it",
+      "role": "fan",
+      "endMs": 20180
+    },
+    {
+      "id": "fan-05",
+      "startMs": 21749,
+      "text": "big news topic",
+      "role": "fan",
+      "endMs": 22116
+    },
+    {
+      "id": "fan-06",
+      "startMs": 23817,
+      "text": "trophy",
+      "role": "fan",
+      "endMs": 24151
+    },
+    {
+      "id": "fan-07",
+      "startMs": 48309,
+      "text": "hooray",
+      "role": "fan",
+      "endMs": 48609
+    },
+    {
+      "id": "fan-08",
+      "startMs": 50177,
+      "text": "hooray",
+      "role": "fan",
+      "endMs": 50611
+    },
+    {
+      "id": "fan-09",
+      "startMs": 53614,
+      "text": "Karma, karma, karma, karma",
+      "role": "fan",
+      "endMs": 55282
+    },
+    {
+      "id": "fan-10",
+      "startMs": 58919,
+      "text": "CEREMONY",
+      "role": "fan",
+      "endMs": 59286
+    },
+    {
+      "id": "fan-11",
+      "startMs": 62957,
+      "text": "hooray",
+      "role": "fan",
+      "endMs": 63324
+    },
+    {
+      "id": "fan-12",
+      "startMs": 66961,
+      "text": "CEREMONY",
+      "role": "fan",
+      "endMs": 67328
+    },
+    {
+      "id": "fan-13",
+      "startMs": 70831,
+      "text": "hooray",
+      "role": "fan",
+      "endMs": 71165
+    },
+    {
+      "id": "fan-14",
+      "startMs": 85279,
+      "text": "봉 봉 봉 ho",
+      "role": "fan",
+      "endMs": 85713
+    },
+    {
+      "id": "fan-15",
+      "startMs": 119647,
+      "text": "hooray",
+      "role": "fan",
+      "endMs": 119980
+    },
+    {
+      "id": "fan-16",
+      "startMs": 121582,
+      "text": "hooray",
+      "role": "fan",
+      "endMs": 122082
+    },
+    {
+      "id": "fan-17",
+      "startMs": 124985,
+      "text": "Karma, karma, karma, karma",
+      "role": "fan",
+      "endMs": 126653
+    },
+    {
+      "id": "fan-18",
+      "startMs": 130290,
+      "text": "CEREMONY",
+      "role": "fan",
+      "endMs": 130657
+    },
+    {
+      "id": "fan-19",
+      "startMs": 134361,
+      "text": "hooray",
+      "role": "fan",
+      "endMs": 134695
+    },
+    {
+      "id": "fan-20",
+      "startMs": 138332,
+      "text": "CEREMONY",
+      "role": "fan",
+      "endMs": 138665
+    },
+    {
+      "id": "fan-21",
+      "startMs": 142236,
+      "text": "hooray",
+      "role": "fan",
+      "endMs": 142536
+    },
+    {
+      "id": "fan-22",
+      "startMs": 154748,
+      "text": "Karma, karma, karma, karma",
+      "role": "fan",
+      "endMs": 156383
+    },
+    {
+      "id": "fan-23",
+      "startMs": 156717,
+      "text": "Calmer, calmer, calmer",
+      "role": "fan",
+      "endMs": 157918
+    },
+    {
+      "id": "fan-24",
+      "startMs": 158419,
+      "text": "CEREMONY",
+      "role": "fan",
+      "endMs": 158685
+    }
+  ]
 }

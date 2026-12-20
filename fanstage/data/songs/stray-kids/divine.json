@@ -1,12 +1,174 @@
 {
   "id": "stray-kids-divine",
-  "revision": 1,
+  "revision": 2,
   "artistID": "stray-kids",
   "title": "DIVINE (신선놀음)",
-  "durationMs": 0,
+  "durationMs": 200434,
   "youtubeID": "E8i32NXMxnc",
-  "kind": "guide",
-  "note": "Official artist cheering guide and official playback video. Interactive fan chant timing has not been authored yet.",
-  "cues": [],
-  "guideYoutubeID": "wIJ2TcnDKPs"
+  "kind": "chant",
+  "guideYoutubeID": "wIJ2TcnDKPs",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 39326,
+      "text": "DU DU DU",
+      "role": "fan",
+      "endMs": 39727
+    },
+    {
+      "id": "fan-02",
+      "startMs": 45099,
+      "text": "(Uh yeah)",
+      "role": "fan",
+      "endMs": 45866
+    },
+    {
+      "id": "fan-03",
+      "startMs": 47434,
+      "text": "(Uh yeah)",
+      "role": "fan",
+      "endMs": 47968
+    },
+    {
+      "id": "fan-04",
+      "startMs": 49770,
+      "text": "(Uh yeah)",
+      "role": "fan",
+      "endMs": 50070
+    },
+    {
+      "id": "fan-05",
+      "startMs": 56210,
+      "text": "masterpiece",
+      "role": "fan",
+      "endMs": 56644
+    },
+    {
+      "id": "fan-06",
+      "startMs": 60814,
+      "text": "inner peace",
+      "role": "fan",
+      "endMs": 61482
+    },
+    {
+      "id": "fan-07",
+      "startMs": 66453,
+      "text": "(We make it right, we make it right)",
+      "role": "fan",
+      "endMs": 66754
+    },
+    {
+      "id": "fan-08",
+      "startMs": 71225,
+      "text": "(We make it right, we make it right)",
+      "role": "fan",
+      "endMs": 71659
+    },
+    {
+      "id": "fan-09",
+      "startMs": 80901,
+      "text": "(We make it right, we make it right)",
+      "role": "fan",
+      "endMs": 81335
+    },
+    {
+      "id": "fan-10",
+      "startMs": 104892,
+      "text": "masterpiece",
+      "role": "fan",
+      "endMs": 105459
+    },
+    {
+      "id": "fan-11",
+      "startMs": 109430,
+      "text": "inner peace",
+      "role": "fan",
+      "endMs": 109897
+    },
+    {
+      "id": "fan-12",
+      "startMs": 114935,
+      "text": "(We make it right, we make it right)",
+      "role": "fan",
+      "endMs": 115269
+    },
+    {
+      "id": "fan-13",
+      "startMs": 119640,
+      "text": "(We make it right, we make it right)",
+      "role": "fan",
+      "endMs": 119973
+    },
+    {
+      "id": "fan-14",
+      "startMs": 129316,
+      "text": "(We make it right, we make it right)",
+      "role": "fan",
+      "endMs": 129850
+    },
+    {
+      "id": "fan-15",
+      "startMs": 149336,
+      "text": "덩 기덕 쿵 더러러",
+      "role": "fan",
+      "endMs": 149670
+    },
+    {
+      "id": "fan-16",
+      "startMs": 153507,
+      "text": "(We make it right, we make it right)",
+      "role": "fan",
+      "endMs": 153841
+    },
+    {
+      "id": "fan-17",
+      "startMs": 155809,
+      "text": "덩 기덕 쿵 더러러 (THIS THAT NEW POP)",
+      "role": "fan",
+      "endMs": 156877
+    },
+    {
+      "id": "fan-18",
+      "startMs": 158812,
+      "text": "덩 기덕 쿵 더러러 (WATCH IT GO POP)",
+      "role": "fan",
+      "endMs": 159446
+    },
+    {
+      "id": "fan-19",
+      "startMs": 161248,
+      "text": "덩 기덕 쿵 더러러 (THIS THAT NEW POP)",
+      "role": "fan",
+      "endMs": 161582
+    },
+    {
+      "id": "fan-20",
+      "startMs": 167855,
+      "text": "(We make it right, we make it right)",
+      "role": "fan",
+      "endMs": 168655
+    },
+    {
+      "id": "fan-21",
+      "startMs": 173160,
+      "text": "(We make it right, we make it right)",
+      "role": "fan",
+      "endMs": 173527
+    },
+    {
+      "id": "fan-22",
+      "startMs": 177931,
+      "text": "(We make it right, we make it right)",
+      "role": "fan",
+      "endMs": 178332
+    },
+    {
+      "id": "fan-23",
+      "startMs": 186707,
+      "text": "잘 놀았다",
+      "role": "fan",
+      "endMs": 186874
+    }
+  ]
 }
