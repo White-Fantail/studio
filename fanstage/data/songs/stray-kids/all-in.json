@@ -1,12 +1,328 @@
 {
   "id": "stray-kids-all-in",
-  "revision": 1,
+  "revision": 2,
   "artistID": "stray-kids",
   "title": "ALL IN",
-  "durationMs": 0,
+  "durationMs": 194839,
   "youtubeID": "ySxIjeCScgY",
-  "kind": "guide",
-  "note": "Official artist cheering guide and official playback video. Interactive fan chant timing has not been authored yet.",
-  "cues": [],
-  "guideYoutubeID": "NlnRtxtJYE4"
+  "kind": "chant",
+  "guideYoutubeID": "NlnRtxtJYE4",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 5080,
+      "text": "(歓声)",
+      "role": "fan",
+      "endMs": 8383
+    },
+    {
+      "id": "fan-02",
+      "startMs": 16725,
+      "text": "let's go",
+      "role": "fan",
+      "endMs": 17125
+    },
+    {
+      "id": "fan-03",
+      "startMs": 18293,
+      "text": "でっかく",
+      "role": "fan",
+      "endMs": 18860
+    },
+    {
+      "id": "fan-04",
+      "startMs": 19895,
+      "text": "Game plan",
+      "role": "fan",
+      "endMs": 20562
+    },
+    {
+      "id": "fan-05",
+      "startMs": 21696,
+      "text": "break that",
+      "role": "fan",
+      "endMs": 22130
+    },
+    {
+      "id": "fan-06",
+      "startMs": 23365,
+      "text": "Step down",
+      "role": "fan",
+      "endMs": 24065
+    },
+    {
+      "id": "fan-07",
+      "startMs": 31206,
+      "text": "ただ ただ フラ フラ フラ",
+      "role": "fan",
+      "endMs": 32807
+    },
+    {
+      "id": "fan-08",
+      "startMs": 32941,
+      "text": "ダラ ダラ ダラ 暮らし",
+      "role": "fan",
+      "endMs": 34543
+    },
+    {
+      "id": "fan-09",
+      "startMs": 35410,
+      "text": "無駄 無駄 無駄",
+      "role": "fan",
+      "endMs": 36344
+    },
+    {
+      "id": "fan-10",
+      "startMs": 39347,
+      "text": "oh",
+      "role": "fan",
+      "endMs": 39881
+    },
+    {
+      "id": "fan-11",
+      "startMs": 40982,
+      "text": "oh",
+      "role": "fan",
+      "endMs": 41550
+    },
+    {
+      "id": "fan-12",
+      "startMs": 52761,
+      "text": "(歓声)",
+      "role": "fan",
+      "endMs": 56398
+    },
+    {
+      "id": "fan-13",
+      "startMs": 56865,
+      "text": "(歓声)",
+      "role": "fan",
+      "endMs": 58767
+    },
+    {
+      "id": "fan-14",
+      "startMs": 58934,
+      "text": "“STOPの検索結果がありません。”",
+      "role": "fan",
+      "endMs": 61436
+    },
+    {
+      "id": "fan-15",
+      "startMs": 64272,
+      "text": "さあ ぶっ放せ Now",
+      "role": "fan",
+      "endMs": 65407
+    },
+    {
+      "id": "fan-16",
+      "startMs": 67776,
+      "text": "さあ ぶっ放せ Now",
+      "role": "fan",
+      "endMs": 68777
+    },
+    {
+      "id": "fan-17",
+      "startMs": 69844,
+      "text": "NANANA",
+      "role": "fan",
+      "endMs": 70579
+    },
+    {
+      "id": "fan-18",
+      "startMs": 71546,
+      "text": "LALALA",
+      "role": "fan",
+      "endMs": 72280
+    },
+    {
+      "id": "fan-19",
+      "startMs": 74316,
+      "text": "ah, ah, ah, ah,",
+      "role": "fan",
+      "endMs": 76084
+    },
+    {
+      "id": "fan-20",
+      "startMs": 77385,
+      "text": "skills,",
+      "role": "fan",
+      "endMs": 77886
+    },
+    {
+      "id": "fan-21",
+      "startMs": 78753,
+      "text": "drill",
+      "role": "fan",
+      "endMs": 79321
+    },
+    {
+      "id": "fan-22",
+      "startMs": 80889,
+      "text": "trill",
+      "role": "fan",
+      "endMs": 81389
+    },
+    {
+      "id": "fan-23",
+      "startMs": 82090,
+      "text": "deal",
+      "role": "fan",
+      "endMs": 82724
+    },
+    {
+      "id": "fan-24",
+      "startMs": 91333,
+      "text": "ehh",
+      "role": "fan",
+      "endMs": 92601
+    },
+    {
+      "id": "fan-25",
+      "startMs": 94803,
+      "text": "ehh",
+      "role": "fan",
+      "endMs": 97072
+    },
+    {
+      "id": "fan-26",
+      "startMs": 97973,
+      "text": "thang",
+      "role": "fan",
+      "endMs": 98473
+    },
+    {
+      "id": "fan-27",
+      "startMs": 99507,
+      "text": "bang",
+      "role": "fan",
+      "endMs": 100308
+    },
+    {
+      "id": "fan-28",
+      "startMs": 101443,
+      "text": "gang",
+      "role": "fan",
+      "endMs": 102010
+    },
+    {
+      "id": "fan-29",
+      "startMs": 113054,
+      "text": "(歓声)",
+      "role": "fan",
+      "endMs": 116191
+    },
+    {
+      "id": "fan-30",
+      "startMs": 116658,
+      "text": "(歓声)",
+      "role": "fan",
+      "endMs": 118560
+    },
+    {
+      "id": "fan-31",
+      "startMs": 118727,
+      "text": "“STOPの検索結果がありません。”",
+      "role": "fan",
+      "endMs": 121229
+    },
+    {
+      "id": "fan-32",
+      "startMs": 124132,
+      "text": "さあ ぶっ放せ Now",
+      "role": "fan",
+      "endMs": 125533
+    },
+    {
+      "id": "fan-33",
+      "startMs": 127802,
+      "text": "さあ ぶっ放せ Now",
+      "role": "fan",
+      "endMs": 128903
+    },
+    {
+      "id": "fan-34",
+      "startMs": 129871,
+      "text": "NANANA",
+      "role": "fan",
+      "endMs": 130705
+    },
+    {
+      "id": "fan-35",
+      "startMs": 131606,
+      "text": "LALALA",
+      "role": "fan",
+      "endMs": 132407
+    },
+    {
+      "id": "fan-36",
+      "startMs": 134309,
+      "text": "ah, ah, ah, ah,",
+      "role": "fan",
+      "endMs": 135810
+    },
+    {
+      "id": "fan-37",
+      "startMs": 140982,
+      "text": "hey hey hey",
+      "role": "fan",
+      "endMs": 142450
+    },
+    {
+      "id": "fan-38",
+      "startMs": 145854,
+      "text": "Reset this game",
+      "role": "fan",
+      "endMs": 149057
+    },
+    {
+      "id": "fan-39",
+      "startMs": 163505,
+      "text": "“STOPの検索結果がありません。”",
+      "role": "fan",
+      "endMs": 165974
+    },
+    {
+      "id": "fan-40",
+      "startMs": 168910,
+      "text": "さあ ぶっ放せ Now",
+      "role": "fan",
+      "endMs": 170512
+    },
+    {
+      "id": "fan-41",
+      "startMs": 172047,
+      "text": "さあ ぶっ放せ Now",
+      "role": "fan",
+      "endMs": 173548
+    },
+    {
+      "id": "fan-42",
+      "startMs": 174516,
+      "text": "NANANA",
+      "role": "fan",
+      "endMs": 175350
+    },
+    {
+      "id": "fan-43",
+      "startMs": 176251,
+      "text": "LALALA",
+      "role": "fan",
+      "endMs": 177052
+    },
+    {
+      "id": "fan-44",
+      "startMs": 178887,
+      "text": "ah, ah, ah, ah,",
+      "role": "fan",
+      "endMs": 180255
+    },
+    {
+      "id": "fan-45",
+      "startMs": 180355,
+      "text": "(ス・ト・レ・イ・キッズ! ALL IN!)",
+      "role": "fan",
+      "endMs": 184359
+    }
+  ]
 }
