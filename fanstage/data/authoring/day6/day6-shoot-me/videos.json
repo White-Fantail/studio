@@ -4,9 +4,164 @@
   "videos": {
     "g2X2LdJAIpU": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 179211,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 33840,
+            "endMs": 35842,
+            "text": "Bang bang",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 35842,
+            "endMs": 39345,
+            "text": "Bullet bullet bullet",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 39345,
+            "endMs": 44450,
+            "text": "(Shoot Me!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 44450,
+            "endMs": 46486,
+            "text": "(Shoot Me!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 46486,
+            "endMs": 48988,
+            "text": "Bang bang\n편해 편해 편해",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 53960,
+            "endMs": 57530,
+            "text": "(Shoot Me!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 57530,
+            "endMs": 63135,
+            "text": "(데이식스 데이식스 데! 이! 식! 스!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 92031,
+            "endMs": 94734,
+            "text": "Bang bang\nBullet bullet bullet",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 99672,
+            "endMs": 102542,
+            "text": "(Shoot Me!)\n(Shoot Me!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 102542,
+            "endMs": 103209,
+            "text": "(Shoot Me!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 103209,
+            "endMs": 104076,
+            "text": "Bang bang",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 104076,
+            "endMs": 107980,
+            "text": "편해 편해 편해",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 107980,
+            "endMs": 112685,
+            "text": "(Shoot Me!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 122862,
+            "endMs": 125898,
+            "text": "So if you wanna hurt me\nBaby just hurt me",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 138244,
+            "endMs": 140479,
+            "text": "Bang bang",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 140479,
+            "endMs": 143849,
+            "text": "Bullet bullet bullet",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 143849,
+            "endMs": 148688,
+            "text": "(Shoot Me!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 148688,
+            "endMs": 150856,
+            "text": "(Shoot Me!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 150856,
+            "endMs": 153326,
+            "text": "Bang bang\n편해 편해 편해",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 158297,
+            "endMs": 161734,
+            "text": "(Shoot Me!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 161734,
+            "endMs": 175448,
+            "text": "박성진! 박제형! 강영현! 김원필! 윤도운!\n데이식스! 솟! 미! 유! 스! (함성)",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "2490092e068cab85da8ef164547ea1b82354fb78db9d29e76def3b02bb376d4c",
+      "sync": {
+        "referenceMs": 47281,
+        "originMs": 33840,
+        "anchorCueID": "fan-01",
+        "points": []
       }
     }
   }

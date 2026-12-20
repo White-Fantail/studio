@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 24,
+  "version": 25,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -130,7 +130,7 @@
     },
     {
       "id": "day6-shoot-me",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/day6/shoot-me.json"
     },
     {
