@@ -2,85 +2,120 @@
   "schemaVersion": 1,
   "standard": {
     "sourceVideoID": "ZSy5AcukDjI",
-    "sourceDurationMs": 165961,
+    "sourceDurationMs": 165953,
     "sourceKind": "official-guide",
     "originMs": null,
     "cues": [
       {
-        "id": "draft-landmark-01",
-        "startMs": 48950,
-        "endMs": 49950,
-        "text": "후렴 응답",
+        "id": "fan-01",
+        "startMs": 22089,
+        "endMs": 22689,
+        "text": "tranquilo",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-02",
-        "startMs": 53310,
-        "endMs": 54310,
-        "text": "후렴 응답",
+        "id": "fan-02",
+        "startMs": 28929,
+        "endMs": 29530,
+        "text": "hack it",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-03",
-        "startMs": 62480,
-        "endMs": 63480,
-        "text": "후렴 응답",
+        "id": "fan-03",
+        "startMs": 44311,
+        "endMs": 45345,
+        "text": "don't make a fuss",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-04",
-        "startMs": 64940,
-        "endMs": 65940,
-        "text": "문장 끝 응답",
+        "id": "fan-04",
+        "startMs": 46580,
+        "endMs": 47781,
+        "text": "you gotta just",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-05",
-        "startMs": 66600,
-        "endMs": 67600,
-        "text": "문장 끝 응답",
+        "id": "fan-05",
+        "startMs": 50617,
+        "endMs": 52352,
+        "text": "(Oh na na na na na)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-06",
-        "startMs": 103560,
-        "endMs": 104560,
-        "text": "후렴 응답",
+        "id": "fan-06",
+        "startMs": 55122,
+        "endMs": 56857,
+        "text": "(Oh na na na na na)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-07",
-        "startMs": 108120,
-        "endMs": 109120,
-        "text": "후렴 응답",
+        "id": "fan-07",
+        "startMs": 64197,
+        "endMs": 65799,
+        "text": "(Oh na na na na na na)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-08",
-        "startMs": 117240,
-        "endMs": 118240,
-        "text": "후렴 응답",
+        "id": "fan-08",
+        "startMs": 82049,
+        "endMs": 83884,
+        "text": "Do it do it do it",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-09",
-        "startMs": 140190,
-        "endMs": 141190,
-        "text": "후렴 응답",
+        "id": "fan-09",
+        "startMs": 99099,
+        "endMs": 100133,
+        "text": "don't make a fuss",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-10",
-        "startMs": 144670,
-        "endMs": 145670,
-        "text": "후렴 응답",
+        "id": "fan-10",
+        "startMs": 101435,
+        "endMs": 102569,
+        "text": "you gotta just",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-11",
-        "startMs": 153960,
-        "endMs": 154960,
-        "text": "후렴 응답",
+        "id": "fan-11",
+        "startMs": 105372,
+        "endMs": 107140,
+        "text": "(Oh na na na na na)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 109843,
+        "endMs": 111712,
+        "text": "(Oh na na na na na)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 118885,
+        "endMs": 120754,
+        "text": "(Oh na na na na na na)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 141942,
+        "endMs": 143744,
+        "text": "(Oh na na na na na)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 146513,
+        "endMs": 148315,
+        "text": "(Oh na na na na na)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 155555,
+        "endMs": 158291,
+        "text": "(Oh na na na na na na)",
         "role": "fan"
       }
     ]

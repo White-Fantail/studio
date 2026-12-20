@@ -1,12 +1,125 @@
 {
   "id": "stray-kids-do-it",
-  "revision": 1,
+  "revision": 2,
   "artistID": "stray-kids",
   "title": "Do It",
-  "durationMs": 0,
+  "durationMs": 180140,
   "youtubeID": "NED7nev2ywQ",
-  "kind": "guide",
-  "note": "Official music or performance video and official artist cheering guide. Scored timing chart awaits review against this exact playback source.",
-  "cues": [],
-  "guideYoutubeID": "ZSy5AcukDjI"
+  "kind": "chant",
+  "guideYoutubeID": "ZSy5AcukDjI",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 28923,
+      "text": "tranquilo",
+      "role": "fan",
+      "endMs": 29523
+    },
+    {
+      "id": "fan-02",
+      "startMs": 35763,
+      "text": "hack it",
+      "role": "fan",
+      "endMs": 36364
+    },
+    {
+      "id": "fan-03",
+      "startMs": 51145,
+      "text": "don't make a fuss",
+      "role": "fan",
+      "endMs": 52179
+    },
+    {
+      "id": "fan-04",
+      "startMs": 53414,
+      "text": "you gotta just",
+      "role": "fan",
+      "endMs": 54615
+    },
+    {
+      "id": "fan-05",
+      "startMs": 57451,
+      "text": "(Oh na na na na na)",
+      "role": "fan",
+      "endMs": 59186
+    },
+    {
+      "id": "fan-06",
+      "startMs": 61956,
+      "text": "(Oh na na na na na)",
+      "role": "fan",
+      "endMs": 63691
+    },
+    {
+      "id": "fan-07",
+      "startMs": 71031,
+      "text": "(Oh na na na na na na)",
+      "role": "fan",
+      "endMs": 72633
+    },
+    {
+      "id": "fan-08",
+      "startMs": 88883,
+      "text": "Do it do it do it",
+      "role": "fan",
+      "endMs": 90718
+    },
+    {
+      "id": "fan-09",
+      "startMs": 105933,
+      "text": "don't make a fuss",
+      "role": "fan",
+      "endMs": 106967
+    },
+    {
+      "id": "fan-10",
+      "startMs": 108269,
+      "text": "you gotta just",
+      "role": "fan",
+      "endMs": 109403
+    },
+    {
+      "id": "fan-11",
+      "startMs": 112206,
+      "text": "(Oh na na na na na)",
+      "role": "fan",
+      "endMs": 113974
+    },
+    {
+      "id": "fan-12",
+      "startMs": 116677,
+      "text": "(Oh na na na na na)",
+      "role": "fan",
+      "endMs": 118546
+    },
+    {
+      "id": "fan-13",
+      "startMs": 125719,
+      "text": "(Oh na na na na na na)",
+      "role": "fan",
+      "endMs": 127588
+    },
+    {
+      "id": "fan-14",
+      "startMs": 148776,
+      "text": "(Oh na na na na na)",
+      "role": "fan",
+      "endMs": 150578
+    },
+    {
+      "id": "fan-15",
+      "startMs": 153347,
+      "text": "(Oh na na na na na)",
+      "role": "fan",
+      "endMs": 155149
+    },
+    {
+      "id": "fan-16",
+      "startMs": 162389,
+      "text": "(Oh na na na na na na)",
+      "role": "fan",
+      "endMs": 165125
+    }
+  ]
 }
