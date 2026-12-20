@@ -4,9 +4,290 @@
   "videos": {
     "OvioeS1ZZ7o": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 202757,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 9805,
+            "endMs": 13142,
+            "text": "(스/트/레/이/키/즈)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 13676,
+            "endMs": 14543,
+            "text": "(MANIAC)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 24687,
+            "endMs": 24787,
+            "text": "ho",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 28657,
+            "endMs": 29158,
+            "text": "(값이 같아)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 38467,
+            "endMs": 38667,
+            "text": "back up",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 41070,
+            "endMs": 41237,
+            "text": "monster",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 43806,
+            "endMs": 44006,
+            "text": "rotten",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 46375,
+            "endMs": 46509,
+            "text": "먹금",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 46876,
+            "endMs": 47042,
+            "text": "Poppin'",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 49345,
+            "endMs": 49512,
+            "text": "다침",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 52014,
+            "endMs": 52214,
+            "text": "toxic",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 54350,
+            "endMs": 54517,
+            "text": "warning",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 61390,
+            "endMs": 62458,
+            "text": "핑핑 돌아버리겠지",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 67696,
+            "endMs": 67863,
+            "text": "Haha",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 71934,
+            "endMs": 73068,
+            "text": "핑핑 돌아버리겠지",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 76439,
+            "endMs": 77406,
+            "text": "MANIAC MANIAC",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 82011,
+            "endMs": 83379,
+            "text": "(ha) 결국 본색이 드러나지",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 91120,
+            "endMs": 91787,
+            "text": "힘 좀 빼",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 96392,
+            "endMs": 96559,
+            "text": "똑같지",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 99361,
+            "endMs": 99595,
+            "text": "ho",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 104200,
+            "endMs": 104800,
+            "text": "dormant volcano",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 109638,
+            "endMs": 110105,
+            "text": "sealed tornado",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 110739,
+            "endMs": 110906,
+            "text": "Poppin'",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 113209,
+            "endMs": 113342,
+            "text": "다침",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 115878,
+            "endMs": 116011,
+            "text": "toxic",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 118214,
+            "endMs": 118347,
+            "text": "warning",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 125254,
+            "endMs": 126455,
+            "text": "핑핑 돌아버리겠지",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 131560,
+            "endMs": 131660,
+            "text": "Haha",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 135798,
+            "endMs": 136866,
+            "text": "핑핑 돌아버리겠지",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 140302,
+            "endMs": 141270,
+            "text": "MANIAC MANIAC",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 143272,
+            "endMs": 146242,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-32",
+            "startMs": 153816,
+            "endMs": 158254,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-33",
+            "startMs": 164360,
+            "endMs": 164527,
+            "text": "MANIAC",
+            "role": "fan"
+          },
+          {
+            "id": "fan-34",
+            "startMs": 167029,
+            "endMs": 167196,
+            "text": "MANIAC",
+            "role": "fan"
+          },
+          {
+            "id": "fan-35",
+            "startMs": 169665,
+            "endMs": 169798,
+            "text": "MANIAC",
+            "role": "fan"
+          },
+          {
+            "id": "fan-36",
+            "startMs": 172334,
+            "endMs": 173469,
+            "text": "MANIAC MANIAC",
+            "role": "fan"
+          },
+          {
+            "id": "fan-37",
+            "startMs": 178607,
+            "endMs": 179708,
+            "text": "핑핑 돌아버리겠지",
+            "role": "fan"
+          },
+          {
+            "id": "fan-38",
+            "startMs": 182511,
+            "endMs": 182678,
+            "text": "집단",
+            "role": "fan"
+          },
+          {
+            "id": "fan-39",
+            "startMs": 183112,
+            "endMs": 184046,
+            "text": "MANIAC MANIAC",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "465cd8f81a8926bf134145fa3d28b0b491801ded82a2cbd09b78915bbf34743c",
+      "sync": {
+        "referenceMs": 6940,
+        "originMs": 9805,
+        "anchorCueID": "fan-01",
+        "points": []
       }
     }
   }

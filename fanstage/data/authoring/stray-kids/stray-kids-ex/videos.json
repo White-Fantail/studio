@@ -4,9 +4,156 @@
   "videos": {
     "rpHztlgROH8": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 239421,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 15624,
+            "endMs": 15858,
+            "text": "말투",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 18160,
+            "endMs": 18627,
+            "text": "하품",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 26468,
+            "endMs": 26802,
+            "text": "너와",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 28971,
+            "endMs": 29138,
+            "text": "결말",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 37112,
+            "endMs": 37746,
+            "text": "너와",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 48757,
+            "endMs": 49358,
+            "text": "널 찾아",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 76351,
+            "endMs": 76752,
+            "text": "미친 놈이었던 날",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 81924,
+            "endMs": 82424,
+            "text": "욕 욕 욕해",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 92601,
+            "endMs": 93101,
+            "text": "욕 욕 욕해",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 100742,
+            "endMs": 101109,
+            "text": "상태",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 102611,
+            "endMs": 102945,
+            "text": "포장해",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 111053,
+            "endMs": 111353,
+            "text": "너의",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 113121,
+            "endMs": 113689,
+            "text": "절레절레",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 123565,
+            "endMs": 123832,
+            "text": "널 찾아",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 150993,
+            "endMs": 151560,
+            "text": "미친 놈이었던 날",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 195070,
+            "endMs": 195571,
+            "text": "미친 놈이었던 날",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 200442,
+            "endMs": 200943,
+            "text": "욕 욕 욕해",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 210986,
+            "endMs": 211320,
+            "text": "욕 욕 욕해",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "d2688a3c7a9ea2f2295438a62b540d80d6544747d0b5365db5f5ef79590cffa5",
+      "sync": {
+        "referenceMs": 12746,
+        "originMs": 15624,
+        "anchorCueID": "fan-01",
+        "points": [
+          {
+            "referenceMs": 163000,
+            "playbackMs": 165878
+          },
+          {
+            "referenceMs": 168000,
+            "playbackMs": 171879
+          },
+          {
+            "referenceMs": 215000,
+            "playbackMs": 218879
+          }
+        ]
       }
     }
   }

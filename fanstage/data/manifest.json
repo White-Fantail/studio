@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 31,
+  "version": 34,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -85,7 +85,7 @@
     },
     {
       "id": "stray-kids-maniac",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/maniac.json"
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "id": "stray-kids-gods-menu",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/gods-menu.json"
     },
     {
@@ -385,7 +385,7 @@
     },
     {
       "id": "stray-kids-ex",
-      "revision": 1,
+      "revision": 2,
       "path": "songs/stray-kids/ex.json"
     },
     {

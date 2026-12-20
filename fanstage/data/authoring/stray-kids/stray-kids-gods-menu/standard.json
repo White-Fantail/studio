@@ -7,108 +7,115 @@
     "originMs": null,
     "cues": [
       {
-        "id": "draft-landmark-01",
-        "startMs": 30331,
-        "endMs": 31531,
-        "text": "함성!",
+        "id": "fan-01",
+        "startMs": 7941,
+        "endMs": 10644,
+        "text": "(스/트/레/이/키/즈)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-02",
-        "startMs": 53669,
-        "endMs": 54669,
-        "text": "후렴 함께 외치기",
+        "id": "fan-02",
+        "startMs": 17217,
+        "endMs": 17751,
+        "text": "하지",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-03",
-        "startMs": 57600,
-        "endMs": 58600,
-        "text": "후렴 함께 외치기",
+        "id": "fan-03",
+        "startMs": 19786,
+        "endMs": 20187,
+        "text": "비둘기까지",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-04",
-        "startMs": 59950,
-        "endMs": 60950,
-        "text": "후렴 함께 외치기",
+        "id": "fan-04",
+        "startMs": 20287,
+        "endMs": 23090,
+        "text": "까치까지 까마귀들까지",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-05",
-        "startMs": 63641,
-        "endMs": 64641,
-        "text": "후렴 함께 외치기",
+        "id": "fan-05",
+        "startMs": 35168,
+        "endMs": 37738,
+        "text": "(함성)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-06",
-        "startMs": 66061,
-        "endMs": 67061,
-        "text": "문장 끝 응답",
+        "id": "fan-06",
+        "startMs": 55856,
+        "endMs": 56423,
+        "text": "싹 다",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-07",
-        "startMs": 68666,
-        "endMs": 69666,
-        "text": "문장 끝 응답",
+        "id": "fan-07",
+        "startMs": 72839,
+        "endMs": 73240,
+        "text": "(DU!)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-08",
-        "startMs": 78221,
-        "endMs": 79221,
-        "text": "후렴 함께 외치기",
+        "id": "fan-08",
+        "startMs": 95395,
+        "endMs": 96029,
+        "text": "감전",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-09",
-        "startMs": 127142,
-        "endMs": 128142,
-        "text": "후렴 함께 외치기",
+        "id": "fan-09",
+        "startMs": 97297,
+        "endMs": 98832,
+        "text": "(따!)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-10",
-        "startMs": 140137,
-        "endMs": 141137,
-        "text": "후렴 함께 외치기",
+        "id": "fan-10",
+        "startMs": 98832,
+        "endMs": 99166,
+        "text": "(락!)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-11",
-        "startMs": 143212,
-        "endMs": 144212,
-        "text": "후렴 함께 외치기",
+        "id": "fan-11",
+        "startMs": 104571,
+        "endMs": 105005,
+        "text": "(하따핀!)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-12",
-        "startMs": 145518,
-        "endMs": 146518,
-        "text": "후렴 함께 외치기",
+        "id": "fan-12",
+        "startMs": 107674,
+        "endMs": 111078,
+        "text": "(함성)",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-13",
-        "startMs": 149228,
-        "endMs": 150228,
-        "text": "후렴 함께 외치기",
+        "id": "fan-13",
+        "startMs": 129196,
+        "endMs": 129763,
+        "text": "싹 다",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-14",
-        "startMs": 151594,
-        "endMs": 152594,
-        "text": "후렴 함께 외치기",
+        "id": "fan-14",
+        "startMs": 142709,
+        "endMs": 143510,
+        "text": "비벼 비벼",
         "role": "fan"
       },
       {
-        "id": "draft-landmark-15",
-        "startMs": 163813,
-        "endMs": 164813,
-        "text": "마지막 후렴 응답",
+        "id": "fan-15",
+        "startMs": 163864,
+        "endMs": 164398,
+        "text": "하지",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 164498,
+        "endMs": 167901,
+        "text": "지나가던 나그네, 비둘기까지 까치까지",
         "role": "fan"
       }
     ]
