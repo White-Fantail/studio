@@ -4,9 +4,234 @@
   "videos": {
     "5rPluw_-Eb4": {
       "chart": {
-        "durationMs": 0,
-        "kind": "guide",
-        "cues": []
+        "durationMs": 253423,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 35016,
+            "endMs": 39554,
+            "text": "(스/트/레/이/키/즈/부/작/용)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 57939,
+            "endMs": 59808,
+            "text": "(할 수 있어!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 61910,
+            "endMs": 63678,
+            "text": "왜",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 63678,
+            "endMs": 65580,
+            "text": "데",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 67949,
+            "endMs": 82697,
+            "text": "머리 아프다 (hey)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 82697,
+            "endMs": 83865,
+            "text": "머리 아프다",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 83865,
+            "endMs": 88069,
+            "text": "(서)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 83865,
+            "endMs": 88069,
+            "text": "(어)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 88069,
+            "endMs": 92107,
+            "text": "(왜)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 92107,
+            "endMs": 95343,
+            "text": "(서)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 92107,
+            "endMs": 95343,
+            "text": "(어)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 95343,
+            "endMs": 99380,
+            "text": "(왜)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 105787,
+            "endMs": 107589,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 107589,
+            "endMs": 109791,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 111292,
+            "endMs": 113361,
+            "text": "너무 쉽게 봐서 더 아픈 걸까",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 113361,
+            "endMs": 114996,
+            "text": "Yah",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 114996,
+            "endMs": 116798,
+            "text": "왜",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 117932,
+            "endMs": 120335,
+            "text": "변하고 있는 걸까 Yah",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 120335,
+            "endMs": 122537,
+            "text": "그냥 툭 건드리고 지나간 사람이 누구냐에 따라",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 122537,
+            "endMs": 124005,
+            "text": "왜 내 반응도 달라질까",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 128810,
+            "endMs": 143625,
+            "text": "머리 아프다 (hey)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 143625,
+            "endMs": 144692,
+            "text": "머리 아프다",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 144692,
+            "endMs": 148263,
+            "text": "(꿀꺽꿀꺽)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 148263,
+            "endMs": 151866,
+            "text": "(덜덜덜덜)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 151866,
+            "endMs": 155470,
+            "text": "(점점 점점)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 157472,
+            "endMs": 159741,
+            "text": "No no no no",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 172187,
+            "endMs": 174255,
+            "text": "너무 쉽게 봐서 더 아픈 걸까",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 174255,
+            "endMs": 190672,
+            "text": "(hey) (hey)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 190672,
+            "endMs": 198980,
+            "text": "(hey)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 198980,
+            "endMs": 205420,
+            "text": "머리 아프다 (hey)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 205420,
+            "endMs": 208890,
+            "text": "(아) 머리 아프다",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "4b74c4a86109bfc931b3d3a30d3d4d6f180ff5bb92688f38818ef08614b6c5e2",
+      "sync": {
+        "referenceMs": 12212,
+        "originMs": 35016,
+        "anchorCueID": "fan-01",
+        "points": []
       }
     }
   }
