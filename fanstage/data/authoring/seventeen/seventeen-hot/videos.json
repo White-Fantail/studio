@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "videos": {
+    "gRnuFC4Ualw": {
+      "chart": {
+        "durationMs": 199877,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 4833,
+            "endMs": 5834,
+            "text": "모두 우릴 쳐다봐 (봐)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 6902,
+            "endMs": 9471,
+            "text": "태양 위를 달리는 마차 (계속 달려 Uh)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 10739,
+            "endMs": 12741,
+            "text": "Juicy Juicy Juicy Juicy",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 13342,
+            "endMs": 15143,
+            "text": "총성이 울려 퍼진 다음 (Spicy한 Feelin')",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 15544,
+            "endMs": 17946,
+            "text": "태양을 마음에다 쏴 (I just wanna do this)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 19214,
+            "endMs": 20282,
+            "text": "Juicy Juicy",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 23786,
+            "endMs": 24987,
+            "text": "음악 소리 크게 Turn up",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 25788,
+            "endMs": 26556,
+            "text": "세상을 사정없이 달려",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 27890,
+            "endMs": 28958,
+            "text": "태양을 뒤에 달고 밟아",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 29492,
+            "endMs": 31327,
+            "text": "경적 울려 우리답게 Fire (우리답게)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 32361,
+            "endMs": 33229,
+            "text": "뭘 따라가려 해 (뭘 따라가려 해)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 34630,
+            "endMs": 35631,
+            "text": "우리 방식대로 더 더 (우리 방식대로 더 더)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 37066,
+            "endMs": 39502,
+            "text": "Say ah 뜨거워 뜨거워 뜨거워",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 41404,
+            "endMs": 44640,
+            "text": "밤이 없는 낮 하늘은 붉은색",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 45708,
+            "endMs": 49512,
+            "text": "모든 세상에 빛은 하나인 듯해 (하나 된 듯이)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 49946,
+            "endMs": 52148,
+            "text": "벅찬 심호흡과 리듬 과열 Vibe",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 54217,
+            "endMs": 56319,
+            "text": "운명의 태양에 내일을 걸어봐",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 56853,
+            "endMs": 57320,
+            "text": "따라와 Go",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 57887,
+            "endMs": 58955,
+            "text": "우리는 Drop it like HOT HOT HOT",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 61023,
+            "endMs": 62091,
+            "text": "(Oh 지금 Feelin' so HOT)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 62258,
+            "endMs": 63292,
+            "text": "이 노래 Burnin' like HOT HOT HOT HOT",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 65261,
+            "endMs": 66329,
+            "text": "(Boom Brr Boom Boom)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 66629,
+            "endMs": 67730,
+            "text": "우리는 Drop it like HOT HOT HOT",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 69498,
+            "endMs": 70566,
+            "text": "(Oh 지금 Feelin' so HOT)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 70900,
+            "endMs": 73269,
+            "text": "Yeah I'm runnin' too HOT HOT HOT HOT",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 73836,
+            "endMs": 75037,
+            "text": "(Boom Brr Boom Boom)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 75671,
+            "endMs": 79041,
+            "text": "태양을 향해 불을 붙여라",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 79775,
+            "endMs": 83412,
+            "text": "아주 뜨겁게 (Boom Brr Boom Boom)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 84247,
+            "endMs": 87884,
+            "text": "태양을 향해 불을 붙여라",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 88451,
+            "endMs": 90419,
+            "text": "뜨거워 이 노래 Everybody 대창",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 93322,
+            "endMs": 96058,
+            "text": "Ay 내 꿈을 불어라 사막의 파도 사이로 Drive away",
+            "role": "fan"
+          },
+          {
+            "id": "fan-32",
+            "startMs": 97693,
+            "endMs": 99028,
+            "text": "I don't want uh one more chance",
+            "role": "fan"
+          },
+          {
+            "id": "fan-33",
+            "startMs": 99528,
+            "endMs": 100529,
+            "text": "이 순간에 모든 걸 걸을래",
+            "role": "fan"
+          },
+          {
+            "id": "fan-34",
+            "startMs": 101497,
+            "endMs": 103432,
+            "text": "태양을 향해 등지고 있던",
+            "role": "fan"
+          },
+          {
+            "id": "fan-35",
+            "startMs": 103733,
+            "endMs": 105501,
+            "text": "내 그림자는 다시 빛이 돼",
+            "role": "fan"
+          },
+          {
+            "id": "fan-36",
+            "startMs": 106035,
+            "endMs": 109038,
+            "text": "Yeh 가슴을 뜨겁게 거짓말 없어 우린 확실해",
+            "role": "fan"
+          },
+          {
+            "id": "fan-37",
+            "startMs": 110606,
+            "endMs": 113876,
+            "text": "터질 것만 같아 I can't breathe",
+            "role": "fan"
+          },
+          {
+            "id": "fan-38",
+            "startMs": 115011,
+            "endMs": 117280,
+            "text": "뜨거운 심장이 (말을 안 들어)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-39",
+            "startMs": 118447,
+            "endMs": 120750,
+            "text": "벅찬 심호흡과 리듬 과열 Vibe",
+            "role": "fan"
+          },
+          {
+            "id": "fan-40",
+            "startMs": 122818,
+            "endMs": 123719,
+            "text": "You know what to do,",
+            "role": "fan"
+          },
+          {
+            "id": "fan-41",
+            "startMs": 124353,
+            "endMs": 125221,
+            "text": "hey you know what to do",
+            "role": "fan"
+          },
+          {
+            "id": "fan-42",
+            "startMs": 126656,
+            "endMs": 127623,
+            "text": "우리는 Drop it like HOT HOT HOT",
+            "role": "fan"
+          },
+          {
+            "id": "fan-43",
+            "startMs": 129725,
+            "endMs": 130660,
+            "text": "(Oh 지금 Feelin' so HOT)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-44",
+            "startMs": 130826,
+            "endMs": 131460,
+            "text": "이 노래 Burnin' like HOT HOT HOT HOT",
+            "role": "fan"
+          },
+          {
+            "id": "fan-45",
+            "startMs": 133696,
+            "endMs": 134964,
+            "text": "(Boom Brr Boom Boom)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-46",
+            "startMs": 135331,
+            "endMs": 136165,
+            "text": "우리는 Drop it like HOT HOT HOT",
+            "role": "fan"
+          },
+          {
+            "id": "fan-47",
+            "startMs": 138334,
+            "endMs": 139235,
+            "text": "(Oh 지금 Feelin' so HOT)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-48",
+            "startMs": 139435,
+            "endMs": 140803,
+            "text": "Yeah I'm runnin' too HOT HOT HOT HOT",
+            "role": "fan"
+          },
+          {
+            "id": "fan-49",
+            "startMs": 142271,
+            "endMs": 143606,
+            "text": "(Boom Brr Boom Boom)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-50",
+            "startMs": 144340,
+            "endMs": 147076,
+            "text": "꿈을 손을 헤치고서 달려",
+            "role": "fan"
+          },
+          {
+            "id": "fan-51",
+            "startMs": 148611,
+            "endMs": 151414,
+            "text": "꿈을 바다 위에 태양이여",
+            "role": "fan"
+          },
+          {
+            "id": "fan-52",
+            "startMs": 151714,
+            "endMs": 152915,
+            "text": "우린 Through the fire",
+            "role": "fan"
+          },
+          {
+            "id": "fan-53",
+            "startMs": 153950,
+            "endMs": 155084,
+            "text": "한계를 다시 넘어",
+            "role": "fan"
+          },
+          {
+            "id": "fan-54",
+            "startMs": 156252,
+            "endMs": 159388,
+            "text": "어느새 우린 높이 올라가서",
+            "role": "fan"
+          },
+          {
+            "id": "fan-55",
+            "startMs": 159722,
+            "endMs": 160856,
+            "text": "태양이 되어버릴 거야 Aw!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-56",
+            "startMs": 160957,
+            "endMs": 163326,
+            "text": "우리는 Drop it like HOT HOT HOT",
+            "role": "fan"
+          },
+          {
+            "id": "fan-57",
+            "startMs": 164026,
+            "endMs": 164894,
+            "text": "(Oh 지금 Feelin' so HOT)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-58",
+            "startMs": 165127,
+            "endMs": 166562,
+            "text": "이 노래 Burnin' like HOT HOT HOT HOT",
+            "role": "fan"
+          },
+          {
+            "id": "fan-59",
+            "startMs": 167964,
+            "endMs": 169231,
+            "text": "(Boom Brr Boom Boom)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-60",
+            "startMs": 169465,
+            "endMs": 170633,
+            "text": "우리는 Drop it like HOT HOT HOT",
+            "role": "fan"
+          },
+          {
+            "id": "fan-61",
+            "startMs": 172635,
+            "endMs": 173536,
+            "text": "(Oh 지금 Feelin' so HOT)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-62",
+            "startMs": 173703,
+            "endMs": 175104,
+            "text": "Yeah I'm runnin' too HOT HOT HOT HOT",
+            "role": "fan"
+          },
+          {
+            "id": "fan-63",
+            "startMs": 176572,
+            "endMs": 177907,
+            "text": "(Boom Brr Boom Boom)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-64",
+            "startMs": 178441,
+            "endMs": 182144,
+            "text": "태양을 향해 불을 붙여라",
+            "role": "fan"
+          },
+          {
+            "id": "fan-65",
+            "startMs": 182578,
+            "endMs": 186482,
+            "text": "아주 뜨겁게 (Boom Brr Boom Boom)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-66",
+            "startMs": 187016,
+            "endMs": 190720,
+            "text": "태양을 향해 불을 붙여라",
+            "role": "fan"
+          },
+          {
+            "id": "fan-67",
+            "startMs": 191220,
+            "endMs": 195157,
+            "text": "뜨거워 이 노래 Everybody 대창",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "25345abb6dd92c702f93e196dd5e775a3685ec951492180ea5f677171c238120",
+      "sync": {
+        "referenceMs": 61428,
+        "originMs": 4833,
+        "anchorCueID": "fan-01",
+        "points": [
+          {
+            "referenceMs": 76877,
+            "playbackMs": 20282
+          },
+          {
+            "referenceMs": 78545,
+            "playbackMs": 23786
+          },
+          {
+            "referenceMs": 249916,
+            "playbackMs": 195157
+          }
+        ]
+      }
+    }
+  },
+  "selectedVideo": "gRnuFC4Ualw"
+}
