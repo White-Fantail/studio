@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 82,
+  "version": 83,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -647,6 +647,11 @@
       "id": "stayc-teddy-bear",
       "revision": 1,
       "path": "songs/stayc/teddy-bear.json"
+    },
+    {
+      "id": "kiss-of-life-sticky",
+      "revision": 1,
+      "path": "songs/kiss-of-life/sticky.json"
     }
   ]
 }
