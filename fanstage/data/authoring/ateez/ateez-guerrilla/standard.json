@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "tGbbh2FTGAg",
+    "sourceDurationMs": 232780,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 22723,
+        "endMs": 24925,
+        "text": "에이티즈",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 25726,
+        "endMs": 26426,
+        "text": "(back)\nI got it back",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 30264,
+        "endMs": 31498,
+        "text": "Like that\nOne chance 바로 지금 이 때 Like that",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 40207,
+        "endMs": 41241,
+        "text": "(New world)\n저기 봐 New world",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 44878,
+        "endMs": 46647,
+        "text": "So long\n이제 지쳤어 So long",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 64831,
+        "endMs": 66433,
+        "text": "(에.이.티.즈)\nShoot the flashing light",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 68201,
+        "endMs": 69903,
+        "text": "춤을 춰\n춤을 춰 Break that wall",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 71538,
+        "endMs": 73540,
+        "text": "울려 퍼져 Guerrilla\n우리 Feel로 어깨치며 울려 퍼져 Guerrilla",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 74441,
+        "endMs": 74841,
+        "text": "(shout)\nThis is how we shout",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 75776,
+        "endMs": 76476,
+        "text": "(loud)\n크게 Keep it loud",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 78679,
+        "endMs": 80447,
+        "text": "춤을 춰\n춤을 춰 Break that wall",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 82149,
+        "endMs": 84084,
+        "text": "울려 퍼져 Guerrilla\n우리 Feel로 어깨치며 울려 퍼져 Guerrilla",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 85052,
+        "endMs": 85385,
+        "text": "(ay)\nThis is how we fight",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 86420,
+        "endMs": 87020,
+        "text": "(ay)\nNow we're gonna ride",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 90057,
+        "endMs": 92626,
+        "text": "홍중 성화 윤호 민상\n세상을 깨워 We are oh",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 92659,
+        "endMs": 95095,
+        "text": "산이 민기 우영 종호\n세상을 깨워 We are oh",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 98298,
+        "endMs": 100267,
+        "text": "We are the Guerrillas\n우리 Feel로 세상을 바꿀 We are the Guerrillas",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 100300,
+        "endMs": 101368,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 101401,
+        "endMs": 102035,
+        "text": "(FIX ON)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 114781,
+        "endMs": 115916,
+        "text": "(Will be done)\n헤쳐 모여 WBD (Will be done)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 117451,
+        "endMs": 118719,
+        "text": "(Hooligan)\n음악이 무기 Hooligan (Hooligan)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 120020,
+        "endMs": 121321,
+        "text": "어서 문을 열어라\n울려 퍼져 Guerrilla 어서 문을 열어라",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 122656,
+        "endMs": 122956,
+        "text": "(boom)\n화려하게 Make it boom",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 141475,
+        "endMs": 142776,
+        "text": "(에.이.티.즈)\nShoot the flashing light",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 144678,
+        "endMs": 146346,
+        "text": "춤을 춰\n춤을 춰 Break that wall",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 148048,
+        "endMs": 150017,
+        "text": "울려 퍼져 Guerrilla\n우리 Feel로 어깨치며 울려 퍼져 Guerrilla",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 150851,
+        "endMs": 151218,
+        "text": "(shout)\nThis is how we shout",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 152185,
+        "endMs": 152886,
+        "text": "(loud)\n크게 Keep it loud",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 155188,
+        "endMs": 156957,
+        "text": "춤을 춰\n춤을 춰 Break that wall",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 158625,
+        "endMs": 160627,
+        "text": "울려 퍼져 Guerrilla\n우리 Feel로 어깨치며 울려 퍼져 Guerrilla",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 161528,
+        "endMs": 161895,
+        "text": "(ay)\nThis is how we fight",
+        "role": "fan"
+      },
+      {
+        "id": "fan-32",
+        "startMs": 162796,
+        "endMs": 163530,
+        "text": "(ay)\nNow we're gonna ride",
+        "role": "fan"
+      },
+      {
+        "id": "fan-33",
+        "startMs": 166533,
+        "endMs": 169136,
+        "text": "홍중 성화 윤호 민상\n세상을 깨워 We are oh",
+        "role": "fan"
+      },
+      {
+        "id": "fan-34",
+        "startMs": 169169,
+        "endMs": 171605,
+        "text": "산이 민기 우영 종호\n세상을 깨워 We are oh",
+        "role": "fan"
+      },
+      {
+        "id": "fan-35",
+        "startMs": 174775,
+        "endMs": 176743,
+        "text": "We are the Guerrillas\n우리 Feel로 세상을 바꿀 We are the Guerrillas",
+        "role": "fan"
+      },
+      {
+        "id": "fan-36",
+        "startMs": 176777,
+        "endMs": 178178,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-37",
+        "startMs": 204104,
+        "endMs": 213113,
+        "text": "(break the wall)\nThe Guerrillas",
+        "role": "fan"
+      },
+      {
+        "id": "fan-38",
+        "startMs": 222189,
+        "endMs": 224291,
+        "text": "We are the Guerrillas\n우리 Feel로 세상을 바꿀 We are the Guerrillas",
+        "role": "fan"
+      },
+      {
+        "id": "fan-39",
+        "startMs": 224324,
+        "endMs": 227160,
+        "text": "(함성)",
+        "role": "fan"
+      }
+    ]
+  }
+}

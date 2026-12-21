@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 64,
+  "version": 65,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -557,6 +557,11 @@
       "id": "ateez-bouncy",
       "revision": 1,
       "path": "songs/ateez/bouncy.json"
+    },
+    {
+      "id": "ateez-guerrilla",
+      "revision": 1,
+      "path": "songs/ateez/guerrilla.json"
     }
   ]
 }
