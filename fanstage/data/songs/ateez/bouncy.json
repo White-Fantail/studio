@@ -1,0 +1,202 @@
+{
+  "id": "ateez-bouncy",
+  "revision": 1,
+  "artistID": "ateez",
+  "title": "BOUNCY (K-HOT CHILLI PEPPERS)",
+  "durationMs": 243090,
+  "youtubeID": "U0G5OA6ZH5w",
+  "kind": "chant",
+  "guideYoutubeID": "HPNnU_si6sk",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 36343,
+      "endMs": 37878,
+      "text": "Ay, let's go",
+      "role": "fan"
+    },
+    {
+      "id": "fan-02",
+      "startMs": 40715,
+      "endMs": 41082,
+      "text": "Three, four 하면 후",
+      "role": "fan"
+    },
+    {
+      "id": "fan-03",
+      "startMs": 47088,
+      "endMs": 47521,
+      "text": "거칠 것 없지 우릴 막아 봐",
+      "role": "fan"
+    },
+    {
+      "id": "fan-04",
+      "startMs": 51125,
+      "endMs": 51392,
+      "text": "아직 빠고파 우리 둘 사이에",
+      "role": "fan"
+    },
+    {
+      "id": "fan-05",
+      "startMs": 55896,
+      "endMs": 56063,
+      "text": "미쳐봐 Cause we need some air",
+      "role": "fan"
+    },
+    {
+      "id": "fan-06",
+      "startMs": 76150,
+      "endMs": 77551,
+      "text": "Slow it down, make it BOUNCY",
+      "role": "fan"
+    },
+    {
+      "id": "fan-07",
+      "startMs": 85159,
+      "endMs": 85893,
+      "text": "I can show you right now",
+      "role": "fan"
+    },
+    {
+      "id": "fan-08",
+      "startMs": 87094,
+      "endMs": 87928,
+      "text": "우린 만들지 BOUNCY",
+      "role": "fan"
+    },
+    {
+      "id": "fan-09",
+      "startMs": 89396,
+      "endMs": 90364,
+      "text": "Yo! make it BOUNCY",
+      "role": "fan"
+    },
+    {
+      "id": "fan-10",
+      "startMs": 92733,
+      "endMs": 94301,
+      "text": "좀 다르지 Spicy 청양고추 Vibe",
+      "role": "fan"
+    },
+    {
+      "id": "fan-11",
+      "startMs": 99006,
+      "endMs": 99540,
+      "text": "고갤 저어 Bounce bounce",
+      "role": "fan"
+    },
+    {
+      "id": "fan-12",
+      "startMs": 100341,
+      "endMs": 101108,
+      "text": "하늘 위로 Fly fly",
+      "role": "fan"
+    },
+    {
+      "id": "fan-13",
+      "startMs": 130337,
+      "endMs": 131505,
+      "text": "그것도 못 하면 매지",
+      "role": "fan"
+    },
+    {
+      "id": "fan-14",
+      "startMs": 151150,
+      "endMs": 151817,
+      "text": "Slow it down, make it BOUNCY",
+      "role": "fan"
+    },
+    {
+      "id": "fan-15",
+      "startMs": 158757,
+      "endMs": 159491,
+      "text": "I can show you right now",
+      "role": "fan"
+    },
+    {
+      "id": "fan-16",
+      "startMs": 160426,
+      "endMs": 160693,
+      "text": "우린 만들지 BOUNCY",
+      "role": "fan"
+    },
+    {
+      "id": "fan-17",
+      "startMs": 163929,
+      "endMs": 164730,
+      "text": "Yo! make it BOUNCY",
+      "role": "fan"
+    },
+    {
+      "id": "fan-18",
+      "startMs": 166332,
+      "endMs": 167900,
+      "text": "좀 다르지 Spicy 청양고추 Vibe",
+      "role": "fan"
+    },
+    {
+      "id": "fan-19",
+      "startMs": 172338,
+      "endMs": 173138,
+      "text": "고갤 저어 Bounce bounce",
+      "role": "fan"
+    },
+    {
+      "id": "fan-20",
+      "startMs": 174707,
+      "endMs": 175841,
+      "text": "하늘 위로 Fly fly",
+      "role": "fan"
+    },
+    {
+      "id": "fan-21",
+      "startMs": 177042,
+      "endMs": 177610,
+      "text": "세상 위를 뛰어 봐",
+      "role": "fan"
+    },
+    {
+      "id": "fan-22",
+      "startMs": 179111,
+      "endMs": 180746,
+      "text": "하늘 위로 날아 봐",
+      "role": "fan"
+    },
+    {
+      "id": "fan-23",
+      "startMs": 191957,
+      "endMs": 193525,
+      "text": "좀 다르지 Spicy 청양고추 Vibe",
+      "role": "fan"
+    },
+    {
+      "id": "fan-24",
+      "startMs": 197930,
+      "endMs": 199498,
+      "text": "고갤 저어 Bounce bounce",
+      "role": "fan"
+    },
+    {
+      "id": "fan-25",
+      "startMs": 199531,
+      "endMs": 201433,
+      "text": "하늘 위로 Fly fly",
+      "role": "fan"
+    },
+    {
+      "id": "fan-26",
+      "startMs": 210743,
+      "endMs": 211510,
+      "text": "고갤 들어 Bounce bounce",
+      "role": "fan"
+    },
+    {
+      "id": "fan-27",
+      "startMs": 213112,
+      "endMs": 214680,
+      "text": "하늘 위로 Fly fly",
+      "role": "fan"
+    }
+  ]
+}

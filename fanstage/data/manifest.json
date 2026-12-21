@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 63,
+  "version": 64,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -552,6 +552,11 @@
       "id": "twice-set-me-free",
       "revision": 1,
       "path": "songs/twice/set-me-free.json"
+    },
+    {
+      "id": "ateez-bouncy",
+      "revision": 1,
+      "path": "songs/ateez/bouncy.json"
     }
   ]
 }
