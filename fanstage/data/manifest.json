@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 68,
+  "version": 69,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -577,6 +577,11 @@
       "id": "babymonster-drip",
       "revision": 1,
       "path": "songs/babymonster/drip.json"
+    },
+    {
+      "id": "babymonster-hot-sauce",
+      "revision": 1,
+      "path": "songs/babymonster/hot-sauce.json"
     }
   ]
 }
