@@ -1,0 +1,209 @@
+{
+  "id": "riize-impossible",
+  "revision": 1,
+  "artistID": "riize",
+  "title": "Impossible",
+  "durationMs": 214343,
+  "youtubeID": "Ey53EQhkLY8",
+  "kind": "chant",
+  "guideYoutubeID": "yPff3n4iNUY",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 38699,
+      "endMs": 39574,
+      "text": "Can't lose (Can't lose!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-02",
+      "startMs": 40492,
+      "endMs": 41451,
+      "text": "can't lose (can't lose!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-03",
+      "startMs": 43370,
+      "endMs": 45247,
+      "text": "It's impossible!",
+      "role": "fan"
+    },
+    {
+      "id": "fan-04",
+      "startMs": 45998,
+      "endMs": 48041,
+      "text": "2 AM (2 AM!) 2 AM",
+      "role": "fan"
+    },
+    {
+      "id": "fan-05",
+      "startMs": 49876,
+      "endMs": 50877,
+      "text": "꿈속이 익숙한 (익숙한!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-06",
+      "startMs": 53672,
+      "endMs": 54548,
+      "text": "I know you (I know you!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-07",
+      "startMs": 57300,
+      "endMs": 58343,
+      "text": "너 없인 (너 없인!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-08",
+      "startMs": 64850,
+      "endMs": 65726,
+      "text": "Movin' on (Movin' on!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-09",
+      "startMs": 72315,
+      "endMs": 73275,
+      "text": "To be strong (To be strong!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-10",
+      "startMs": 83618,
+      "endMs": 84661,
+      "text": "Can't lose (Can't lose!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-11",
+      "startMs": 85454,
+      "endMs": 86538,
+      "text": "can't lose (can't lose!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-12",
+      "startMs": 88081,
+      "endMs": 90250,
+      "text": "It's impossible!",
+      "role": "fan"
+    },
+    {
+      "id": "fan-13",
+      "startMs": 98383,
+      "endMs": 99593,
+      "text": "Without you (Without you!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-14",
+      "startMs": 100302,
+      "endMs": 101428,
+      "text": "without you (without you!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-15",
+      "startMs": 103305,
+      "endMs": 105307,
+      "text": "It's impossible!",
+      "role": "fan"
+    },
+    {
+      "id": "fan-16",
+      "startMs": 106099,
+      "endMs": 107225,
+      "text": "Just one more (Just one more!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-17",
+      "startMs": 109895,
+      "endMs": 110687,
+      "text": "Let me know (Let me know!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-18",
+      "startMs": 113565,
+      "endMs": 114566,
+      "text": "하나뿐인 (하나뿐인!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-19",
+      "startMs": 124785,
+      "endMs": 125702,
+      "text": "Movin' on (Movin' on!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-20",
+      "startMs": 132334,
+      "endMs": 133251,
+      "text": "To be strong (To be strong!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-21",
+      "startMs": 143595,
+      "endMs": 144679,
+      "text": "Can't lose (Can't lose!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-22",
+      "startMs": 145472,
+      "endMs": 146473,
+      "text": "can't lose (can't lose!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-23",
+      "startMs": 148266,
+      "endMs": 150185,
+      "text": "It's impossible!",
+      "role": "fan"
+    },
+    {
+      "id": "fan-24",
+      "startMs": 158610,
+      "endMs": 159569,
+      "text": "Without you (Without you!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-25",
+      "startMs": 160487,
+      "endMs": 161446,
+      "text": "without you (without you!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-26",
+      "startMs": 163198,
+      "endMs": 165659,
+      "text": "It's impossible!",
+      "role": "fan"
+    },
+    {
+      "id": "fan-27",
+      "startMs": 173166,
+      "endMs": 176002,
+      "text": "라이즈! 라이즈! 라이즈! 라이즈!",
+      "role": "fan"
+    },
+    {
+      "id": "fan-28",
+      "startMs": 176920,
+      "endMs": 179798,
+      "text": "라이즈! 라이즈! 라이즈! 라이즈!",
+      "role": "fan"
+    }
+  ]
+}

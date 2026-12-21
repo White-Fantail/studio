@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 82,
+  "version": 86,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -647,6 +647,26 @@
       "id": "stayc-teddy-bear",
       "revision": 1,
       "path": "songs/stayc/teddy-bear.json"
+    },
+    {
+      "id": "kiss-of-life-sticky",
+      "revision": 1,
+      "path": "songs/kiss-of-life/sticky.json"
+    },
+    {
+      "id": "kiss-of-life-midas-touch",
+      "revision": 1,
+      "path": "songs/kiss-of-life/midas-touch.json"
+    },
+    {
+      "id": "riize-boom-boom-bass",
+      "revision": 1,
+      "path": "songs/riize/boom-boom-bass.json"
+    },
+    {
+      "id": "riize-impossible",
+      "revision": 1,
+      "path": "songs/riize/impossible.json"
     }
   ]
 }
