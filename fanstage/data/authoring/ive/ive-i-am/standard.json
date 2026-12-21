@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "NphkjmrNcSI",
+    "sourceDurationMs": 217245,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 31698,
+        "endMs": 36620,
+        "text": "(다이브)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 39456,
+        "endMs": 44586,
+        "text": "(아이브)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 48340,
+        "endMs": 51843,
+        "text": "Dreams come true",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 51843,
+        "endMs": 55847,
+        "text": "데자뷰",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 55847,
+        "endMs": 60060,
+        "text": "낯선 뷰",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 64147,
+        "endMs": 67693,
+        "text": "갤럭시",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 67693,
+        "endMs": 71613,
+        "text": "판타지",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 71613,
+        "endMs": 75826,
+        "text": "big big 스테이지",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 75826,
+        "endMs": 79997,
+        "text": "(다이브)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 93802,
+        "endMs": 95679,
+        "text": "I'm on fire",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 95679,
+        "endMs": 99558,
+        "text": "(다이브)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 102394,
+        "endMs": 107482,
+        "text": "(아이브)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 111236,
+        "endMs": 114781,
+        "text": "Dreams come true",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 114781,
+        "endMs": 118744,
+        "text": "데자뷰",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 118744,
+        "endMs": 123081,
+        "text": "낯선 뷰",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 127085,
+        "endMs": 130631,
+        "text": "갤럭시",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 130631,
+        "endMs": 134551,
+        "text": "판타지",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 134551,
+        "endMs": 138764,
+        "text": "big big 스테이지",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 138764,
+        "endMs": 142934,
+        "text": "(다이브)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 149941,
+        "endMs": 152611,
+        "text": "날아올라",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 152611,
+        "endMs": 154738,
+        "text": "길이거든",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 163955,
+        "endMs": 167959,
+        "text": "데자뷰",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 167959,
+        "endMs": 172297,
+        "text": "낯선 뷰",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 176259,
+        "endMs": 179805,
+        "text": "갤럭시",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 179805,
+        "endMs": 183725,
+        "text": "판타지",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 183725,
+        "endMs": 187938,
+        "text": "big big 스테이지",
+        "role": "fan"
+      }
+    ]
+  }
+}
