@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "videos": {
+    "Y8JFxS1HlDo": {
+      "chart": {
+        "durationMs": 178956,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 6119,
+            "endMs": 7245,
+            "text": "뛰어들게!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 7245,
+            "endMs": 8538,
+            "text": "아이브!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 15378,
+            "endMs": 16838,
+            "text": "이런 놀이",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 23470,
+            "endMs": 24930,
+            "text": "알겠지",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 36233,
+            "endMs": 37484,
+            "text": "It's so bad",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 37484,
+            "endMs": 38527,
+            "text": "It's good",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 52499,
+            "endMs": 53792,
+            "text": "넌 내게로",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 53792,
+            "endMs": 55001,
+            "text": "난 네게로",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 63927,
+            "endMs": 64928,
+            "text": "어서 와서",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 64928,
+            "endMs": 65762,
+            "text": "love dive",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 72352,
+            "endMs": 74146,
+            "text": "love dive",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 87576,
+            "endMs": 91997,
+            "text": "내 맘 가장",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 103383,
+            "endMs": 104634,
+            "text": "It's so bad",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 104634,
+            "endMs": 105677,
+            "text": "It's good",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 119608,
+            "endMs": 120901,
+            "text": "넌 내게로",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 120901,
+            "endMs": 122110,
+            "text": "난 네게로",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 131119,
+            "endMs": 132120,
+            "text": "어서 와서",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 132120,
+            "endMs": 132996,
+            "text": "love dive",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 139461,
+            "endMs": 140462,
+            "text": "love dive",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 140462,
+            "endMs": 141504,
+            "text": "유진!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 141504,
+            "endMs": 142464,
+            "text": "가을!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 142464,
+            "endMs": 143506,
+            "text": "숨 참고",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 143506,
+            "endMs": 144466,
+            "text": "love dive!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 144466,
+            "endMs": 145508,
+            "text": "레이!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 145508,
+            "endMs": 146468,
+            "text": "원영!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 146468,
+            "endMs": 147510,
+            "text": "숨 참고",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 147510,
+            "endMs": 148470,
+            "text": "love dive!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 148470,
+            "endMs": 149596,
+            "text": "리즈!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 149596,
+            "endMs": 150680,
+            "text": "이서!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 150680,
+            "endMs": 151681,
+            "text": "숨 참고",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 151681,
+            "endMs": 152474,
+            "text": "love dive!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-32",
+            "startMs": 152474,
+            "endMs": 154684,
+            "text": "아이브랑!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-33",
+            "startMs": 154684,
+            "endMs": 155727,
+            "text": "숨 참고",
+            "role": "fan"
+          },
+          {
+            "id": "fan-34",
+            "startMs": 155727,
+            "endMs": 156853,
+            "text": "love dive!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-35",
+            "startMs": 156853,
+            "endMs": 160065,
+            "text": "(함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-36",
+            "startMs": 163610,
+            "endMs": 164611,
+            "text": "어서 와서",
+            "role": "fan"
+          },
+          {
+            "id": "fan-37",
+            "startMs": 164611,
+            "endMs": 165487,
+            "text": "love dive",
+            "role": "fan"
+          },
+          {
+            "id": "fan-38",
+            "startMs": 173245,
+            "endMs": 176081,
+            "text": "(함성)",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "347de85e9b68aaa9f1b87b6c6480c5f839f11b955b94eb1935e8de7b32ad8339",
+      "sync": {
+        "referenceMs": 13555,
+        "originMs": 6119,
+        "anchorCueID": "fan-01",
+        "points": []
+      }
+    }
+  },
+  "selectedVideo": "Y8JFxS1HlDo"
+}
