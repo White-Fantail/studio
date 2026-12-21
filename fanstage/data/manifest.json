@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 74,
+  "version": 75,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -607,6 +607,11 @@
       "id": "nmixx-see-that",
       "revision": 1,
       "path": "songs/nmixx/see-that.json"
+    },
+    {
+      "id": "itzy-imaginary-friend",
+      "revision": 1,
+      "path": "songs/itzy/imaginary-friend.json"
     }
   ]
 }
