@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "videos": {
+    "SxHmoifp0oQ": {
+      "chart": {
+        "durationMs": 203708,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 11093,
+            "endMs": 12861,
+            "text": "앞뒤로들 Make a fool",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 15030,
+            "endMs": 17232,
+            "text": "자기들만 Act so cool",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 19401,
+            "endMs": 21370,
+            "text": "진짜라고 믿거든 [왜!]",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 30379,
+            "endMs": 33715,
+            "text": "우린 다 이번 생은 처음이잖아",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 36251,
+            "endMs": 40989,
+            "text": "그런 기대감 내려놔 실망도 크니까 [뎀!]",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 41023,
+            "endMs": 44359,
+            "text": "Quiet please 비행기 모드로",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 44393,
+            "endMs": 48363,
+            "text": "편히 앉아 불필요한 말 속으로",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 48397,
+            "endMs": 53235,
+            "text": "내가 원할 때만 버튼 Ooh yeah",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 56571,
+            "endMs": 60575,
+            "text": "Teddy Bear ooh (수민! 시은! 채영!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 60609,
+            "endMs": 64613,
+            "text": "Teddy Bear ooh (세은! 자윤! 예은!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 64646,
+            "endMs": 69484,
+            "text": "Teddy Bear ooh yeah (스테이씨)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 73455,
+            "endMs": 75390,
+            "text": "No no no 멋이 없어 매일매일",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 75424,
+            "endMs": 77426,
+            "text": "톡톡 말로만 So good",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 77459,
+            "endMs": 79361,
+            "text": "뻔뻔해 넌 마치 Like J J",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 95010,
+            "endMs": 98246,
+            "text": "우린 다 이번 생은 처음이잖아",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 100816,
+            "endMs": 105487,
+            "text": "그런 기대감 내려놔 실망도 크니까 [뎀!]",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 105520,
+            "endMs": 108991,
+            "text": "Quiet please 비행기 모드로",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 109024,
+            "endMs": 112995,
+            "text": "편히 앉아 불필요한 말 속으로",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 113028,
+            "endMs": 117866,
+            "text": "내가 원할 때만 버튼 Ooh yeah",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 121203,
+            "endMs": 125207,
+            "text": "Teddy Bear ooh (수민! 시은! 채영!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 125240,
+            "endMs": 129244,
+            "text": "Teddy Bear ooh (세은! 자윤! 예은!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 129277,
+            "endMs": 134116,
+            "text": "Teddy Bear ooh yeah (스테이씨)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 155971,
+            "endMs": 159307,
+            "text": "Quiet please 비행기 모드로",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 159341,
+            "endMs": 163311,
+            "text": "편히 앉아 불필요한 말 속으로",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 163345,
+            "endMs": 168183,
+            "text": "내가 원할 때만 버튼 Ooh yeah",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 171520,
+            "endMs": 179561,
+            "text": "Teddy Bear ooh",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 179594,
+            "endMs": 184433,
+            "text": "Teddy Bear ooh yeah",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "c73574cd04e23fc5e7a6e90cc37a0bec0849e2f1dbde0fc0331cc9449e71d1f2",
+      "sync": {
+        "referenceMs": 19720,
+        "originMs": 11093,
+        "anchorCueID": "fan-01",
+        "points": []
+      }
+    }
+  },
+  "selectedVideo": "SxHmoifp0oQ"
+}

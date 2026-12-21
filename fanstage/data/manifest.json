@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 81,
+  "version": 82,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -642,6 +642,11 @@
       "id": "stayc-asap",
       "revision": 1,
       "path": "songs/stayc/asap.json"
+    },
+    {
+      "id": "stayc-teddy-bear",
+      "revision": 1,
+      "path": "songs/stayc/teddy-bear.json"
     }
   ]
 }
