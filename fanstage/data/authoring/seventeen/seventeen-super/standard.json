@@ -1,0 +1,543 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "LYvBamYAjYs",
+    "sourceDurationMs": 274622,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 53487,
+        "endMs": 56890,
+        "text": "승철 정한 지수 준휘 순영 원우 지훈 명호",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 57324,
+        "endMs": 60527,
+        "text": "민규 석민 승관 한솔 찬! 세븐틴 Right Here!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 60994,
+        "endMs": 63997,
+        "text": "땅을 보고 계속 올랐지 (무! 대!) 정상까지",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 64364,
+        "endMs": 67467,
+        "text": "많은 시련은 보란 듯이 (세븐틴!) I always Win",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 67935,
+        "endMs": 69503,
+        "text": "강한 맘이 중요하지",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 70504,
+        "endMs": 74875,
+        "text": "미래는 도망가지 않아 내가 놓기 전까지",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 75709,
+        "endMs": 77244,
+        "text": "DARUMDARIMDA 구름을 타고",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 77578,
+        "endMs": 78679,
+        "text": "여기저기로 (Ay!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 79379,
+        "endMs": 80614,
+        "text": "DARUMDARIMDA 우리들의",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 80981,
+        "endMs": 82182,
+        "text": "긍지를 높이러 (Ay!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 82816,
+        "endMs": 84251,
+        "text": "DARUMDARIMDA 또 다른 세계",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 84585,
+        "endMs": 85686,
+        "text": "나아가자 Go (Ay!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 86653,
+        "endMs": 88288,
+        "text": "이 Rhythm에 맞춰",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 88855,
+        "endMs": 91525,
+        "text": "Say Say Say Say 영웅본색 Like This",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 92159,
+        "endMs": 95495,
+        "text": "시간과 공간에 구애받지 않는 자세 (자, say!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 96096,
+        "endMs": 98432,
+        "text": "힘을 다하고 쓰러져도",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 99099,
+        "endMs": 100801,
+        "text": "포기를 모르고 날뛰는 중",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 101335,
+        "endMs": 102736,
+        "text": "마치 된 것 같아 손오공",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 102936,
+        "endMs": 107808,
+        "text": "(_세븐틴! _세븐틴! _세븐틴!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 108208,
+        "endMs": 109710,
+        "text": "마치 된 것 같아 손오공",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 110077,
+        "endMs": 113013,
+        "text": "우리는 쉬지 않아 매일, Make it Make it",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 113480,
+        "endMs": 115115,
+        "text": "끝까지 가보자 (go!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 115749,
+        "endMs": 116450,
+        "text": "마치 된 것 같아 손오공",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 116516,
+        "endMs": 117851,
+        "text": "I Luv my Team I Luv My Crew",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 118285,
+        "endMs": 119519,
+        "text": "여기까지 달리면서",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 119853,
+        "endMs": 121254,
+        "text": "I Luv my Team I Luv My Crew",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 121855,
+        "endMs": 123123,
+        "text": "계속 달릴 수 있어 더",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 123423,
+        "endMs": 124891,
+        "text": "I Luv my Team I Luv My Crew",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 125325,
+        "endMs": 126460,
+        "text": "여기까지 오르면서",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 126627,
+        "endMs": 128829,
+        "text": "I Luv my Team 그 덕분에 우린",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 129162,
+        "endMs": 131064,
+        "text": "마치 된 것 같아 손오공",
+        "role": "fan"
+      },
+      {
+        "id": "fan-32",
+        "startMs": 131431,
+        "endMs": 132899,
+        "text": "알리지 우리는 등장 중 (중!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-33",
+        "startMs": 133133,
+        "endMs": 134635,
+        "text": "여전히 세대를 뒤바꿈 (꿈!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-34",
+        "startMs": 135002,
+        "endMs": 136336,
+        "text": "멈추지 않아 뜀박 중 (중!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-35",
+        "startMs": 136770,
+        "endMs": 138405,
+        "text": "발이 꼬여도 뒷박 쿵",
+        "role": "fan"
+      },
+      {
+        "id": "fan-36",
+        "startMs": 139239,
+        "endMs": 140974,
+        "text": "WOO WOO Pull up my 근두운",
+        "role": "fan"
+      },
+      {
+        "id": "fan-37",
+        "startMs": 141441,
+        "endMs": 141742,
+        "text": "(WOO WOO!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-38",
+        "startMs": 142476,
+        "endMs": 144444,
+        "text": "WOO WOO 성실히 수행 중",
+        "role": "fan"
+      },
+      {
+        "id": "fan-39",
+        "startMs": 145746,
+        "endMs": 147180,
+        "text": "DARUMDARIMDA 늘어나라",
+        "role": "fan"
+      },
+      {
+        "id": "fan-40",
+        "startMs": 147614,
+        "endMs": 148815,
+        "text": "하늘로 여의봉 (Ay!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-41",
+        "startMs": 149349,
+        "endMs": 150717,
+        "text": "DARUMDARIMDA 우리들의",
+        "role": "fan"
+      },
+      {
+        "id": "fan-42",
+        "startMs": 151018,
+        "endMs": 152319,
+        "text": "매일은 Come & Go (Ay!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-43",
+        "startMs": 152919,
+        "endMs": 154254,
+        "text": "DARUMDARIMDA 모든 걸 위해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-44",
+        "startMs": 154688,
+        "endMs": 155856,
+        "text": "나아가자 Go (Ay!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-45",
+        "startMs": 156890,
+        "endMs": 158425,
+        "text": "이 노래에 맞춰",
+        "role": "fan"
+      },
+      {
+        "id": "fan-46",
+        "startMs": 158792,
+        "endMs": 161395,
+        "text": "Say Say Say Say 영웅본색 Like This",
+        "role": "fan"
+      },
+      {
+        "id": "fan-47",
+        "startMs": 161895,
+        "endMs": 165365,
+        "text": "시간과 공간에 구애받지 않는 자세 (자, say!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-48",
+        "startMs": 165966,
+        "endMs": 168301,
+        "text": "힘을 다하고 쓰러져도",
+        "role": "fan"
+      },
+      {
+        "id": "fan-49",
+        "startMs": 168935,
+        "endMs": 170671,
+        "text": "포기를 모르고 날뛰는 중",
+        "role": "fan"
+      },
+      {
+        "id": "fan-50",
+        "startMs": 171238,
+        "endMs": 172639,
+        "text": "마치 된 것 같아 손오공",
+        "role": "fan"
+      },
+      {
+        "id": "fan-51",
+        "startMs": 172873,
+        "endMs": 177678,
+        "text": "(_세븐틴! _세븐틴! _세븐틴!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-52",
+        "startMs": 178245,
+        "endMs": 179713,
+        "text": "마치 된 것 같아 손오공",
+        "role": "fan"
+      },
+      {
+        "id": "fan-53",
+        "startMs": 180047,
+        "endMs": 183083,
+        "text": "우리는 쉬지 않아 매일, Make it Make it",
+        "role": "fan"
+      },
+      {
+        "id": "fan-54",
+        "startMs": 183550,
+        "endMs": 185152,
+        "text": "끝까지 가보자 (go!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-55",
+        "startMs": 185786,
+        "endMs": 186453,
+        "text": "마치 된 것 같아 손오공",
+        "role": "fan"
+      },
+      {
+        "id": "fan-56",
+        "startMs": 186553,
+        "endMs": 187888,
+        "text": "I Luv my Team I Luv My Crew",
+        "role": "fan"
+      },
+      {
+        "id": "fan-57",
+        "startMs": 188355,
+        "endMs": 189589,
+        "text": "여기까지 달리면서",
+        "role": "fan"
+      },
+      {
+        "id": "fan-58",
+        "startMs": 189890,
+        "endMs": 191258,
+        "text": "I Luv my Team I Luv My Crew",
+        "role": "fan"
+      },
+      {
+        "id": "fan-59",
+        "startMs": 191892,
+        "endMs": 193160,
+        "text": "계속 달릴 수 있어 더",
+        "role": "fan"
+      },
+      {
+        "id": "fan-60",
+        "startMs": 193460,
+        "endMs": 194895,
+        "text": "I Luv my Team I Luv My Crew",
+        "role": "fan"
+      },
+      {
+        "id": "fan-61",
+        "startMs": 195395,
+        "endMs": 196530,
+        "text": "여기까지 오르면서",
+        "role": "fan"
+      },
+      {
+        "id": "fan-62",
+        "startMs": 196663,
+        "endMs": 198799,
+        "text": "I Luv my Team 그 덕분에 우린",
+        "role": "fan"
+      },
+      {
+        "id": "fan-63",
+        "startMs": 199166,
+        "endMs": 200834,
+        "text": "마치 된 것 같아 손오공",
+        "role": "fan"
+      },
+      {
+        "id": "fan-64",
+        "startMs": 200967,
+        "endMs": 203470,
+        "text": "진실은 때론 잔혹해 (What's That?)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-65",
+        "startMs": 204371,
+        "endMs": 207074,
+        "text": "거짓은 때론 달콤해 (What's That?)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-66",
+        "startMs": 207874,
+        "endMs": 210510,
+        "text": "다정함은 때론 거짓말로 (What's That?)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-67",
+        "startMs": 211645,
+        "endMs": 212979,
+        "text": "나쁜 것 싹 다 모아둬",
+        "role": "fan"
+      },
+      {
+        "id": "fan-68",
+        "startMs": 213246,
+        "endMs": 214581,
+        "text": "Ping 하고 불 나와",
+        "role": "fan"
+      },
+      {
+        "id": "fan-69",
+        "startMs": 214848,
+        "endMs": 218085,
+        "text": "Ener Energy 기 모아 아주 다 나와",
+        "role": "fan"
+      },
+      {
+        "id": "fan-70",
+        "startMs": 218418,
+        "endMs": 221321,
+        "text": "Ener Energy 한방에 아주 발사 파",
+        "role": "fan"
+      },
+      {
+        "id": "fan-71",
+        "startMs": 222289,
+        "endMs": 224858,
+        "text": "지금부터 다 하늘 위로 함성 발사",
+        "role": "fan"
+      },
+      {
+        "id": "fan-72",
+        "startMs": 225559,
+        "endMs": 228595,
+        "text": "이 노래는 이 만화의 엔딩송이다",
+        "role": "fan"
+      },
+      {
+        "id": "fan-73",
+        "startMs": 229029,
+        "endMs": 232799,
+        "text": "최승철 윤정한 홍지수 문준휘 권순영",
+        "role": "fan"
+      },
+      {
+        "id": "fan-74",
+        "startMs": 233166,
+        "endMs": 237237,
+        "text": "전원우 이지훈 서명호 김민규 이석민",
+        "role": "fan"
+      },
+      {
+        "id": "fan-75",
+        "startMs": 237671,
+        "endMs": 240807,
+        "text": "부승관 최한솔 이찬 세븐틴!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-76",
+        "startMs": 241174,
+        "endMs": 242142,
+        "text": "손! 오! 공!",
+        "role": "fan"
+      }
+    ]
+  }
+}
