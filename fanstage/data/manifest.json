@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 63,
+  "version": 69,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -552,6 +552,36 @@
       "id": "twice-set-me-free",
       "revision": 1,
       "path": "songs/twice/set-me-free.json"
+    },
+    {
+      "id": "ateez-bouncy",
+      "revision": 1,
+      "path": "songs/ateez/bouncy.json"
+    },
+    {
+      "id": "ateez-guerrilla",
+      "revision": 1,
+      "path": "songs/ateez/guerrilla.json"
+    },
+    {
+      "id": "i-dle-tomboy",
+      "revision": 1,
+      "path": "songs/i-dle/tomboy.json"
+    },
+    {
+      "id": "i-dle-queencard",
+      "revision": 1,
+      "path": "songs/i-dle/queencard.json"
+    },
+    {
+      "id": "babymonster-drip",
+      "revision": 1,
+      "path": "songs/babymonster/drip.json"
+    },
+    {
+      "id": "babymonster-hot-sauce",
+      "revision": 1,
+      "path": "songs/babymonster/hot-sauce.json"
     }
   ]
 }

@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "wBHKLsujSNA",
+    "sourceDurationMs": 214111,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 29530,
+        "endMs": 31740,
+        "text": "Fire go higher",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 31782,
+        "endMs": 33784,
+        "text": "Wherever we are",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 33825,
+        "endMs": 37371,
+        "text": "BABYMONSTER girls got that woo woo ah",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 37412,
+        "endMs": 40749,
+        "text": "Hot (Hot) sauce (sauce)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 44294,
+        "endMs": 46255,
+        "text": "I'm like hot (hot) sauce (sauce)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 46421,
+        "endMs": 47965,
+        "text": "Hot (Hot) sauce (sauce)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 55430,
+        "endMs": 57057,
+        "text": "B.A.B.Y.M.O.N",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 71613,
+        "endMs": 73490,
+        "text": "BABYMONSTER bring the party",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 80747,
+        "endMs": 84084,
+        "text": "Hot (Hot) sauce (sauce)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 87546,
+        "endMs": 89715,
+        "text": "I'm like hot (hot) sauce (sauce)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 89756,
+        "endMs": 91216,
+        "text": "Hot (Hot) sauce (sauce)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 98807,
+        "endMs": 99641,
+        "text": "Think you need a lemonade",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 99683,
+        "endMs": 100517,
+        "text": "Think you need a remedy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 102394,
+        "endMs": 104187,
+        "text": "Bet you never ever felt a fire like this",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 104229,
+        "endMs": 105939,
+        "text": "Carolina reaper kinda vibe like this",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 124041,
+        "endMs": 127419,
+        "text": "Hot (Hot) sauce (sauce)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 130756,
+        "endMs": 133050,
+        "text": "I'm like hot (hot) sauce (sauce)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 133091,
+        "endMs": 134801,
+        "text": "Hot (Hot) sauce (sauce)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 140307,
+        "endMs": 141933,
+        "text": "Fire go higher",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 141975,
+        "endMs": 143810,
+        "text": "Wherever we are",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 143852,
+        "endMs": 147439,
+        "text": "BABYMONSTER girls got that woo woo ah",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 147481,
+        "endMs": 149107,
+        "text": "Fire go higher",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 149149,
+        "endMs": 150984,
+        "text": "Wherever we are",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 151026,
+        "endMs": 154738,
+        "text": "BABYMONSTER girls got that woo woo ah",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 154780,
+        "endMs": 155113,
+        "text": "Hot (Hot) sauce (sauce)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 158367,
+        "endMs": 158742,
+        "text": "Hot (Hot) sauce (sauce)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 161912,
+        "endMs": 162329,
+        "text": "Hot (Hot) sauce (sauce)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 165540,
+        "endMs": 165916,
+        "text": "Hot (Hot) sauce (sauce)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 169336,
+        "endMs": 171213,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 171254,
+        "endMs": 172631,
+        "text": "(함성)",
+        "role": "fan"
+      }
+    ]
+  }
+}
