@@ -1,0 +1,328 @@
+{
+  "id": "aespa-next-level",
+  "revision": 1,
+  "artistID": "aespa",
+  "title": "Next Level",
+  "durationMs": 235705,
+  "youtubeID": "4TWR90KJl84",
+  "kind": "chant",
+  "guideYoutubeID": "B9Is5RIpeuI",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 10658,
+      "endMs": 11742,
+      "text": "카리나",
+      "role": "fan"
+    },
+    {
+      "id": "fan-02",
+      "startMs": 11742,
+      "endMs": 12827,
+      "text": "지젤",
+      "role": "fan"
+    },
+    {
+      "id": "fan-03",
+      "startMs": 12827,
+      "endMs": 13828,
+      "text": "윈터",
+      "role": "fan"
+    },
+    {
+      "id": "fan-04",
+      "startMs": 13828,
+      "endMs": 14996,
+      "text": "닝닝",
+      "role": "fan"
+    },
+    {
+      "id": "fan-05",
+      "startMs": 14996,
+      "endMs": 16080,
+      "text": "넥스트",
+      "role": "fan"
+    },
+    {
+      "id": "fan-06",
+      "startMs": 16080,
+      "endMs": 16539,
+      "text": "레벨",
+      "role": "fan"
+    },
+    {
+      "id": "fan-07",
+      "startMs": 32472,
+      "endMs": 33055,
+      "text": "제껴라",
+      "role": "fan"
+    },
+    {
+      "id": "fan-08",
+      "startMs": 33055,
+      "endMs": 33556,
+      "text": "제껴라",
+      "role": "fan"
+    },
+    {
+      "id": "fan-09",
+      "startMs": 33556,
+      "endMs": 34974,
+      "text": "제껴라",
+      "role": "fan"
+    },
+    {
+      "id": "fan-10",
+      "startMs": 37143,
+      "endMs": 38019,
+      "text": "(에스파)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-11",
+      "startMs": 39353,
+      "endMs": 40229,
+      "text": "Black out",
+      "role": "fan"
+    },
+    {
+      "id": "fan-12",
+      "startMs": 45902,
+      "endMs": 46777,
+      "text": "(에스파)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-13",
+      "startMs": 48196,
+      "endMs": 48946,
+      "text": "놓쳐",
+      "role": "fan"
+    },
+    {
+      "id": "fan-14",
+      "startMs": 56913,
+      "endMs": 58915,
+      "text": "Next Level",
+      "role": "fan"
+    },
+    {
+      "id": "fan-15",
+      "startMs": 61792,
+      "endMs": 65880,
+      "text": "Next Level",
+      "role": "fan"
+    },
+    {
+      "id": "fan-16",
+      "startMs": 67673,
+      "endMs": 68257,
+      "text": "제껴라",
+      "role": "fan"
+    },
+    {
+      "id": "fan-17",
+      "startMs": 68257,
+      "endMs": 68758,
+      "text": "제껴라",
+      "role": "fan"
+    },
+    {
+      "id": "fan-18",
+      "startMs": 68758,
+      "endMs": 70134,
+      "text": "제껴라",
+      "role": "fan"
+    },
+    {
+      "id": "fan-19",
+      "startMs": 78935,
+      "endMs": 80937,
+      "text": "NU EVO.",
+      "role": "fan"
+    },
+    {
+      "id": "fan-20",
+      "startMs": 87735,
+      "endMs": 88903,
+      "text": "naevis",
+      "role": "fan"
+    },
+    {
+      "id": "fan-21",
+      "startMs": 88903,
+      "endMs": 89737,
+      "text": "naevis",
+      "role": "fan"
+    },
+    {
+      "id": "fan-22",
+      "startMs": 103084,
+      "endMs": 103793,
+      "text": "Work it",
+      "role": "fan"
+    },
+    {
+      "id": "fan-23",
+      "startMs": 103793,
+      "endMs": 104293,
+      "text": "work it",
+      "role": "fan"
+    },
+    {
+      "id": "fan-24",
+      "startMs": 104293,
+      "endMs": 104877,
+      "text": "work it",
+      "role": "fan"
+    },
+    {
+      "id": "fan-25",
+      "startMs": 104877,
+      "endMs": 105461,
+      "text": "out",
+      "role": "fan"
+    },
+    {
+      "id": "fan-26",
+      "startMs": 127275,
+      "endMs": 130653,
+      "text": "(ae!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-27",
+      "startMs": 130653,
+      "endMs": 133281,
+      "text": "(ae!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-28",
+      "startMs": 133281,
+      "endMs": 135491,
+      "text": "(ae!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-29",
+      "startMs": 160308,
+      "endMs": 161976,
+      "text": "ae, ae들을 불러봐",
+      "role": "fan"
+    },
+    {
+      "id": "fan-30",
+      "startMs": 163269,
+      "endMs": 164854,
+      "text": "\"P.O.S\"를 열어봐",
+      "role": "fan"
+    },
+    {
+      "id": "fan-31",
+      "startMs": 168816,
+      "endMs": 170318,
+      "text": "Black Mamba",
+      "role": "fan"
+    },
+    {
+      "id": "fan-32",
+      "startMs": 174113,
+      "endMs": 174989,
+      "text": "(에스파)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-33",
+      "startMs": 176324,
+      "endMs": 177199,
+      "text": "열어",
+      "role": "fan"
+    },
+    {
+      "id": "fan-34",
+      "startMs": 182955,
+      "endMs": 183831,
+      "text": "(에스파)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-35",
+      "startMs": 185207,
+      "endMs": 186042,
+      "text": "겠어",
+      "role": "fan"
+    },
+    {
+      "id": "fan-36",
+      "startMs": 193883,
+      "endMs": 195885,
+      "text": "Next Level",
+      "role": "fan"
+    },
+    {
+      "id": "fan-37",
+      "startMs": 198763,
+      "endMs": 202808,
+      "text": "Next Level",
+      "role": "fan"
+    },
+    {
+      "id": "fan-38",
+      "startMs": 204727,
+      "endMs": 205311,
+      "text": "제껴라",
+      "role": "fan"
+    },
+    {
+      "id": "fan-39",
+      "startMs": 205311,
+      "endMs": 205811,
+      "text": "제껴라",
+      "role": "fan"
+    },
+    {
+      "id": "fan-40",
+      "startMs": 205811,
+      "endMs": 206437,
+      "text": "제껴라",
+      "role": "fan"
+    },
+    {
+      "id": "fan-41",
+      "startMs": 211567,
+      "endMs": 213486,
+      "text": "Next Level",
+      "role": "fan"
+    },
+    {
+      "id": "fan-42",
+      "startMs": 216447,
+      "endMs": 220409,
+      "text": "Next Level",
+      "role": "fan"
+    },
+    {
+      "id": "fan-43",
+      "startMs": 222328,
+      "endMs": 222870,
+      "text": "제껴라",
+      "role": "fan"
+    },
+    {
+      "id": "fan-44",
+      "startMs": 222870,
+      "endMs": 223412,
+      "text": "제껴라",
+      "role": "fan"
+    },
+    {
+      "id": "fan-45",
+      "startMs": 223412,
+      "endMs": 224830,
+      "text": "제껴라",
+      "role": "fan"
+    }
+  ]
+}

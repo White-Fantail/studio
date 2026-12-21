@@ -2,6 +2,41 @@
   "schemaVersion": 1,
   "notes": [
     {
+      "id": "catalog-57",
+      "title": "New song: aespa – Next Level",
+      "body": "Learn and Challenge are available.",
+      "publishedAt": "2026-12-21T04:57:13Z",
+      "catalogVersion": 57
+    },
+    {
+      "id": "catalog-56",
+      "title": "New song: aespa – Supernova",
+      "body": "Learn and Challenge are available.",
+      "publishedAt": "2026-12-21T04:57:13Z",
+      "catalogVersion": 56
+    },
+    {
+      "id": "catalog-55",
+      "title": "New song: IVE – 해야 (HEYA)",
+      "body": "Learn and Challenge are available.",
+      "publishedAt": "2026-12-21T04:57:13Z",
+      "catalogVersion": 55
+    },
+    {
+      "id": "catalog-54",
+      "title": "New song: IVE – I AM",
+      "body": "Learn and Challenge are available.",
+      "publishedAt": "2026-12-21T04:57:13Z",
+      "catalogVersion": 54
+    },
+    {
+      "id": "catalog-53",
+      "title": "New song: IVE – LOVE DIVE",
+      "body": "Learn and Challenge are available.",
+      "publishedAt": "2026-12-21T04:57:13Z",
+      "catalogVersion": 53
+    },
+    {
       "id": "catalog-52",
       "title": "New fan chant: Stray Kids – Chk Chk Boom",
       "body": "The interactive fan chant is now ready in Learn and Challenge.",

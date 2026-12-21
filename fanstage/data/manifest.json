@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 52,
+  "version": 57,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -497,6 +497,31 @@
       "id": "stray-kids-hellevator",
       "revision": 1,
       "path": "songs/stray-kids/hellevator.json"
+    },
+    {
+      "id": "ive-love-dive",
+      "revision": 1,
+      "path": "songs/ive/love-dive.json"
+    },
+    {
+      "id": "ive-i-am",
+      "revision": 1,
+      "path": "songs/ive/i-am.json"
+    },
+    {
+      "id": "ive-heya",
+      "revision": 1,
+      "path": "songs/ive/heya.json"
+    },
+    {
+      "id": "aespa-supernova",
+      "revision": 1,
+      "path": "songs/aespa/supernova.json"
+    },
+    {
+      "id": "aespa-next-level",
+      "revision": 1,
+      "path": "songs/aespa/next-level.json"
     }
   ]
 }
