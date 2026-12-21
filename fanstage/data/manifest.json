@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 70,
+  "version": 71,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -587,6 +587,11 @@
       "id": "boynextdoor-earth-wind-and-fire",
       "revision": 1,
       "path": "songs/boynextdoor/earth-wind-and-fire.json"
+    },
+    {
+      "id": "boynextdoor-i-feel-good",
+      "revision": 1,
+      "path": "songs/boynextdoor/i-feel-good.json"
     }
   ]
 }
