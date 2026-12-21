@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 56,
+  "version": 57,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -517,6 +517,11 @@
       "id": "aespa-supernova",
       "revision": 1,
       "path": "songs/aespa/supernova.json"
+    },
+    {
+      "id": "aespa-next-level",
+      "revision": 1,
+      "path": "songs/aespa/next-level.json"
     }
   ]
 }
