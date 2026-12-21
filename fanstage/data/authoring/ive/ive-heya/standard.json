@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "4P2wbE0QKtI",
+    "sourceDurationMs": 209142,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 11762,
+        "endMs": 14431,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 18602,
+        "endMs": 19269,
+        "text": "야!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 19269,
+        "endMs": 19853,
+        "text": "이!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 19853,
+        "endMs": 21146,
+        "text": "브!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 28654,
+        "endMs": 29530,
+        "text": "“얼음 땡”",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 30364,
+        "endMs": 31907,
+        "text": "(Da da da dun dun)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 33951,
+        "endMs": 36537,
+        "text": "(아하)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 36537,
+        "endMs": 37162,
+        "text": "(아하)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 39122,
+        "endMs": 42125,
+        "text": "(아하)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 42376,
+        "endMs": 44836,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 57391,
+        "endMs": 60978,
+        "text": "울려 봐 노려 봐",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 61937,
+        "endMs": 63021,
+        "text": "탐이 탐이 나",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 69778,
+        "endMs": 70821,
+        "text": "(탐이 탐이 나)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 74950,
+        "endMs": 75993,
+        "text": "탐이 탐이 나",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 85085,
+        "endMs": 86044,
+        "text": "휘리휘리 Catch ya",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 87379,
+        "endMs": 90007,
+        "text": "(더 높이)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 90007,
+        "endMs": 91300,
+        "text": "(Keep it up)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 94803,
+        "endMs": 96847,
+        "text": "Nope! (Da da da dun dun)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 101435,
+        "endMs": 102102,
+        "text": "감히",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 107190,
+        "endMs": 107733,
+        "text": "(네!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 110110,
+        "endMs": 111695,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 122581,
+        "endMs": 126168,
+        "text": "울려 봐 노려 봐",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 127169,
+        "endMs": 128170,
+        "text": "탐이 탐이 나",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 132382,
+        "endMs": 133383,
+        "text": "(탐이 탐이 나)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 137554,
+        "endMs": 138639,
+        "text": "탐이 탐이 나",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 147731,
+        "endMs": 149107,
+        "text": "휘리휘리 Catch ya",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 162704,
+        "endMs": 164039,
+        "text": "어둠이",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 164039,
+        "endMs": 164665,
+        "text": "구름이",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 164665,
+        "endMs": 167417,
+        "text": "또 긴 밤 아래",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 170587,
+        "endMs": 172756,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 174132,
+        "endMs": 175217,
+        "text": "탐이 탐이 나",
+        "role": "fan"
+      },
+      {
+        "id": "fan-32",
+        "startMs": 179346,
+        "endMs": 180389,
+        "text": "탐이 탐이 나",
+        "role": "fan"
+      },
+      {
+        "id": "fan-33",
+        "startMs": 184518,
+        "endMs": 185644,
+        "text": "탐이 탐이 나",
+        "role": "fan"
+      },
+      {
+        "id": "fan-34",
+        "startMs": 194528,
+        "endMs": 198115,
+        "text": "Da da da dun dun dun",
+        "role": "fan"
+      },
+      {
+        "id": "fan-35",
+        "startMs": 196029,
+        "endMs": 197489,
+        "text": "(함성)",
+        "role": "fan"
+      }
+    ]
+  }
+}

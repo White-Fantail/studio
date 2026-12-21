@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 54,
+  "version": 55,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -507,6 +507,11 @@
       "id": "ive-i-am",
       "revision": 1,
       "path": "songs/ive/i-am.json"
+    },
+    {
+      "id": "ive-heya",
+      "revision": 1,
+      "path": "songs/ive/heya.json"
     }
   ]
 }
