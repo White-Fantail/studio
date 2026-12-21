@@ -1,0 +1,419 @@
+{
+  "id": "zerobaseone-good-so-bad",
+  "revision": 1,
+  "artistID": "zerobaseone",
+  "title": "GOOD SO BAD",
+  "durationMs": 218105,
+  "youtubeID": "V5ACuj_jOnc",
+  "kind": "chant",
+  "guideYoutubeID": "e0lfgNFp58U",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 9831,
+      "endMs": 11333,
+      "text": "Making me feel good, wanting it mo",
+      "role": "fan"
+    },
+    {
+      "id": "fan-02",
+      "startMs": 11633,
+      "endMs": 14035,
+      "text": "You're so bad (제-로,베이스원!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-03",
+      "startMs": 14369,
+      "endMs": 15670,
+      "text": "어떻게 날 변하게 해",
+      "role": "fan"
+    },
+    {
+      "id": "fan-04",
+      "startMs": 16004,
+      "endMs": 17872,
+      "text": "It's so good (Good! so! bad!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-05",
+      "startMs": 18673,
+      "endMs": 22010,
+      "text": "온 우주가 말해 \"그녀를 놓치지 마\"",
+      "role": "fan"
+    },
+    {
+      "id": "fan-06",
+      "startMs": 22877,
+      "endMs": 27449,
+      "text": "All of you 눈이 부셔 Good so bad",
+      "role": "fan"
+    },
+    {
+      "id": "fan-07",
+      "startMs": 27649,
+      "endMs": 31686,
+      "text": "제-로,베이스원! 놓.지.않.아!",
+      "role": "fan"
+    },
+    {
+      "id": "fan-08",
+      "startMs": 32988,
+      "endMs": 36291,
+      "text": "특별하지 순식간에 변해가는 세상에",
+      "role": "fan"
+    },
+    {
+      "id": "fan-09",
+      "startMs": 37692,
+      "endMs": 40695,
+      "text": "넌 영원히 빛나는 걸 yeah",
+      "role": "fan"
+    },
+    {
+      "id": "fan-10",
+      "startMs": 41329,
+      "endMs": 43331,
+      "text": "You in my head 가득하게",
+      "role": "fan"
+    },
+    {
+      "id": "fan-11",
+      "startMs": 44099,
+      "endMs": 46968,
+      "text": "생각 멈추지 못해 난 너만이 전부니",
+      "role": "fan"
+    },
+    {
+      "id": "fan-12",
+      "startMs": 47435,
+      "endMs": 49571,
+      "text": "I can't get enough yeah",
+      "role": "fan"
+    },
+    {
+      "id": "fan-13",
+      "startMs": 50405,
+      "endMs": 51606,
+      "text": "가끔 네 마음이 안 보여",
+      "role": "fan"
+    },
+    {
+      "id": "fan-14",
+      "startMs": 52507,
+      "endMs": 53675,
+      "text": "너무 차가워지지 마",
+      "role": "fan"
+    },
+    {
+      "id": "fan-15",
+      "startMs": 54709,
+      "endMs": 55644,
+      "text": "Wanna know wanna know",
+      "role": "fan"
+    },
+    {
+      "id": "fan-16",
+      "startMs": 55910,
+      "endMs": 57212,
+      "text": "내가 해줄 수 있는 것, 다",
+      "role": "fan"
+    },
+    {
+      "id": "fan-17",
+      "startMs": 57812,
+      "endMs": 59214,
+      "text": "Making me feel good, wanting it mo",
+      "role": "fan"
+    },
+    {
+      "id": "fan-18",
+      "startMs": 59614,
+      "endMs": 61583,
+      "text": "You're so bad (You're! so! bad!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-19",
+      "startMs": 62117,
+      "endMs": 64419,
+      "text": "어떻게 날 변하게 해 It's so good",
+      "role": "fan"
+    },
+    {
+      "id": "fan-20",
+      "startMs": 64753,
+      "endMs": 66087,
+      "text": "(It's! so! good!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-21",
+      "startMs": 66454,
+      "endMs": 70025,
+      "text": "온 우주가 말해 \"그녀를 놓치지 마\"",
+      "role": "fan"
+    },
+    {
+      "id": "fan-22",
+      "startMs": 70592,
+      "endMs": 75463,
+      "text": "All of you 눈이 부셔 Good so bad",
+      "role": "fan"
+    },
+    {
+      "id": "fan-23",
+      "startMs": 76064,
+      "endMs": 78967,
+      "text": "This love, got some 위험한 매력에",
+      "role": "fan"
+    },
+    {
+      "id": "fan-24",
+      "startMs": 80302,
+      "endMs": 83071,
+      "text": "빠져 Got numb 돌이킬 수 없는데",
+      "role": "fan"
+    },
+    {
+      "id": "fan-25",
+      "startMs": 83672,
+      "endMs": 85607,
+      "text": "갇혀 있고 싶은 거야 네게 (네게!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-26",
+      "startMs": 85940,
+      "endMs": 87676,
+      "text": "너만 좋으면 I'll be ok (OK!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-27",
+      "startMs": 88176,
+      "endMs": 90645,
+      "text": "Tap tap 심장에 손대 만져보면 알 텐데",
+      "role": "fan"
+    },
+    {
+      "id": "fan-28",
+      "startMs": 91112,
+      "endMs": 92981,
+      "text": "이렇게 뛰 뛰 뛰는데",
+      "role": "fan"
+    },
+    {
+      "id": "fan-29",
+      "startMs": 93315,
+      "endMs": 95283,
+      "text": "이런 저녁이라면",
+      "role": "fan"
+    },
+    {
+      "id": "fan-30",
+      "startMs": 96151,
+      "endMs": 101222,
+      "text": "별 안아 노을 위를 날아서 보여 주고파",
+      "role": "fan"
+    },
+    {
+      "id": "fan-31",
+      "startMs": 101656,
+      "endMs": 103124,
+      "text": "고민하지 마 Good or bad",
+      "role": "fan"
+    },
+    {
+      "id": "fan-32",
+      "startMs": 103625,
+      "endMs": 105560,
+      "text": "그냥 나만 믿으면 다 돼 (OK!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-33",
+      "startMs": 105894,
+      "endMs": 107996,
+      "text": "다신 놓치지 말아야 해 (That's right!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-34",
+      "startMs": 108229,
+      "endMs": 110332,
+      "text": "너의 어떤 순간에도 함께 일래",
+      "role": "fan"
+    },
+    {
+      "id": "fan-35",
+      "startMs": 111299,
+      "endMs": 113034,
+      "text": "왜 넌 다른 곳을 보는데 (너만 봐!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-36",
+      "startMs": 113535,
+      "endMs": 115170,
+      "text": "내 맘 아프게 하지 마 (안 할래!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-37",
+      "startMs": 115770,
+      "endMs": 116671,
+      "text": "Wanna know wanna know",
+      "role": "fan"
+    },
+    {
+      "id": "fan-38",
+      "startMs": 116938,
+      "endMs": 118239,
+      "text": "널 붙잡을 수 있는 것, 다",
+      "role": "fan"
+    },
+    {
+      "id": "fan-39",
+      "startMs": 118840,
+      "endMs": 120275,
+      "text": "Making me feel good, wanting it mo",
+      "role": "fan"
+    },
+    {
+      "id": "fan-40",
+      "startMs": 120675,
+      "endMs": 122777,
+      "text": "You're so bad (You're! so! bad!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-41",
+      "startMs": 123311,
+      "endMs": 125647,
+      "text": "어떻게 날 변하게 해 It's so good",
+      "role": "fan"
+    },
+    {
+      "id": "fan-42",
+      "startMs": 125880,
+      "endMs": 127148,
+      "text": "(It's! so! good!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-43",
+      "startMs": 127682,
+      "endMs": 131052,
+      "text": "온 우주가 말해 \"그녀를 놓치지 마\"",
+      "role": "fan"
+    },
+    {
+      "id": "fan-44",
+      "startMs": 131653,
+      "endMs": 136558,
+      "text": "All of you 눈이 부셔 Good so bad",
+      "role": "fan"
+    },
+    {
+      "id": "fan-45",
+      "startMs": 137625,
+      "endMs": 140628,
+      "text": "이 모든 얘기 혼자만의 꿈인지",
+      "role": "fan"
+    },
+    {
+      "id": "fan-46",
+      "startMs": 141496,
+      "endMs": 145600,
+      "text": "아니라고 해줘",
+      "role": "fan"
+    },
+    {
+      "id": "fan-47",
+      "startMs": 146000,
+      "endMs": 148403,
+      "text": "그저 너와 함께 있고 싶은 걸",
+      "role": "fan"
+    },
+    {
+      "id": "fan-48",
+      "startMs": 149304,
+      "endMs": 150572,
+      "text": "그게 다인 걸",
+      "role": "fan"
+    },
+    {
+      "id": "fan-49",
+      "startMs": 150872,
+      "endMs": 152741,
+      "text": "왜 눈물 나는 걸까?",
+      "role": "fan"
+    },
+    {
+      "id": "fan-50",
+      "startMs": 153208,
+      "endMs": 157045,
+      "text": "사랑하는데 한빈 지웅 하오 매튜 태래!",
+      "role": "fan"
+    },
+    {
+      "id": "fan-51",
+      "startMs": 157512,
+      "endMs": 162283,
+      "text": "사랑하는데 리키 규빈 건욱 유진 제-로,베이스원!",
+      "role": "fan"
+    },
+    {
+      "id": "fan-52",
+      "startMs": 168192,
+      "endMs": 169294,
+      "text": "Making me feel good, wanting it mo",
+      "role": "fan"
+    },
+    {
+      "id": "fan-53",
+      "startMs": 169527,
+      "endMs": 171729,
+      "text": "You're so bad (You're! so! bad!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-58",
+      "startMs": 171896,
+      "endMs": 175700,
+      "text": "눈이 부셔 제! 베! 원! (함성!!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-54",
+      "startMs": 172130,
+      "endMs": 174499,
+      "text": "어떻게 날 변하게 해 It's so good",
+      "role": "fan"
+    },
+    {
+      "id": "fan-55",
+      "startMs": 174699,
+      "endMs": 176000,
+      "text": "(It's! so! good!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-56",
+      "startMs": 176434,
+      "endMs": 179971,
+      "text": "온 우주가 말해 \"그녀를 놓치지 마\"",
+      "role": "fan"
+    },
+    {
+      "id": "fan-57",
+      "startMs": 180505,
+      "endMs": 185343,
+      "text": "All of you 눈이 부셔 Good so bad",
+      "role": "fan"
+    }
+  ]
+}
