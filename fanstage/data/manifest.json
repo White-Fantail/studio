@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 60,
+  "version": 63,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -537,6 +537,21 @@
       "id": "seventeen-god-of-music",
       "revision": 1,
       "path": "songs/seventeen/god-of-music.json"
+    },
+    {
+      "id": "twice-one-spark",
+      "revision": 1,
+      "path": "songs/twice/one-spark.json"
+    },
+    {
+      "id": "twice-strategy",
+      "revision": 1,
+      "path": "songs/twice/strategy.json"
+    },
+    {
+      "id": "twice-set-me-free",
+      "revision": 1,
+      "path": "songs/twice/set-me-free.json"
     }
   ]
 }

@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "videos": {
+    "jCzez_q8si0": {
+      "chart": {
+        "durationMs": 193213,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 6498,
+            "endMs": 6999,
+            "text": "One spark baby",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 18844,
+            "endMs": 21113,
+            "text": "영원한 걸 염원해 그래 영원히",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 29688,
+            "endMs": 31657,
+            "text": "(함성)\n너의 숨결에 온기를 데워",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 41233,
+            "endMs": 41900,
+            "text": "Bring me the,\nbring me the spark in my veins",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 44470,
+            "endMs": 45204,
+            "text": "Gimme the freedom\nthe freedom to chase",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 52845,
+            "endMs": 57116,
+            "text": "(burning) (burning) (burning)\nCuz my heart is burning burning burning",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 58550,
+            "endMs": 62921,
+            "text": "(hurting) (hurting) (hurting)\nSo good that it's hurting hurting hurting",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 67893,
+            "endMs": 70396,
+            "text": "(트와이스)\nIt's our golden days",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 70796,
+            "endMs": 74299,
+            "text": "(burning) (burning) (burning)\nYeah my heart is burning burning burning",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 82941,
+            "endMs": 85678,
+            "text": "더 세게 끌어안고 더 크게 불러줄게",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 88480,
+            "endMs": 89615,
+            "text": "(함성)\n너의 숨결에 온기를 데워",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 99525,
+            "endMs": 100192,
+            "text": "Bring me the,\nbring me the spark in my veins",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 102761,
+            "endMs": 103128,
+            "text": "Gimme the freedom\nthe freedom to chase",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 110436,
+            "endMs": 110636,
+            "text": "Baby",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 111470,
+            "endMs": 115541,
+            "text": "(burning) (burning) (burning)\nCuz my heart is burning burning burning",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 116775,
+            "endMs": 121146,
+            "text": "(hurting) (hurting) (hurting)\nSo good that it's hurting hurting hurting",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 126118,
+            "endMs": 128587,
+            "text": "(트와이스)\nIt's our golden days",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 128987,
+            "endMs": 133192,
+            "text": "(burning) (burning) (burning)\nYeah my heart is burning burning burning",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 134660,
+            "endMs": 138430,
+            "text": "(함성)\nLighting it up 빛이 나는 시간을 건너",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 144670,
+            "endMs": 146472,
+            "text": "(lives)\nThis is the time of our lives",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 146839,
+            "endMs": 147773,
+            "text": "(minds)\nCarved into our minds",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 156682,
+            "endMs": 160953,
+            "text": "(burning) (burning) (burning)\nCuz my heart is burning burning burning",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 162287,
+            "endMs": 166658,
+            "text": "(hurting) (hurting) (hurting)\nSo good that it's hurting hurting hurting",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 171630,
+            "endMs": 173999,
+            "text": "(트와이스)\nIt's our golden days",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 174333,
+            "endMs": 178570,
+            "text": "(burning) (burning) (burning)\nYeah my heart is burning burning so burning",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 179938,
+            "endMs": 182274,
+            "text": "(burning) (burning)\nCuz my heart is burning burning burning",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 184143,
+            "endMs": 187479,
+            "text": "(함성)",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "6b5e260a62ba04fb2f6aa2228222de3e6496ced4cac1e345171305d344c326fc",
+      "sync": {
+        "referenceMs": 14414,
+        "originMs": 6498,
+        "anchorCueID": "fan-01",
+        "points": []
+      }
+    }
+  },
+  "selectedVideo": "jCzez_q8si0"
+}

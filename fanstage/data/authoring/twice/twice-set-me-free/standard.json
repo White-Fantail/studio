@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "Elp13qgVgHI",
+    "sourceDurationMs": 212254,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 18018,
+        "endMs": 22289,
+        "text": "(트 와 이 스 셋 미 프 리)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 22289,
+        "endMs": 30731,
+        "text": "모든 걸 잃어버린대도 상관 없어\n지금 이 감정이 순간이라 해도",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 30731,
+        "endMs": 39506,
+        "text": "이제는 더 이상 내 맘 숨기긴 싫어\n네 눈빛이 날 자유롭게 만들잖아",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 39506,
+        "endMs": 41308,
+        "text": "No No No No No",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 48448,
+        "endMs": 52386,
+        "text": "(함성)\n내 모든 걸 걸어 Risk it all\n이 사랑 말고는 Fade out",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 52386,
+        "endMs": 57257,
+        "text": "Gonna\nset me set me set me free",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 60827,
+        "endMs": 64331,
+        "text": "Come and\nset me set me set me free",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 64331,
+        "endMs": 69036,
+        "text": "내가 원하던 Best of Me (나정모)\n이제 나는 ready to be (사지미)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 69036,
+        "endMs": 73307,
+        "text": "Yeah gonna\nset me set me set me free (다채쯔)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 73307,
+        "endMs": 77644,
+        "text": "지금 All eyes on me\n나를 안아줘 다 보란듯이 (트와이스)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 77644,
+        "endMs": 81381,
+        "text": "Yeah come and\nset me set me set me free",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 81381,
+        "endMs": 89957,
+        "text": "어리석은 충동이라 해도 상관 없어\n날 가두는 시선 따윈 이미 Outta sight",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 89957,
+        "endMs": 99032,
+        "text": "지금 우린 내가 꿈꿔왔던 그대로\n눈앞에 그려진 완벽한 Fantasy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 99032,
+        "endMs": 100834,
+        "text": "No No No No No",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 107975,
+        "endMs": 111845,
+        "text": "(함성)\n내 모든 걸 걸어 Risk it all\n이 사랑 말고는 Fade out",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 111845,
+        "endMs": 116717,
+        "text": "Gonna\nset me set me set me free",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 120454,
+        "endMs": 123890,
+        "text": "Come and\nset me set me set me free",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 123890,
+        "endMs": 128495,
+        "text": "내가 원하던 Best of Me (나정모)\n이제 난 ready to be (사지미)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 128495,
+        "endMs": 132899,
+        "text": "Yeah gonna\nset me set me set me free (다채쯔)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 132899,
+        "endMs": 137237,
+        "text": "지금 All eyes on me\n나를 안아줘 다 보란듯이 (트와이스)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 137237,
+        "endMs": 141808,
+        "text": "Yeah come and\nset me set me set me free",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 141808,
+        "endMs": 146480,
+        "text": "I'm gonna tell you straight\nNo matter what they say (에이~)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 146480,
+        "endMs": 150083,
+        "text": "두 점을 잇는 Line 안 끊겨\nAll my life (All my TWICE)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 150083,
+        "endMs": 154454,
+        "text": "부딪히고 넘어져도 일으켜 날\n두 눈이 맞닿을 땐 Make me feel special",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 154454,
+        "endMs": 159159,
+        "text": "너로 인해 완전한 나로 Completed\n이 말 믿어도 돼 cause this is official uh!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 159159,
+        "endMs": 162796,
+        "text": "내 모든 걸 걸어 Risk it all\n이 사랑 말고는 Fade out",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 162796,
+        "endMs": 167768,
+        "text": "Gonna\nset me set me set me free",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 171505,
+        "endMs": 174908,
+        "text": "Come and\nset me set me set me free",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 174908,
+        "endMs": 179613,
+        "text": "내가 원하던 Best of Me (나정모)\n이제 나는 ready to be (사지미)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 179613,
+        "endMs": 183684,
+        "text": "Yeah gonna\nset me set me set me free (다채쯔)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 183684,
+        "endMs": 188321,
+        "text": "지금 All eyes on me\n나를 안아줘 다 보란듯이 (트와이스)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-32",
+        "startMs": 188321,
+        "endMs": 192092,
+        "text": "Yeah come and\nset me set me set me free",
+        "role": "fan"
+      },
+      {
+        "id": "fan-33",
+        "startMs": 192092,
+        "endMs": 194995,
+        "text": "(함성~)",
+        "role": "fan"
+      }
+    ]
+  }
+}
