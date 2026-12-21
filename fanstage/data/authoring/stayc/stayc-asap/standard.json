@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "eIXWCKouX9Y",
+    "sourceDurationMs": 208166,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 10677,
+        "endMs": 14973,
+        "text": "(스. 테. 이. 씨. A. S. A. P)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 30906,
+        "endMs": 33158,
+        "text": "But you gotta know yeah e yeah",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 33200,
+        "endMs": 36411,
+        "text": "달콤하기만 해도 싶어 So check it",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 46964,
+        "endMs": 50842,
+        "text": "ASAP 내 반쪽 아니 완전 Copy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 54263,
+        "endMs": 58225,
+        "text": "ASAP 꼭 닮은 내 Decalcomanie",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 61186,
+        "endMs": 64273,
+        "text": "ASAP (배수민! 박시은! 이채영!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 64314,
+        "endMs": 68485,
+        "text": "Whoo woo woo woo (윤세은! 심자윤! 장예은!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 68527,
+        "endMs": 71029,
+        "text": "ASAP (스.테.이.씨)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 71071,
+        "endMs": 73198,
+        "text": "(언제나! 함께해!) whoo woo woo woo",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 76285,
+        "endMs": 79580,
+        "text": "No I'm not picky 기꼼 까탈스런대",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 81498,
+        "endMs": 83792,
+        "text": "콧대 높대 아닌데 Get it",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 87588,
+        "endMs": 91008,
+        "text": "So baby hurry up I'm just waiting on",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 91049,
+        "endMs": 94553,
+        "text": "달콤하기만 해도 싶어 So check it",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 105188,
+        "endMs": 109234,
+        "text": "ASAP 내 반쪽 아니 완전 Copy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 112529,
+        "endMs": 116533,
+        "text": "ASAP 꼭 닮은 내 Decalcomanie",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 119620,
+        "endMs": 122623,
+        "text": "ASAP (배수민! 박시은! 이채영!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 122664,
+        "endMs": 126793,
+        "text": "whoo woo woo woo (윤세은! 심자윤! 장예은!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 126835,
+        "endMs": 129129,
+        "text": "ASAP (스. 테. 이. 씨)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 129171,
+        "endMs": 131381,
+        "text": "(응원해! 사랑해!) whoo woo woo woo",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 150525,
+        "endMs": 151068,
+        "text": "ASAP",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 151109,
+        "endMs": 156323,
+        "text": "STAYC 수민 STAYC 시은 STAYC 아이사",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 156365,
+        "endMs": 161787,
+        "text": "STAYC 세은 STAYC 윤 STAYC 재이",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 161828,
+        "endMs": 165332,
+        "text": "스. 테. 이. 씨. A. S. A. P",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 165374,
+        "endMs": 169169,
+        "text": "ASAP 내 반쪽 아니 완전 Copy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 172422,
+        "endMs": 176885,
+        "text": "ASAP 꼭 닮은 내 Decalcomanie",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 179680,
+        "endMs": 182599,
+        "text": "ASAP (배수민! 박시은! 이채영!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 182641,
+        "endMs": 186812,
+        "text": "Whoo woo woo woo (윤세은! 심자윤! 장예은!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 186853,
+        "endMs": 189022,
+        "text": "ASAP (스. 테. 이. 씨)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 189064,
+        "endMs": 191316,
+        "text": "(A. S. A. P) Whoo woo woo woo",
+        "role": "fan"
+      }
+    ]
+  }
+}
