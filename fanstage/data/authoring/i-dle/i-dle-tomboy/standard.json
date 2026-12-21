@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "ax45oDJiQh0",
+    "sourceDurationMs": 209862,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 21255,
+        "endMs": 25626,
+        "text": "Look (Look) at you (you)\n넌 못 감당해 날 (날)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 25859,
+        "endMs": 27761,
+        "text": "Ya took (took) off hook (hook)\n기분은 Coke like brrr",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 29796,
+        "endMs": 31598,
+        "text": "Look (Look) at my toe (toe)\n나의 Ex 이름 Tattoo",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 33367,
+        "endMs": 37604,
+        "text": "I got to drink up now\n네가 싫다 해도 좋아 (함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 38238,
+        "endMs": 39606,
+        "text": "Why are you cranky, boy?\n뭘 그리 찡그려 너",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 45712,
+        "endMs": 48081,
+        "text": "Do you want a blond\nbarbie doll?",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 49249,
+        "endMs": 52586,
+        "text": "It's not here,\nI'm not a doll",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 52619,
+        "endMs": 56056,
+        "text": "미친 연이라 말해\nWhat's the loss to me ya",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 56390,
+        "endMs": 59760,
+        "text": "사정없이 까보라고\nYou'll lose to me ya",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 60427,
+        "endMs": 60794,
+        "text": "사랑 그깟 거 따위\n내 몸에 상처 하나도 어림없지",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 64364,
+        "endMs": 64598,
+        "text": "너의 썩은 내 나는\n향수나 뿌릴 바엔",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 67167,
+        "endMs": 69903,
+        "text": "Ye I'm a Tomboy (TOMBOY!)\n(Umm ah umm)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 74908,
+        "endMs": 77778,
+        "text": "Ye I'll be the Tomboy (TOMBOY!)\n(Umm ah)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 80380,
+        "endMs": 81982,
+        "text": "This is my attitude\nYe I'll be the Tomboy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 86219,
+        "endMs": 87854,
+        "text": "I don't wanna\nplay this ping pong",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 88322,
+        "endMs": 89590,
+        "text": "I would rather film a\nTik Tok",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 90090,
+        "endMs": 91058,
+        "text": "Your mom raised you as a\nprince",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 91491,
+        "endMs": 92893,
+        "text": "But this is queendom,\nright?",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 93393,
+        "endMs": 95095,
+        "text": "I like dancing, I love ma friends",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 95128,
+        "endMs": 95829,
+        "text": "Sometimes we swear\nwithout cigarettes",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 97264,
+        "endMs": 98699,
+        "text": "I like to eh on drinking\nwhiskey",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 98932,
+        "endMs": 100634,
+        "text": "I won't change it,\nwhat the hell?",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 101234,
+        "endMs": 104571,
+        "text": "미친 척이라 말해\nWhat's the loss to me ya",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 105005,
+        "endMs": 108241,
+        "text": "사정없이 씹으라고\nYou're lost to me ya",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 108775,
+        "endMs": 112679,
+        "text": "사랑 그깟 거 따위\n내 눈에 눈물 한 방울 어림없지",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 112713,
+        "endMs": 113814,
+        "text": "너의 하찮은 말에\n미소나 지을 바엔",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 115582,
+        "endMs": 118318,
+        "text": "Ye I'm a Tomboy (TOMBOY!)\n(Umm ah umm)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 123156,
+        "endMs": 126159,
+        "text": "Ye I'll be the Tomboy (TOMBOY!)\n(Umm ah)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 128662,
+        "endMs": 130130,
+        "text": "This is my attitude\nYe I'll be the Tomboy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 133634,
+        "endMs": 134101,
+        "text": "Said you get it?\nYou get the song right",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 136603,
+        "endMs": 137004,
+        "text": "You get the song right,\nyou'll get what I mean \"Tomboy\"",
+        "role": "fan"
+      },
+      {
+        "id": "fan-32",
+        "startMs": 138171,
+        "endMs": 139773,
+        "text": "you'll get\nwhat I mean \"Tomboy\"",
+        "role": "fan"
+      },
+      {
+        "id": "fan-33",
+        "startMs": 140273,
+        "endMs": 142542,
+        "text": "La la la la la la la la la\nLa la la la la la la la la",
+        "role": "fan"
+      },
+      {
+        "id": "fan-34",
+        "startMs": 146046,
+        "endMs": 147547,
+        "text": "(아이들! TOMBOY!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-35",
+        "startMs": 147981,
+        "endMs": 152919,
+        "text": "La la la la la la la la la\nLa la la la la la la la la",
+        "role": "fan"
+      },
+      {
+        "id": "fan-36",
+        "startMs": 154054,
+        "endMs": 155288,
+        "text": "(Three, two, one)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-37",
+        "startMs": 155722,
+        "endMs": 158859,
+        "text": "It's neither man nor woman\nMan nor woman",
+        "role": "fan"
+      },
+      {
+        "id": "fan-38",
+        "startMs": 158959,
+        "endMs": 162129,
+        "text": "It's neither man nor woman\n(Just me I-DLE)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-39",
+        "startMs": 162896,
+        "endMs": 163096,
+        "text": "It's neither man nor woman\nMan nor woman",
+        "role": "fan"
+      },
+      {
+        "id": "fan-40",
+        "startMs": 166767,
+        "endMs": 170337,
+        "text": "It's neither man nor woman\n(Just me loving Tomboy)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-41",
+        "startMs": 171271,
+        "endMs": 177911,
+        "text": "(미연 민니 소연 우기 슈화 아이들 TOMBOY)",
+        "role": "fan"
+      }
+    ]
+  }
+}
