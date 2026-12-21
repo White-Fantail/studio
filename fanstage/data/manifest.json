@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 83,
+  "version": 84,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -652,6 +652,11 @@
       "id": "kiss-of-life-sticky",
       "revision": 1,
       "path": "songs/kiss-of-life/sticky.json"
+    },
+    {
+      "id": "kiss-of-life-midas-touch",
+      "revision": 1,
+      "path": "songs/kiss-of-life/midas-touch.json"
     }
   ]
 }

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "videos": {
+    "oKVYm8mIUdo": {
+      "chart": {
+        "durationMs": 169482,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 9179,
+            "endMs": 12215,
+            "text": "줄리 나띠 벨~ 하늘 키스오브라이프",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 18454,
+            "endMs": 19856,
+            "text": "(Can't go back, can't go back)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 26596,
+            "endMs": 27897,
+            "text": "(Eat your love, eat your love)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 34837,
+            "endMs": 36139,
+            "text": "널 풀어헤친 달콤한 이 Danger (Danger)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 43146,
+            "endMs": 44247,
+            "text": "위험할수록 재밌잖아 It's alright (Alright)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 61831,
+            "endMs": 63333,
+            "text": "When I touch ya, kiss ya",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 69806,
+            "endMs": 71674,
+            "text": "Boy, if I touch ya, kiss ya",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 72041,
+            "endMs": 73810,
+            "text": "Watch out 순간 변해버린 눈빛",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 75845,
+            "endMs": 77313,
+            "text": "You see, I got that Midas touch",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 78047,
+            "endMs": 78748,
+            "text": "[함성]\nI really wanna stay all day with you",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 84520,
+            "endMs": 84821,
+            "text": "몸부림칠수록 Gettin' deeper",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 87023,
+            "endMs": 87557,
+            "text": "손짓 한 번으로 Makin' you weaker and weaker",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 92996,
+            "endMs": 93830,
+            "text": "(You will end up in my hands my love)\n위험할수록 재밌잖아 It's alright (Alright)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 112282,
+            "endMs": 113783,
+            "text": "When I touch ya, kiss ya",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 120690,
+            "endMs": 122125,
+            "text": "Boy, if I touch ya, kiss ya",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 122392,
+            "endMs": 124861,
+            "text": "Watch out 순간 변해버린 눈빛",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 126963,
+            "endMs": 127597,
+            "text": "You see, I got that Midas touch",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 128097,
+            "endMs": 128631,
+            "text": "[X함성X]\n(Brace! Brace!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 132168,
+            "endMs": 132635,
+            "text": "(Brace! Brace!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 136205,
+            "endMs": 136839,
+            "text": "(Brace! Brace!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 144781,
+            "endMs": 146282,
+            "text": "When I touch ya, kiss ya",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 152822,
+            "endMs": 154290,
+            "text": "Boy, if I touch ya, kiss ya",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 154891,
+            "endMs": 156125,
+            "text": "Watch out 순간 변해버린 눈빛",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 159095,
+            "endMs": 159629,
+            "text": "You see, I got that Midas touch",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "1caef06ee55cc4c50f19cdc65b9939c3632298c9f39da76594a96a13013f1128",
+      "sync": {
+        "referenceMs": 122623,
+        "originMs": 9179,
+        "anchorCueID": "fan-01",
+        "points": []
+      }
+    }
+  },
+  "selectedVideo": "oKVYm8mIUdo"
+}
