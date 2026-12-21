@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "videos": {
+    "Vk5-c_v4gMU": {
+      "chart": {
+        "durationMs": 188244,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 14258,
+            "endMs": 17294,
+            "text": "저 멀리서도 oh my gosh!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 17995,
+            "endMs": 20931,
+            "text": "끌어당겨 you're my crush!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 22933,
+            "endMs": 25502,
+            "text": "거대한 자석이 된 것만 같아 my heart",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 31241,
+            "endMs": 34611,
+            "text": "We're magnetized 인정할게 (아일릿!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 40851,
+            "endMs": 42420,
+            "text": "You You You You like it's magnetic",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 48159,
+            "endMs": 49727,
+            "text": "You You You You like it's magnetic",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 55466,
+            "endMs": 57068,
+            "text": "BAE BAE BAE BAE BAE BAE",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 57301,
+            "endMs": 57968,
+            "text": "BAE BAE BAE",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 62773,
+            "endMs": 64375,
+            "text": "BAE BAE BAE BAE BAE BAE",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 64608,
+            "endMs": 65276,
+            "text": "BAE BAE BAE",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 83127,
+            "endMs": 83627,
+            "text": "Let's go let's go",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 84829,
+            "endMs": 87465,
+            "text": "숨기고 싶지 않아 자석 같은 my heart",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 93137,
+            "endMs": 96507,
+            "text": "We're magnetized 인정할게 (아일릿!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 99410,
+            "endMs": 100978,
+            "text": "You You You You like it's magnetic",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 106717,
+            "endMs": 108285,
+            "text": "You You You You like it's magnetic",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 128172,
+            "endMs": 136613,
+            "text": "BAE BAE BAE BAE BAE BAE",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 138949,
+            "endMs": 140517,
+            "text": "BAE BAE BAE",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 146256,
+            "endMs": 147824,
+            "text": "BAE BAE BAE BAE BAE BAE",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 153563,
+            "endMs": 155165,
+            "text": "BAE BAE BAE",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 155399,
+            "endMs": 156066,
+            "text": "You You You You like it's magnetic",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 160871,
+            "endMs": 162472,
+            "text": "You You You You like it's magnetic",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 162706,
+            "endMs": 163373,
+            "text": "BAE BAE BAE BAE BAE BAE",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "6a8dde99a5962f2f52056445e06a961fd59809d2fa9c2d91b308da756c13dd00",
+      "sync": {
+        "referenceMs": 42476,
+        "originMs": 14258,
+        "anchorCueID": "fan-01",
+        "points": [
+          {
+            "referenceMs": 63630,
+            "playbackMs": 35412
+          },
+          {
+            "referenceMs": 63697,
+            "playbackMs": 136925
+          },
+          {
+            "referenceMs": 65332,
+            "playbackMs": 138560
+          },
+          {
+            "referenceMs": 65399,
+            "playbackMs": 40518
+          },
+          {
+            "referenceMs": 154154,
+            "playbackMs": 129273
+          },
+          {
+            "referenceMs": 154221,
+            "playbackMs": 135846
+          },
+          {
+            "referenceMs": 181848,
+            "playbackMs": 163473
+          }
+        ]
+      }
+    }
+  },
+  "selectedVideo": "Vk5-c_v4gMU"
+}
