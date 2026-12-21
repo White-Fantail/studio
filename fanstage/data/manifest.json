@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 62,
+  "version": 63,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -547,6 +547,11 @@
       "id": "twice-strategy",
       "revision": 1,
       "path": "songs/twice/strategy.json"
+    },
+    {
+      "id": "twice-set-me-free",
+      "revision": 1,
+      "path": "songs/twice/set-me-free.json"
     }
   ]
 }
