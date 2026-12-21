@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 73,
+  "version": 74,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -602,6 +602,11 @@
       "id": "nmixx-oo",
       "revision": 1,
       "path": "songs/nmixx/oo.json"
+    },
+    {
+      "id": "nmixx-see-that",
+      "revision": 1,
+      "path": "songs/nmixx/see-that.json"
     }
   ]
 }

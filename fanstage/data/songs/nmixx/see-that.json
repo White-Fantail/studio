@@ -1,0 +1,202 @@
+{
+  "id": "nmixx-see-that",
+  "revision": 1,
+  "artistID": "nmixx",
+  "title": "별별별 (See that?)",
+  "durationMs": 217455,
+  "youtubeID": "_Q8Jskeps9w",
+  "kind": "chant",
+  "guideYoutubeID": "DjFtO31z5U8",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 8341,
+      "endMs": 10644,
+      "text": "Ooh ah (NMIXX!)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-02",
+      "startMs": 15382,
+      "endMs": 19920,
+      "text": "LILY HAEWON SULLYOON BAE JIWOO KYUJIN",
+      "role": "fan"
+    },
+    {
+      "id": "fan-03",
+      "startMs": 21888,
+      "endMs": 24324,
+      "text": "NMIXX! 별별별!",
+      "role": "fan"
+    },
+    {
+      "id": "fan-04",
+      "startMs": 30964,
+      "endMs": 32032,
+      "text": "Doesn't matter",
+      "role": "fan"
+    },
+    {
+      "id": "fan-05",
+      "startMs": 51484,
+      "endMs": 53253,
+      "text": "(내리쬐는 sunshine, shine, shine)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-06",
+      "startMs": 62824,
+      "endMs": 64493,
+      "text": "Wuh, 요즘에는 별별별 (See that?)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-07",
+      "startMs": 65427,
+      "endMs": 66928,
+      "text": "이런저런 별별별 (쯧쯧)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-08",
+      "startMs": 70699,
+      "endMs": 71700,
+      "text": "그래, 난 별별별",
+      "role": "fan"
+    },
+    {
+      "id": "fan-09",
+      "startMs": 73201,
+      "endMs": 74302,
+      "text": "우린 we we we we 위로 위로 더",
+      "role": "fan"
+    },
+    {
+      "id": "fan-10",
+      "startMs": 75904,
+      "endMs": 76805,
+      "text": "우린 we we we we 위로 위로 더",
+      "role": "fan"
+    },
+    {
+      "id": "fan-11",
+      "startMs": 82711,
+      "endMs": 84179,
+      "text": "NMIXX, we get it on now",
+      "role": "fan"
+    },
+    {
+      "id": "fan-12",
+      "startMs": 85280,
+      "endMs": 86681,
+      "text": "(No thank you)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-13",
+      "startMs": 87883,
+      "endMs": 89184,
+      "text": "(No thank you)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-14",
+      "startMs": 110975,
+      "endMs": 112643,
+      "text": "Wuh, 요즘에는 별별별 (See that?)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-15",
+      "startMs": 113577,
+      "endMs": 115079,
+      "text": "이런저런 별별별 (쯧쯧)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-16",
+      "startMs": 118849,
+      "endMs": 119850,
+      "text": "그래, 난 별별별",
+      "role": "fan"
+    },
+    {
+      "id": "fan-17",
+      "startMs": 121352,
+      "endMs": 122453,
+      "text": "우린 we we we we 위로 위로 더",
+      "role": "fan"
+    },
+    {
+      "id": "fan-18",
+      "startMs": 124054,
+      "endMs": 124955,
+      "text": "우린 we we we we 위로 위로 더",
+      "role": "fan"
+    },
+    {
+      "id": "fan-19",
+      "startMs": 133764,
+      "endMs": 135199,
+      "text": "NMIXX! (Don't mind, just do it)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-20",
+      "startMs": 139103,
+      "endMs": 140438,
+      "text": "별별별 (Don't mind, just do it)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-21",
+      "startMs": 144275,
+      "endMs": 145643,
+      "text": "NMIXX! (Don't mind, just do it)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-22",
+      "startMs": 149480,
+      "endMs": 150815,
+      "text": "별별별! Imma tell 'em",
+      "role": "fan"
+    },
+    {
+      "id": "fan-23",
+      "startMs": 168332,
+      "endMs": 170000,
+      "text": "Wuh, 요즘에는 별별별 (See that?)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-24",
+      "startMs": 170935,
+      "endMs": 172436,
+      "text": "이런저런 별별별 (쯧쯧)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-25",
+      "startMs": 176207,
+      "endMs": 177208,
+      "text": "그래, 난 별별별",
+      "role": "fan"
+    },
+    {
+      "id": "fan-26",
+      "startMs": 178709,
+      "endMs": 179810,
+      "text": "우린 we we we we 위로 위로 더",
+      "role": "fan"
+    },
+    {
+      "id": "fan-27",
+      "startMs": 181479,
+      "endMs": 182313,
+      "text": "우린 we we we we 위로 위로 더",
+      "role": "fan"
+    }
+  ]
+}
