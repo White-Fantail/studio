@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 85,
+  "version": 86,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -662,6 +662,11 @@
       "id": "riize-boom-boom-bass",
       "revision": 1,
       "path": "songs/riize/boom-boom-bass.json"
+    },
+    {
+      "id": "riize-impossible",
+      "revision": 1,
+      "path": "songs/riize/impossible.json"
     }
   ]
 }
