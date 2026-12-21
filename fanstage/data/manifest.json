@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 79,
+  "version": 82,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -632,6 +632,21 @@
       "id": "illit-lucky-girl-syndrome",
       "revision": 1,
       "path": "songs/illit/lucky-girl-syndrome.json"
+    },
+    {
+      "id": "treasure-jikjin",
+      "revision": 1,
+      "path": "songs/treasure/jikjin.json"
+    },
+    {
+      "id": "stayc-asap",
+      "revision": 1,
+      "path": "songs/stayc/asap.json"
+    },
+    {
+      "id": "stayc-teddy-bear",
+      "revision": 1,
+      "path": "songs/stayc/teddy-bear.json"
     }
   ]
 }

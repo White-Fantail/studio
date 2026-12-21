@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "videos": {
+    "ZJaKdBBzUYk": {
+      "chart": {
+        "durationMs": 189916,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 6498,
+            "endMs": 9401,
+            "text": "잡힐 듯 잡히지 않는 신기루 같아 넌",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 13805,
+            "endMs": 16475,
+            "text": "월화수목금토일 네 생각에 난 미치가",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 19444,
+            "endMs": 20612,
+            "text": "I'm addicted to your love",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 21246,
+            "endMs": 24249,
+            "text": "I'm on fire 불붙은 이 감정 멈출 순 없어",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 24916,
+            "endMs": 31490,
+            "text": "푹 빠져 천천히 네 안에 잠기고 싶어",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 32190,
+            "endMs": 32858,
+            "text": "난 너를 향해 divin",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 33291,
+            "endMs": 34693,
+            "text": "전부 몰린 헤어날 수 없는 함정",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 36528,
+            "endMs": 38964,
+            "text": "You're the one 기다렸잖아",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 39965,
+            "endMs": 46438,
+            "text": "바라볼수록 아름다워",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 47339,
+            "endMs": 50809,
+            "text": "두 눈이 멀어도",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 56548,
+            "endMs": 60218,
+            "text": "너에게로 직진 Ooh (트레저를 향해) 직진",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 64222,
+            "endMs": 69161,
+            "text": "너에게로 직진 사람에 미친 다른 녀석들은 싹 다 비켜라",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 70195,
+            "endMs": 72864,
+            "text": "동에 번쩍 나타난 내 반쪽 그 눈부신 웃음에 홀려 (Yeah!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 73865,
+            "endMs": 76635,
+            "text": "난 여느 길치와는 다름 (Wa) 헛디디지 않는 발걸음 (Wa)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 77502,
+            "endMs": 79538,
+            "text": "이미 정답은 넌 정해져 어쩔 수 없잖아 Wassup!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 80572,
+            "endMs": 83075,
+            "text": "그냥 직진 No rules, No 지침 (Oh god)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 84342,
+            "endMs": 85410,
+            "text": "내 감정에 깃들 불어",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 85811,
+            "endMs": 87312,
+            "text": "심장 엔진은 더블로 Go vroom",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 87746,
+            "endMs": 90482,
+            "text": "I'm on fire 불붙은 이 감정 멈출 순 없어",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 91349,
+            "endMs": 97289,
+            "text": "푹 빠져 천천히 네 안에 잠기고 싶어",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 98523,
+            "endMs": 99124,
+            "text": "난 너를 향해 divin",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 99658,
+            "endMs": 101159,
+            "text": "전부 몰린 헤어날 수 없는 함정",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 103028,
+            "endMs": 105697,
+            "text": "You're the one 기다렸잖아",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 106398,
+            "endMs": 113238,
+            "text": "바라볼수록 아름다워",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 113839,
+            "endMs": 119277,
+            "text": "너에게로 직진 Ooh (트레저를 향해) 직진",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 130655,
+            "endMs": 132057,
+            "text": "Pedal to the metal hoo",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 133792,
+            "endMs": 136895,
+            "text": "Can't nobody see us 우린 하늘 위로",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 137596,
+            "endMs": 143502,
+            "text": "본능만 일깨워 이성은 저 뒤로",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 144903,
+            "endMs": 146838,
+            "text": "내 손 꼭 잡아 No turning back (트! 레! 저!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 149074,
+            "endMs": 153278,
+            "text": "너에게로 직진 Ooh",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 156448,
+            "endMs": 157883,
+            "text": "Pedal to the metal hoo",
+            "role": "fan"
+          },
+          {
+            "id": "fan-32",
+            "startMs": 159751,
+            "endMs": 165490,
+            "text": "Ooh 너에게로 직진",
+            "role": "fan"
+          },
+          {
+            "id": "fan-33",
+            "startMs": 165757,
+            "endMs": 166958,
+            "text": "Don't stop 앞만 보고 달려 직진",
+            "role": "fan"
+          },
+          {
+            "id": "fan-34",
+            "startMs": 169494,
+            "endMs": 172697,
+            "text": "Oh let's go Pedal to the metal hoo",
+            "role": "fan"
+          },
+          {
+            "id": "fan-35",
+            "startMs": 173231,
+            "endMs": 178303,
+            "text": "Won't stop 앞만 보고 달려 직진",
+            "role": "fan"
+          },
+          {
+            "id": "fan-36",
+            "startMs": 178637,
+            "endMs": 182841,
+            "text": "Oh let's go 너에게로 직진",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "e2a3e3b4e2a5623d71fa130038d123b4470e6c2b15de53500bfd2d87543c20f2",
+      "sync": {
+        "referenceMs": 36403,
+        "originMs": 6498,
+        "anchorCueID": "fan-01",
+        "points": []
+      }
+    }
+  },
+  "selectedVideo": "ZJaKdBBzUYk"
+}
