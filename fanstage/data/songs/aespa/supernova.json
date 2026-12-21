@@ -1,0 +1,300 @@
+{
+  "id": "aespa-supernova",
+  "revision": 1,
+  "artistID": "aespa",
+  "title": "Supernova",
+  "durationMs": 193422,
+  "youtubeID": "phuiiNCxRMg",
+  "kind": "chant",
+  "guideYoutubeID": "t91MGUDoxYg",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 11273,
+      "endMs": 12358,
+      "text": "[Look at me go]",
+      "role": "fan"
+    },
+    {
+      "id": "fan-02",
+      "startMs": 13192,
+      "endMs": 14360,
+      "text": "[재미 좀 볼]",
+      "role": "fan"
+    },
+    {
+      "id": "fan-03",
+      "startMs": 15569,
+      "endMs": 18364,
+      "text": "So hot hot\n[hot hot hot hot]",
+      "role": "fan"
+    },
+    {
+      "id": "fan-04",
+      "startMs": 24995,
+      "endMs": 26872,
+      "text": "너 누구야",
+      "role": "fan"
+    },
+    {
+      "id": "fan-05",
+      "startMs": 28290,
+      "endMs": 29125,
+      "text": "Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-06",
+      "startMs": 30334,
+      "endMs": 31085,
+      "text": "Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-07",
+      "startMs": 32294,
+      "endMs": 33087,
+      "text": "bomb",
+      "role": "fan"
+    },
+    {
+      "id": "fan-08",
+      "startMs": 34255,
+      "endMs": 35339,
+      "text": "bomb",
+      "role": "fan"
+    },
+    {
+      "id": "fan-09",
+      "startMs": 41011,
+      "endMs": 42721,
+      "text": "Su su su Supernova",
+      "role": "fan"
+    },
+    {
+      "id": "fan-10",
+      "startMs": 43764,
+      "endMs": 44682,
+      "text": "[에스파]",
+      "role": "fan"
+    },
+    {
+      "id": "fan-11",
+      "startMs": 47768,
+      "endMs": 48727,
+      "text": "[에스파]",
+      "role": "fan"
+    },
+    {
+      "id": "fan-12",
+      "startMs": 56610,
+      "endMs": 60781,
+      "text": "Supernova",
+      "role": "fan"
+    },
+    {
+      "id": "fan-13",
+      "startMs": 62825,
+      "endMs": 65327,
+      "text": "bang\n[bang bang bang bang]",
+      "role": "fan"
+    },
+    {
+      "id": "fan-14",
+      "startMs": 84305,
+      "endMs": 85097,
+      "text": "Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-15",
+      "startMs": 86307,
+      "endMs": 87099,
+      "text": "Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-16",
+      "startMs": 88976,
+      "endMs": 90728,
+      "text": "Su su su Supernova",
+      "role": "fan"
+    },
+    {
+      "id": "fan-17",
+      "startMs": 91812,
+      "endMs": 92730,
+      "text": "[에스파]",
+      "role": "fan"
+    },
+    {
+      "id": "fan-18",
+      "startMs": 95774,
+      "endMs": 96734,
+      "text": "[에스파]",
+      "role": "fan"
+    },
+    {
+      "id": "fan-19",
+      "startMs": 104617,
+      "endMs": 106869,
+      "text": "Supernova",
+      "role": "fan"
+    },
+    {
+      "id": "fan-20",
+      "startMs": 117755,
+      "endMs": 118881,
+      "text": "너를 만나",
+      "role": "fan"
+    },
+    {
+      "id": "fan-21",
+      "startMs": 119840,
+      "endMs": 120841,
+      "text": "bang bang",
+      "role": "fan"
+    },
+    {
+      "id": "fan-22",
+      "startMs": 125012,
+      "endMs": 127014,
+      "text": "Su su su Supernova",
+      "role": "fan"
+    },
+    {
+      "id": "fan-23",
+      "startMs": 127014,
+      "endMs": 129058,
+      "text": "사건은 다가와\nAh Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-24",
+      "startMs": 129058,
+      "endMs": 131101,
+      "text": "거세게 커져가\nAh Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-25",
+      "startMs": 131101,
+      "endMs": 133145,
+      "text": "질문은 계속돼\nAh Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-26",
+      "startMs": 133145,
+      "endMs": 135022,
+      "text": "우린 어디서 왔나\nOh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-27",
+      "startMs": 135022,
+      "endMs": 137107,
+      "text": "사건은 다가와\nAh Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-28",
+      "startMs": 137107,
+      "endMs": 139109,
+      "text": "거세게 커져가\nAh Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-29",
+      "startMs": 139109,
+      "endMs": 141111,
+      "text": "Tell me, tell me, tell me\nOh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-30",
+      "startMs": 141111,
+      "endMs": 146825,
+      "text": "우린 어디서 왔나\nOh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-31",
+      "startMs": 147409,
+      "endMs": 148827,
+      "text": "(Nova)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-32",
+      "startMs": 151872,
+      "endMs": 152873,
+      "text": "[에스파]",
+      "role": "fan"
+    },
+    {
+      "id": "fan-33",
+      "startMs": 161382,
+      "endMs": 163217,
+      "text": "(Hey, Ha)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-34",
+      "startMs": 163217,
+      "endMs": 165261,
+      "text": "사건은 다가와 Ah Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-35",
+      "startMs": 165261,
+      "endMs": 167221,
+      "text": "거세게 커져가 Ah Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-36",
+      "startMs": 167221,
+      "endMs": 169265,
+      "text": "질문은 계속돼 Ah Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-37",
+      "startMs": 169265,
+      "endMs": 171183,
+      "text": "우린 어디서 왔나 Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-38",
+      "startMs": 171183,
+      "endMs": 173143,
+      "text": "사건은 다가와 Ah Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-39",
+      "startMs": 173143,
+      "endMs": 175104,
+      "text": "거세게 커져가 Ah Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-40",
+      "startMs": 175104,
+      "endMs": 177439,
+      "text": "질문은 계속돼 Ah Oh Ay",
+      "role": "fan"
+    },
+    {
+      "id": "fan-41",
+      "startMs": 177439,
+      "endMs": 180734,
+      "text": "Supernova [와아~📢]",
+      "role": "fan"
+    }
+  ]
+}

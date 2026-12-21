@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 55,
+  "version": 56,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -512,6 +512,11 @@
       "id": "ive-heya",
       "revision": 1,
       "path": "songs/ive/heya.json"
+    },
+    {
+      "id": "aespa-supernova",
+      "revision": 1,
+      "path": "songs/aespa/supernova.json"
     }
   ]
 }
