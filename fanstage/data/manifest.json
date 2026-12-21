@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 75,
+  "version": 76,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -612,6 +612,11 @@
       "id": "itzy-imaginary-friend",
       "revision": 1,
       "path": "songs/itzy/imaginary-friend.json"
+    },
+    {
+      "id": "zerobaseone-in-bloom",
+      "revision": 1,
+      "path": "songs/zerobaseone/in-bloom.json"
     }
   ]
 }

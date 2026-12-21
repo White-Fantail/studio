@@ -1,0 +1,146 @@
+{
+  "id": "zerobaseone-in-bloom",
+  "revision": 1,
+  "artistID": "zerobaseone",
+  "title": "In Bloom",
+  "durationMs": 192957,
+  "youtubeID": "trzeUClQIIg",
+  "kind": "chant",
+  "guideYoutubeID": "dV8jmq-RqyU",
+  "note": "Practice the fan chant with this video.",
+  "cues": [
+    {
+      "id": "fan-01",
+      "startMs": 1727,
+      "endMs": 5364,
+      "text": "(함성)",
+      "role": "fan"
+    },
+    {
+      "id": "fan-02",
+      "startMs": 29888,
+      "endMs": 31824,
+      "text": "(성한빈 김지웅 장하오)\n난 운명조차 Change 널 향해 On my way",
+      "role": "fan"
+    },
+    {
+      "id": "fan-03",
+      "startMs": 32057,
+      "endMs": 33892,
+      "text": "(석매튜 김태래 리키)\n난 운명조차 Change 널 향해 On my way",
+      "role": "fan"
+    },
+    {
+      "id": "fan-04",
+      "startMs": 34226,
+      "endMs": 36128,
+      "text": "(김규빈 박건욱 한유진)\n난 운명조차 Change 널 향해 On my way",
+      "role": "fan"
+    },
+    {
+      "id": "fan-05",
+      "startMs": 36361,
+      "endMs": 39765,
+      "text": "(In Bloom 내 모든 사랑을 너에게 다 줄게)\n놓치지 않게 Chase",
+      "role": "fan"
+    },
+    {
+      "id": "fan-06",
+      "startMs": 61160,
+      "endMs": 66265,
+      "text": "Oh oh oh oh Oh oh oh oh\nMy day 시작과 끝은 너",
+      "role": "fan"
+    },
+    {
+      "id": "fan-07",
+      "startMs": 66899,
+      "endMs": 71770,
+      "text": "Oh oh oh oh Oh oh oh oh\n너에게 줄게",
+      "role": "fan"
+    },
+    {
+      "id": "fan-08",
+      "startMs": 94626,
+      "endMs": 97830,
+      "text": "(제베원 In Bloom 데뷔를 축하해)\n난 운명조차 Change",
+      "role": "fan"
+    },
+    {
+      "id": "fan-09",
+      "startMs": 98130,
+      "endMs": 100732,
+      "text": "(눈부신 첫걸음 언제나 함께해)\n널 향해 On my way",
+      "role": "fan"
+    },
+    {
+      "id": "fan-10",
+      "startMs": 113879,
+      "endMs": 118584,
+      "text": "Oh oh oh oh Oh oh oh oh\nMy day 시작과 끝은 너",
+      "role": "fan"
+    },
+    {
+      "id": "fan-11",
+      "startMs": 119618,
+      "endMs": 124490,
+      "text": "Oh oh oh oh Oh oh oh oh\n너에게 줄게",
+      "role": "fan"
+    },
+    {
+      "id": "fan-12",
+      "startMs": 125591,
+      "endMs": 127192,
+      "text": "(함성)\n힘겹게 펜 내 첫걸음이 떨려온대도",
+      "role": "fan"
+    },
+    {
+      "id": "fan-13",
+      "startMs": 147079,
+      "endMs": 148514,
+      "text": "(함성)\n난 그저 모르는 체",
+      "role": "fan"
+    },
+    {
+      "id": "fan-14",
+      "startMs": 148814,
+      "endMs": 150048,
+      "text": "(함성)\n반복해 Day after day",
+      "role": "fan"
+    },
+    {
+      "id": "fan-15",
+      "startMs": 154753,
+      "endMs": 156021,
+      "text": "처음이자 마지막 Love",
+      "role": "fan"
+    },
+    {
+      "id": "fan-16",
+      "startMs": 157956,
+      "endMs": 159691,
+      "text": "내 가장 눈부신 지금 너에게 줄게",
+      "role": "fan"
+    },
+    {
+      "id": "fan-17",
+      "startMs": 163462,
+      "endMs": 165664,
+      "text": "Oh oh oh oh Oh oh oh oh\nMy day 시작과 끝은 너",
+      "role": "fan"
+    },
+    {
+      "id": "fan-18",
+      "startMs": 166798,
+      "endMs": 171436,
+      "text": "(언제나 함께해 내 모든 세상을)\nOh oh oh oh Oh oh oh oh 다 내게 줄게",
+      "role": "fan"
+    },
+    {
+      "id": "fan-19",
+      "startMs": 172271,
+      "endMs": 175974,
+      "text": "(함성) Cause of you (I love you)",
+      "role": "fan"
+    }
+  ]
+}
