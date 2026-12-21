@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 77,
+  "version": 78,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -622,6 +622,11 @@
       "id": "zerobaseone-good-so-bad",
       "revision": 1,
       "path": "songs/zerobaseone/good-so-bad.json"
+    },
+    {
+      "id": "illit-magnetic",
+      "revision": 1,
+      "path": "songs/illit/magnetic.json"
     }
   ]
 }
