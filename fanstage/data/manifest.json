@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 69,
+  "version": 70,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -582,6 +582,11 @@
       "id": "babymonster-hot-sauce",
       "revision": 1,
       "path": "songs/babymonster/hot-sauce.json"
+    },
+    {
+      "id": "boynextdoor-earth-wind-and-fire",
+      "revision": 1,
+      "path": "songs/boynextdoor/earth-wind-and-fire.json"
     }
   ]
 }
