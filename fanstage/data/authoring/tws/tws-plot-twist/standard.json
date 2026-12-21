@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "KOVctg6c8Kk",
+    "sourceDurationMs": 289460,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 37671,
+        "endMs": 41575,
+        "text": "TWS와 첫 만남 셋! 둘! 하나!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 45312,
+        "endMs": 47648,
+        "text": "느낌 So good (So good)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 47681,
+        "endMs": 50083,
+        "text": "기다렸던 D-day (D-day)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 52619,
+        "endMs": 55055,
+        "text": "그대로 하면 돼 (안녕~)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 64698,
+        "endMs": 64965,
+        "text": "빨리 말 걸어보고 싶어, Hey",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 71872,
+        "endMs": 76176,
+        "text": "(셋, 둘, 하나) TWS!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 92092,
+        "endMs": 99733,
+        "text": "TWS! 신유 도훈 영재 한진 지훈 경민",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 99766,
+        "endMs": 101835,
+        "text": "TWS! 반가워!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 101868,
+        "endMs": 109676,
+        "text": "신유 도훈 영재 한진 지훈 경민 T!W!S!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 110243,
+        "endMs": 112112,
+        "text": "안녕, (안녕) 첫 마디를 건넬 때",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 116950,
+        "endMs": 118485,
+        "text": "\"이름이 뭐야?\"",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 123390,
+        "endMs": 127494,
+        "text": "(셋, 둘, 하나) TWS!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 140173,
+        "endMs": 144511,
+        "text": "내 이름은 말야 T!W!S!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 160527,
+        "endMs": 163397,
+        "text": "Wait wait! (띵!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 163430,
+        "endMs": 172539,
+        "text": "Na na na-",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 176643,
+        "endMs": 182883,
+        "text": "내일 또 봐 안녕 (안녕)",
+        "role": "fan"
+      }
+    ]
+  }
+}
