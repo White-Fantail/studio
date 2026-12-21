@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 57,
+  "version": 60,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -522,6 +522,21 @@
       "id": "aespa-next-level",
       "revision": 1,
       "path": "songs/aespa/next-level.json"
+    },
+    {
+      "id": "seventeen-super",
+      "revision": 1,
+      "path": "songs/seventeen/super.json"
+    },
+    {
+      "id": "seventeen-hot",
+      "revision": 1,
+      "path": "songs/seventeen/hot.json"
+    },
+    {
+      "id": "seventeen-god-of-music",
+      "revision": 1,
+      "path": "songs/seventeen/god-of-music.json"
     }
   ]
 }
