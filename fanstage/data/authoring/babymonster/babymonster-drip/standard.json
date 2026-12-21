@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "X2GfGkH-3hg",
+    "sourceDurationMs": 282703,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 57858,
+        "endMs": 59593,
+        "text": "(BABYMONSTER!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 59626,
+        "endMs": 61495,
+        "text": "When I dress I don't think so much",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 62162,
+        "endMs": 63263,
+        "text": "I don't need too much",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 64231,
+        "endMs": 65399,
+        "text": "I'mma eat that lunch",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 65432,
+        "endMs": 67501,
+        "text": "Baby so cold get that ice cream truck",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 67534,
+        "endMs": 69770,
+        "text": "짜릿짜릿 까리까리 놀아볼까",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 69803,
+        "endMs": 71805,
+        "text": "Kitty kitty yeah we gonna run this town",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 73674,
+        "endMs": 75676,
+        "text": "Baby got no chance better hit that dance",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 76109,
+        "endMs": 76777,
+        "text": "Mmm, na-na-na",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 79713,
+        "endMs": 81615,
+        "text": "Uh, na-na-na",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 83650,
+        "endMs": 85285,
+        "text": "But you don't know 'bout me",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 85319,
+        "endMs": 87888,
+        "text": "Yeah yeah, you gon' know 'bout me boy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 87921,
+        "endMs": 91725,
+        "text": "아름다운 별들이 빛나는 밤이야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 91758,
+        "endMs": 95629,
+        "text": "Mmmh, what you say (what you say)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 100100,
+        "endMs": 103403,
+        "text": "Ooh, what you say (what you say)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 103437,
+        "endMs": 104638,
+        "text": "Are you ready?",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 104671,
+        "endMs": 106907,
+        "text": "Set, turn on the lights",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 106940,
+        "endMs": 109543,
+        "text": "Baby got passion, ambition",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 111178,
+        "endMs": 112145,
+        "text": "Look at that",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 115882,
+        "endMs": 119252,
+        "text": "Drip, drip, drip, drip, drip, drip, drip",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 119853,
+        "endMs": 120087,
+        "text": "Drip, drip, drip, drip, drip, drip, drip",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 125993,
+        "endMs": 127928,
+        "text": "Monster, monster, monster came to conquer",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 131465,
+        "endMs": 133667,
+        "text": "판을 180도 바꿔",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 138005,
+        "endMs": 139773,
+        "text": "[주먹 쥔 손 높이 들기!] MONSTIEZ 꽉 잡아 Hold tight",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 140674,
+        "endMs": 141975,
+        "text": "You know we gon' ride",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 142009,
+        "endMs": 143410,
+        "text": "Mmm, na-na-na",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 145612,
+        "endMs": 147514,
+        "text": "Uh, na-na-na",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 149549,
+        "endMs": 151184,
+        "text": "But you don't know 'bout me",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 151218,
+        "endMs": 153787,
+        "text": "Yeah yeah, you gon' know 'bout me boy",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 153820,
+        "endMs": 157624,
+        "text": "아름다운 별들이 빛나는 밤이야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 157658,
+        "endMs": 161595,
+        "text": "Mmmh, what you say (what you say)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-32",
+        "startMs": 165999,
+        "endMs": 169336,
+        "text": "Ooh, what you say (what you say)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-33",
+        "startMs": 169369,
+        "endMs": 170570,
+        "text": "Are you ready?",
+        "role": "fan"
+      },
+      {
+        "id": "fan-34",
+        "startMs": 170604,
+        "endMs": 172806,
+        "text": "Set, turn on the lights",
+        "role": "fan"
+      },
+      {
+        "id": "fan-35",
+        "startMs": 172839,
+        "endMs": 175609,
+        "text": "Baby got passion, ambition",
+        "role": "fan"
+      },
+      {
+        "id": "fan-36",
+        "startMs": 177077,
+        "endMs": 178045,
+        "text": "Look at that",
+        "role": "fan"
+      },
+      {
+        "id": "fan-37",
+        "startMs": 181782,
+        "endMs": 185152,
+        "text": "Drip, drip, drip, drip, drip, drip, drip",
+        "role": "fan"
+      },
+      {
+        "id": "fan-38",
+        "startMs": 185752,
+        "endMs": 189256,
+        "text": "Drip, drip, drip, drip, drip, drip, drip",
+        "role": "fan"
+      },
+      {
+        "id": "fan-39",
+        "startMs": 211378,
+        "endMs": 214514,
+        "text": "Baby got drip, drip, drip",
+        "role": "fan"
+      },
+      {
+        "id": "fan-40",
+        "startMs": 215949,
+        "endMs": 217918,
+        "text": "Drip, drip, drip",
+        "role": "fan"
+      },
+      {
+        "id": "fan-41",
+        "startMs": 219820,
+        "endMs": 222289,
+        "text": "Baby got drip, drip, drip",
+        "role": "fan"
+      },
+      {
+        "id": "fan-42",
+        "startMs": 223824,
+        "endMs": 225792,
+        "text": "Drip, drip, drip",
+        "role": "fan"
+      }
+    ]
+  }
+}

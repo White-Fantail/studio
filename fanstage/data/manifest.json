@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 67,
+  "version": 68,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -572,6 +572,11 @@
       "id": "i-dle-queencard",
       "revision": 1,
       "path": "songs/i-dle/queencard.json"
+    },
+    {
+      "id": "babymonster-drip",
+      "revision": 1,
+      "path": "songs/babymonster/drip.json"
     }
   ]
 }
