@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 78,
+  "version": 79,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -627,6 +627,11 @@
       "id": "illit-magnetic",
       "revision": 1,
       "path": "songs/illit/magnetic.json"
+    },
+    {
+      "id": "illit-lucky-girl-syndrome",
+      "revision": 1,
+      "path": "songs/illit/lucky-girl-syndrome.json"
     }
   ]
 }
