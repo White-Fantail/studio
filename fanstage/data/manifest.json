@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 59,
+  "version": 60,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -532,6 +532,11 @@
       "id": "seventeen-hot",
       "revision": 1,
       "path": "songs/seventeen/hot.json"
+    },
+    {
+      "id": "seventeen-god-of-music",
+      "revision": 1,
+      "path": "songs/seventeen/god-of-music.json"
     }
   ]
 }

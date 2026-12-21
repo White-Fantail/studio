@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "videos": {
+    "zSQ48zyWZrY": {
+      "chart": {
+        "durationMs": 246503,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 24887,
+            "endMs": 32494,
+            "text": "(함성)\n세상에 음악의 신이 있다면 고맙다고 안아주고 싶어",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 32494,
+            "endMs": 36765,
+            "text": "✳(캐럿봉을 높게 흔들며)✳\nHey Ho~ (세! 븐! 틴!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 36765,
+            "endMs": 40602,
+            "text": "✳(캐럿봉을 높게 흔들며)✳\nHey Ho~ (_ _세븐틴 Right Here!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 49745,
+            "endMs": 52181,
+            "text": "말이 안 통해도 ( _Hey!) 음악이 있다면",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 54850,
+            "endMs": 56985,
+            "text": "우리는 지금부터는 아주 친한 친구",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 59988,
+            "endMs": 60889,
+            "text": "너와 내가 모르는 사이여도 춤출 수 있어 (Let's dance!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 64159,
+            "endMs": 64927,
+            "text": "Brass sound and guitar (guitar!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 68664,
+            "endMs": 69031,
+            "text": "쿵치팍치 또한 내 이름인가 (Yeah!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 79341,
+            "endMs": 80976,
+            "text": "이것이 우리의 행복이다",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 88484,
+            "endMs": 89218,
+            "text": "(Yeah!)\n세상에 음악의 신이 있다면",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 96492,
+            "endMs": 97259,
+            "text": "(Hey!)\n음정 하나하나 모아보자 음-",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 101130,
+            "endMs": 104900,
+            "text": "춤춰 노래해 기분이 끝내주네",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 108036,
+            "endMs": 108904,
+            "text": "쿵 치 팍 치 쿵 쿵 치 팍 치 Yeah!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 112040,
+            "endMs": 112875,
+            "text": "쿵 치 팍 치 쿵 쿵 치 팍 치 Yeah!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 116011,
+            "endMs": 116879,
+            "text": "쿵 치 팍 치 쿵 쿵 치 팍 치 Yeah!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 132928,
+            "endMs": 136865,
+            "text": "개미의 발소리마저도 Harmony (_ _세! 븐! 틴! Yeah!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 143372,
+            "endMs": 145007,
+            "text": "이것이 우리의 행복이다",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 152481,
+            "endMs": 153215,
+            "text": "(Yeah!)\n세상에 음악의 신이 있다면",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 160522,
+            "endMs": 161256,
+            "text": "(Hey!)\n음정 하나하나 모아보자 음-",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 165160,
+            "endMs": 168931,
+            "text": "춤춰 노래해 기분이 끝내주네",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 172067,
+            "endMs": 172935,
+            "text": "쿵 치 팍 치 쿵 쿵 치 팍 치 Yeah!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 176038,
+            "endMs": 176905,
+            "text": "쿵 치 팍 치 쿵 쿵 치 팍 치 Yeah!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 180042,
+            "endMs": 180909,
+            "text": "쿵 치 팍 치 쿵 쿵 치 팍 치 Yeah!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 184947,
+            "endMs": 188917,
+            "text": "세븐틴! 세븐틴! 세븐틴! 한 박자 쉬고!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 188917,
+            "endMs": 192888,
+            "text": "세븐틴! 세븐틴! 세븐틴! 두 박자 쉬고!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 192888,
+            "endMs": 198239,
+            "text": "세븐틴! 세븐틴! 세븐틴! 세 박자 쉬고!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 201742,
+            "endMs": 202176,
+            "text": "전 세계 다 합창 (Yeah!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 202509,
+            "endMs": 206180,
+            "text": "쿵 치 팍 치 쿵 쿵 치 팍 치 Yeah!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-29",
+            "startMs": 206513,
+            "endMs": 210150,
+            "text": "쿵 치 팍 치 쿵 쿵 치 팍 치 Yeah!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-30",
+            "startMs": 210451,
+            "endMs": 214154,
+            "text": "쿵 치 팍 치 쿵 쿵 치 팍 치 Yeah!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-31",
+            "startMs": 218392,
+            "endMs": 222329,
+            "text": "최승철! 윤정한! 홍지수! 문준휘! 권순영! 전원우! 이지훈! 서명호!",
+            "role": "fan"
+          },
+          {
+            "id": "fan-32",
+            "startMs": 222463,
+            "endMs": 227568,
+            "text": "김민규! 이석민! 부승관! 최한솔! 이찬! 세븐틴! (함성)",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "4aa594e2801a1aa855b11eb643caeb651890dc10f0b4a809fa0088b00c6288a5",
+      "sync": {
+        "referenceMs": 37738,
+        "originMs": 24887,
+        "anchorCueID": "fan-01",
+        "points": [
+          {
+            "referenceMs": 205739,
+            "playbackMs": 192888
+          },
+          {
+            "referenceMs": 209710,
+            "playbackMs": 198239
+          },
+          {
+            "referenceMs": 239039,
+            "playbackMs": 227568
+          }
+        ]
+      }
+    }
+  },
+  "selectedVideo": "zSQ48zyWZrY"
+}
