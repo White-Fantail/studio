@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "rB9VawHOeWo",
+    "sourceDurationMs": 314886,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 23824,
+        "endMs": 26727,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 27327,
+        "endMs": 31398,
+        "text": "(황예지! 최지수! 신류진! 이채령! 신유나! 있지!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 38705,
+        "endMs": 39339,
+        "text": "환상 속에 태어나",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 46046,
+        "endMs": 46346,
+        "text": "Oh 너의 상상 속에 존재해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 52953,
+        "endMs": 54087,
+        "text": "숨결마저 함께해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 60060,
+        "endMs": 60928,
+        "text": "Oh I'm a fallen angel and I said",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 63997,
+        "endMs": 65632,
+        "text": "Call out my name in the middle of the night\n(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 66633,
+        "endMs": 67200,
+        "text": "왜? 두려워 마 call out my name yeah",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 73941,
+        "endMs": 74474,
+        "text": "왜? 두려워 마",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 111044,
+        "endMs": 113413,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 120487,
+        "endMs": 124191,
+        "text": "(황예지! 최지수! 신류진! 이채령! 신유나! 있지!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 132132,
+        "endMs": 133100,
+        "text": "상상 속에 자라난",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 138772,
+        "endMs": 139406,
+        "text": "Oh 너의 기억 안에 존재해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 141575,
+        "endMs": 142309,
+        "text": "Come on and dance, dance and don't stop",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 144144,
+        "endMs": 145112,
+        "text": "작은 나의 lucky spark",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 145879,
+        "endMs": 147681,
+        "text": "네게 힘이 될 거야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 148915,
+        "endMs": 149683,
+        "text": "너와 나 함께야",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 152452,
+        "endMs": 152686,
+        "text": "이제야 we can run",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 156823,
+        "endMs": 158291,
+        "text": "Call out my name in the middle of the night\n(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 159526,
+        "endMs": 160427,
+        "text": "왜? 두려워 마 call out my name yeah",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 166800,
+        "endMs": 167467,
+        "text": "왜? 두려워 마",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 171438,
+        "endMs": 172739,
+        "text": "You know, I'm (함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 207741,
+        "endMs": 209276,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 213346,
+        "endMs": 217150,
+        "text": "(황예지! 최지수! 신류진! 이채령! 신유나!)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 217684,
+        "endMs": 218819,
+        "text": "(있지! 민지!)",
+        "role": "fan"
+      }
+    ]
+  }
+}

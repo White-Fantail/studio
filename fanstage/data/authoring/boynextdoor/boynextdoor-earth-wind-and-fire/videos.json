@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "videos": {
+    "u9nP3qXQA4o": {
+      "chart": {
+        "durationMs": 185783,
+        "kind": "chant",
+        "cues": [
+          {
+            "id": "fan-01",
+            "startMs": 7735,
+            "endMs": 7935,
+            "text": "Earth, Wind & Fire\n(BOYNEXTDOOR!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-02",
+            "startMs": 10938,
+            "endMs": 11672,
+            "text": "Earth, Wind & Fire\n(BOYNEXTDOOR!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-03",
+            "startMs": 17244,
+            "endMs": 18679,
+            "text": "이것저것 재지 말고 say yes\n(oh oh oh!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-04",
+            "startMs": 28222,
+            "endMs": 31258,
+            "text": "걔 수작 부리는 거야\nYou're my darling right?",
+            "role": "fan"
+          },
+          {
+            "id": "fan-05",
+            "startMs": 42536,
+            "endMs": 43838,
+            "text": "한 숨에 날 우주까지 날려 넌\nI feel so mad",
+            "role": "fan"
+          },
+          {
+            "id": "fan-06",
+            "startMs": 46240,
+            "endMs": 47007,
+            "text": "Baby baby\nReady or not (Ready!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-07",
+            "startMs": 49243,
+            "endMs": 49977,
+            "text": "Baby baby\nMake me feel so good (good!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-08",
+            "startMs": 57952,
+            "endMs": 58752,
+            "text": "You're my Earth, Wind & Fire\n(BOYNEXTDOOR!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-09",
+            "startMs": 61088,
+            "endMs": 61856,
+            "text": "Earth, Wind & Fire\n(BOYNEXTDOOR!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-10",
+            "startMs": 67428,
+            "endMs": 69296,
+            "text": "이것저것 재지 말고 say yes\n(oh oh oh!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-11",
+            "startMs": 70564,
+            "endMs": 71165,
+            "text": "Baby boo my sweetie darling,\nthink I love you more",
+            "role": "fan"
+          },
+          {
+            "id": "fan-12",
+            "startMs": 81575,
+            "endMs": 82710,
+            "text": "(BOYNEXTDOOR HOW?)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-13",
+            "startMs": 89383,
+            "endMs": 92186,
+            "text": "Yeah yeah yeah yes\nI'm cheesy greasy freezy breezy",
+            "role": "fan"
+          },
+          {
+            "id": "fan-14",
+            "startMs": 106634,
+            "endMs": 108269,
+            "text": "땅 불 바람 그보다\nI need you more",
+            "role": "fan"
+          },
+          {
+            "id": "fan-15",
+            "startMs": 110538,
+            "endMs": 111038,
+            "text": "Baby baby\nReady or not (Ready!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-16",
+            "startMs": 113541,
+            "endMs": 114208,
+            "text": "Baby baby\nMake me feel so lit (lit!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-17",
+            "startMs": 122349,
+            "endMs": 123150,
+            "text": "You're my Earth, Wind & Fire\n(BOYNEXTDOOR!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-18",
+            "startMs": 125486,
+            "endMs": 126186,
+            "text": "Earth, Wind & Fire\n(BOYNEXTDOOR!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-19",
+            "startMs": 131759,
+            "endMs": 133360,
+            "text": "이것저것 재지 말고 say yes\n(oh oh oh!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-20",
+            "startMs": 134094,
+            "endMs": 137264,
+            "text": "Baby 잠깐 stop\n내게 lady 너뿐야",
+            "role": "fan"
+          },
+          {
+            "id": "fan-21",
+            "startMs": 144405,
+            "endMs": 147675,
+            "text": "So hear me 매일 매일 널\n숨도 못 쉬고 불러 you (함성)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-22",
+            "startMs": 150578,
+            "endMs": 151312,
+            "text": "You're my Earth, Wind & Fire\n(BOYNEXTDOOR!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-23",
+            "startMs": 153647,
+            "endMs": 154315,
+            "text": "Earth, Wind & Fire\n(BOYNEXTDOOR!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-24",
+            "startMs": 160020,
+            "endMs": 161188,
+            "text": "이것저것 재지 말고 say yes\n(oh oh oh!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-25",
+            "startMs": 161622,
+            "endMs": 164592,
+            "text": "Baby boo my sweetie darling, think I love you more\n(성호 리우 재현 태산 이한 운학 BOYNEXTDOOR!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-26",
+            "startMs": 164858,
+            "endMs": 166193,
+            "text": "Baby boo my sweetie darling, think I love you more\n(성호 리우 재현 태산 이한 운학 BOYNEXTDOOR!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-27",
+            "startMs": 167828,
+            "endMs": 169430,
+            "text": "Baby boo my sweetie darling, think I love you\n(성호 리우 재현 태산 이한 운학 BOYNEXTDOOR!)",
+            "role": "fan"
+          },
+          {
+            "id": "fan-28",
+            "startMs": 170664,
+            "endMs": 172533,
+            "text": "Don't know what you know\n(성호 리우 재현 태산 이한 운학 BOYNEXTDOOR!)",
+            "role": "fan"
+          }
+        ]
+      },
+      "standardVersion": "9d50dfe418d55f8dfee943ae3847868e5bd1ce2864f6330044365b96c388bc62",
+      "sync": {
+        "referenceMs": 28829,
+        "originMs": 7735,
+        "anchorCueID": "fan-01",
+        "points": []
+      }
+    }
+  },
+  "selectedVideo": "u9nP3qXQA4o"
+}

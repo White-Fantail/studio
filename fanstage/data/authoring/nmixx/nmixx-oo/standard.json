@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "TW0rGRfmKOk",
+    "sourceDurationMs": 266681,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 57291,
+        "endMs": 60060,
+        "text": "Ready Set Go!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 71738,
+        "endMs": 78278,
+        "text": "릴리 해원 설윤 지니 배이 지우 규진\nSet Go",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 81949,
+        "endMs": 84217,
+        "text": "봤니? shOOg, shOOg, shOOg\n엔 믹 스",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 85919,
+        "endMs": 87988,
+        "text": "hOOk 들어와 내게 좀 더\n좋아 zOOm, zOOm, gOOd",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 90857,
+        "endMs": 91091,
+        "text": "Get out 겁쟁인 XX\n충격과 공포일걸 OOps! OOps!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 94561,
+        "endMs": 95228,
+        "text": "궁금해 미치겠지\nOpen that, bOOm bOOm",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 98298,
+        "endMs": 99099,
+        "text": "Check out, Popcorn and Zero coke\n빠진 건 없지? Come in",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 102402,
+        "endMs": 102603,
+        "text": "팔짱을 끼고 Sit down\n곧 터지는 탄성 와~~~",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 105372,
+        "endMs": 106840,
+        "text": "아직까진 Teaser\nhOOt, 기대해 coming sOOn",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 108041,
+        "endMs": 109176,
+        "text": "벌써 놀라지마\nCalm down, down, down",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 111778,
+        "endMs": 112379,
+        "text": "Dan-da-ra dan-da-ra dan\n지금 시작해",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 115248,
+        "endMs": 116817,
+        "text": "Dan-da-ra dan-da-ra dan\nSorry, No way out",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 123790,
+        "endMs": 123857,
+        "text": "두 눈이 커져 Like 'OO'",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 124558,
+        "endMs": 124691,
+        "text": "두 눈이 커져 Like 'OO'",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 127294,
+        "endMs": 128061,
+        "text": "Watch out, baila baila baila\nWatch it, how nice, how nice (OO)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 130931,
+        "endMs": 131898,
+        "text": "Watch out, baila baila baila\nWatch it, how nice, how nice (OO)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 138338,
+        "endMs": 138438,
+        "text": "NMIXX",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 150350,
+        "endMs": 151551,
+        "text": "빰 빰 빰\nSee more, more, more",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 153220,
+        "endMs": 153687,
+        "text": "빰 빰 빰\nScream O, O, O",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 158725,
+        "endMs": 162029,
+        "text": "잠든 너를 Tap-Tap 깨워 Knock-Knock\n어서 button을 더 Tap-Tap 눌러봐봐",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 167067,
+        "endMs": 168268,
+        "text": "Never let you down, Be with me\nLet me be your super hero",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 171304,
+        "endMs": 171638,
+        "text": "Ay, Zip Zap zOOm Come on, Come on\n날 꼭 잡아 잡아",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 174875,
+        "endMs": 175008,
+        "text": "Just here we go\nNo 무서워할 거 없어 never give up",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 186319,
+        "endMs": 187120,
+        "text": "Ay, Zip Zap zOOm Come on, Come on\nBaby, you are ma super hero",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 196463,
+        "endMs": 196663,
+        "text": "Cause now is the time\nand finally we'll Win",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 200333,
+        "endMs": 201501,
+        "text": "Watch out, baila baila baila\nWatch it, how nice, how nice (OO)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 204104,
+        "endMs": 204971,
+        "text": "Watch out, baila baila baila\nWatch it, how nice, how nice (OO)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 211011,
+        "endMs": 211578,
+        "text": "Watch out, baila baila baila\nWatch it, how nice, how nice (like 'OO')",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 215615,
+        "endMs": 219252,
+        "text": "좋아, 좋아, 좋아 (OO) (OO)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 226026,
+        "endMs": 232399,
+        "text": "릴리 해원 설윤 지니 배이 지우 규진\nNMIXX",
+        "role": "fan"
+      }
+    ]
+  }
+}
