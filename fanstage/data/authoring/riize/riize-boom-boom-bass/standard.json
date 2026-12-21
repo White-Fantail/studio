@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "rKSKUgNdS-Y",
+    "sourceDurationMs": 250959,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 54680,
+        "endMs": 55472,
+        "text": "Make me spin (라이즈)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 56974,
+        "endMs": 57975,
+        "text": "We makin' music (라이즈)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 60978,
+        "endMs": 62062,
+        "text": "가볍게 Groovin' (라이즈)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 68110,
+        "endMs": 70195,
+        "text": "지금부터 Lower lower lower",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 73991,
+        "endMs": 76034,
+        "text": "(That boom ba doom\nboom boom bass)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 77869,
+        "endMs": 79663,
+        "text": "(That boom ba doom\nboom boom bass)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 82457,
+        "endMs": 83625,
+        "text": "(Boom ba doom on my bass)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 84626,
+        "endMs": 86712,
+        "text": "우린 좀 더 Lower lower lower",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 92384,
+        "endMs": 93302,
+        "text": "Doom slap let's countdown",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 93885,
+        "endMs": 94303,
+        "text": "음은 자꾸만 Flat",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 94636,
+        "endMs": 95220,
+        "text": "괜찮아 뭐 어때",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 98932,
+        "endMs": 99558,
+        "text": "너도 왠지 템포가 빨라 (빨라)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 100892,
+        "endMs": 101560,
+        "text": "따라와 둘만의 Timeline (Timeline)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 104104,
+        "endMs": 104980,
+        "text": "you know what I like (라이즈)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 106106,
+        "endMs": 107107,
+        "text": "We makin' music (라이즈)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 110110,
+        "endMs": 111111,
+        "text": "가볍게 Groovin' (라이즈)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 117242,
+        "endMs": 119953,
+        "text": "지금부터 Lower lower lower",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 123123,
+        "endMs": 125167,
+        "text": "(That boom ba doom\nboom boom bass)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 127002,
+        "endMs": 128795,
+        "text": "(That boom ba doom\nboom boom bass)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 131590,
+        "endMs": 132758,
+        "text": "(Boom ba doom on my bass)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 133759,
+        "endMs": 135552,
+        "text": "우린 좀 더 Lower lower lower",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 137804,
+        "endMs": 141016,
+        "text": "라이즈! 라이즈! 라이즈! 라이즈!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 141975,
+        "endMs": 145187,
+        "text": "라이즈! 라이즈! 라이즈! 라이즈!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 157407,
+        "endMs": 158408,
+        "text": "We makin' music (라이즈)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 161411,
+        "endMs": 162496,
+        "text": "가볍게 Groovin' (라이즈)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 168543,
+        "endMs": 170629,
+        "text": "지금부터 Lower lower lower",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 173340,
+        "endMs": 174341,
+        "text": "Aye (Aye) Alright (Alright)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 177386,
+        "endMs": 178387,
+        "text": "Aye (Hey) Alright (Alright)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 181598,
+        "endMs": 182516,
+        "text": "Aye (Aye) Alright (Alright)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 185102,
+        "endMs": 186895,
+        "text": "지금부터 Lower lower lower",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 189106,
+        "endMs": 191650,
+        "text": "Boom ba doom\nboom boom bass",
+        "role": "fan"
+      }
+    ]
+  }
+}

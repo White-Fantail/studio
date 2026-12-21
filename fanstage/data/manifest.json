@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 84,
+  "version": 85,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -657,6 +657,11 @@
       "id": "kiss-of-life-midas-touch",
       "revision": 1,
       "path": "songs/kiss-of-life/midas-touch.json"
+    },
+    {
+      "id": "riize-boom-boom-bass",
+      "revision": 1,
+      "path": "songs/riize/boom-boom-bass.json"
     }
   ]
 }
