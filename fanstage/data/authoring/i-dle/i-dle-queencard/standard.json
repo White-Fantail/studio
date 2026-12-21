@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "standard": {
+    "sourceVideoID": "NV-pwtijKWg",
+    "sourceDurationMs": 199576,
+    "sourceKind": "official-guide",
+    "originMs": null,
+    "cues": [
+      {
+        "id": "fan-01",
+        "startMs": 26727,
+        "endMs": 28262,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-02",
+        "startMs": 28896,
+        "endMs": 31932,
+        "text": "I feel 아이돌! 퀸카 아이돌!",
+        "role": "fan"
+      },
+      {
+        "id": "fan-03",
+        "startMs": 32132,
+        "endMs": 34034,
+        "text": "Hey you (you) 뭐 하니?",
+        "role": "fan"
+      },
+      {
+        "id": "fan-04",
+        "startMs": 35435,
+        "endMs": 39206,
+        "text": "내가 좀 Sexy Sexy 반했니 (아이돌)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-05",
+        "startMs": 39606,
+        "endMs": 41341,
+        "text": "Ye you (you) 뭐 하니?",
+        "role": "fan"
+      },
+      {
+        "id": "fan-06",
+        "startMs": 43010,
+        "endMs": 46580,
+        "text": "너도 내 Kiss Kiss 원하니 (원해)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-07",
+        "startMs": 47014,
+        "endMs": 49983,
+        "text": "월 화 수 목 금 토 일 미모가 쉬지를 않네",
+        "role": "fan"
+      },
+      {
+        "id": "fan-08",
+        "startMs": 50317,
+        "endMs": 50784,
+        "text": "머리부터 발끝까지 눈부셔 빛이 나네",
+        "role": "fan"
+      },
+      {
+        "id": "fan-09",
+        "startMs": 53687,
+        "endMs": 56156,
+        "text": "Oh 저기 언니야들 내 Fashion을 따라 해봐",
+        "role": "fan"
+      },
+      {
+        "id": "fan-10",
+        "startMs": 60060,
+        "endMs": 61228,
+        "text": "아름다운 여자의 하루는 다 아름답네",
+        "role": "fan"
+      },
+      {
+        "id": "fan-11",
+        "startMs": 61695,
+        "endMs": 62195,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-12",
+        "startMs": 71371,
+        "endMs": 75676,
+        "text": "I don't need them 그래 내가 봐도 난 (Queencard)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-13",
+        "startMs": 76109,
+        "endMs": 78946,
+        "text": "퀸카 I'm hot My boob and booty is hot",
+        "role": "fan"
+      },
+      {
+        "id": "fan-14",
+        "startMs": 79780,
+        "endMs": 80781,
+        "text": "Spotlight 날 봐 I'm a star star star",
+        "role": "fan"
+      },
+      {
+        "id": "fan-15",
+        "startMs": 83717,
+        "endMs": 85252,
+        "text": "퀸카 I'm the top I'm twerking on the runway",
+        "role": "fan"
+      },
+      {
+        "id": "fan-16",
+        "startMs": 88689,
+        "endMs": 90924,
+        "text": "I am a 퀸카 You wanna be the 퀸카",
+        "role": "fan"
+      },
+      {
+        "id": "fan-17",
+        "startMs": 91992,
+        "endMs": 96296,
+        "text": "I'm a 퀸카 I'm a 퀸카 I'm a I'm a I'm a 퀸카 I'm a 퀸카",
+        "role": "fan"
+      },
+      {
+        "id": "fan-18",
+        "startMs": 97197,
+        "endMs": 97598,
+        "text": "I'm a 퀸카 (Take a photo)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-19",
+        "startMs": 99333,
+        "endMs": 103470,
+        "text": "I'm a 퀸카 I'm a 퀸카 I'm a I'm a I'm a 퀸카 I'm a 퀸카",
+        "role": "fan"
+      },
+      {
+        "id": "fan-20",
+        "startMs": 105472,
+        "endMs": 107274,
+        "text": "I'm a 퀸카 (아이돌)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-21",
+        "startMs": 115716,
+        "endMs": 118819,
+        "text": "I wanna with you 뽀뽀 I wanna with you 포옹",
+        "role": "fan"
+      },
+      {
+        "id": "fan-22",
+        "startMs": 122756,
+        "endMs": 123423,
+        "text": "(함성)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-23",
+        "startMs": 130130,
+        "endMs": 136770,
+        "text": "I don't need them 그래 내가 봐도 난 (Queencard)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-24",
+        "startMs": 137337,
+        "endMs": 138772,
+        "text": "퀸카 I'm hot My boob and booty is hot",
+        "role": "fan"
+      },
+      {
+        "id": "fan-25",
+        "startMs": 140841,
+        "endMs": 142109,
+        "text": "Spotlight 날 봐 I'm a star star star",
+        "role": "fan"
+      },
+      {
+        "id": "fan-26",
+        "startMs": 144778,
+        "endMs": 146213,
+        "text": "퀸카 I'm the top I'm twerking on the runway",
+        "role": "fan"
+      },
+      {
+        "id": "fan-27",
+        "startMs": 149650,
+        "endMs": 151885,
+        "text": "I am a 퀸카 You wanna be the 퀸카",
+        "role": "fan"
+      },
+      {
+        "id": "fan-28",
+        "startMs": 152886,
+        "endMs": 156990,
+        "text": "I'm a 퀸카 I'm a 퀸카 I'm a I'm a I'm a 퀸카 I'm a 퀸카",
+        "role": "fan"
+      },
+      {
+        "id": "fan-29",
+        "startMs": 158125,
+        "endMs": 158558,
+        "text": "I'm a 퀸카 (Take a photo)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-30",
+        "startMs": 160193,
+        "endMs": 164364,
+        "text": "I'm a 퀸카 I'm a 퀸카 I'm a I'm a I'm a 퀸카 I'm a 퀸카",
+        "role": "fan"
+      },
+      {
+        "id": "fan-31",
+        "startMs": 165999,
+        "endMs": 166767,
+        "text": "I'm a 퀸카 (아이돌)",
+        "role": "fan"
+      },
+      {
+        "id": "fan-32",
+        "startMs": 169069,
+        "endMs": 169503,
+        "text": "아무거나 걸친 Girl 퀸카카카",
+        "role": "fan"
+      },
+      {
+        "id": "fan-33",
+        "startMs": 172806,
+        "endMs": 173206,
+        "text": "마르거나 살찐 Girl 퀸카카카",
+        "role": "fan"
+      },
+      {
+        "id": "fan-34",
+        "startMs": 175642,
+        "endMs": 177010,
+        "text": "자신감 넘치는 Girl 퀸카카카",
+        "role": "fan"
+      },
+      {
+        "id": "fan-35",
+        "startMs": 179246,
+        "endMs": 181548,
+        "text": "I am a 퀸카 You wanna be the 퀸카",
+        "role": "fan"
+      },
+      {
+        "id": "fan-36",
+        "startMs": 182416,
+        "endMs": 183684,
+        "text": "(함성)",
+        "role": "fan"
+      }
+    ]
+  }
+}

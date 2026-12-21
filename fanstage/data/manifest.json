@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 66,
+  "version": 67,
   "artistsPath": "artists.json",
   "songs": [
     {
@@ -567,6 +567,11 @@
       "id": "i-dle-tomboy",
       "revision": 1,
       "path": "songs/i-dle/tomboy.json"
+    },
+    {
+      "id": "i-dle-queencard",
+      "revision": 1,
+      "path": "songs/i-dle/queencard.json"
     }
   ]
 }
